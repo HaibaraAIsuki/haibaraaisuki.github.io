@@ -1,171 +1,142 @@
 ---
-title: "Why My SystemVerilog Assertion Shifted In a Zero"
-description: "My RV32I ALU returned 0xc0000000. A check using the same shift expected 0x40000000. A Verilog lesson in signedness, slices and comparison context."
+title: "SystemVerilog Syntax Notes"
+description: "A quick reference for writing RTL, with examples of declarations, combinational and sequential logic, operators, slices, sign extension and immediate assertions."
 date: 2026-12-16
 category: SystemVerilog
 draft: false
 ---
 
-Shift `0x8000_0000` right by one, keeping the sign bit. My RV32I ALU produced `0xc000_0000`. The assertion expected `0x4000_0000`.
+I keep looking up the same details when I write RTL. Which index selects a word in an array? What does `&a` do on its own? Does a slice keep the sign of the original vector? Here are my notes, with short examples I can run together.
 
-Here are the two lines side by side. Try to spot where the top bit went.
-
-```system-verilog
-// ALU, SRA branch
-result = $signed(a) >>> b[4:0];
-
-// Original check
-assert (result == ($signed(a) >>> b[4:0]));
-```
-
-Both lines spell the shift exactly the same way. The clue is on the left. In the [ALU](https://github.com/HaibaraAIsuki/rv32i-formallab/blob/d94cdd8c4365be5062b5c279b47bb275ce49dc21/rtl/alu.sv), `result` is the destination of an assignment. In the [original assertion](https://github.com/HaibaraAIsuki/rv32i-formallab/commit/d94cdd8c4365be5062b5c279b47bb275ce49dc21), it is an **unsigned operand** of `==`. That gives it a say in how the shift on the other side is evaluated.
-
-## What hardware does this describe?
-
-A useful first question when reading Verilog is *when does the output change?* Take these two ways to describe the same flip-flop, each in its own module.
+## 1. Declarations, widths and arrays
 
 ```system-verilog
-always @(posedge clk) q <= d;       // Verilog
-always_ff @(posedge clk) q <= d;    // SystemVerilog
+logic [7:0] a, b;
+logic signed [7:0] s;
+logic [7:0] mem [0:3];
 ```
 
-On a rising clock edge, the flip-flop samples `d`. The nonblocking assignment `<=` schedules the update to `q`. In a pair of registers wired in series, the second register would sample the first register's old value on that edge.
+- `logic [7:0] a` declares an 8-bit vector, unsigned by default. A signed 8-bit vector like `s` can represent integers from −128 to 127.
+- `mem` holds four 8-bit words. `mem[2]` selects the word at index 2, and `mem[2][7]` selects its most significant bit.
+- In `8'h80`, the `8` gives the width and the `h` specifies hexadecimal. `8'h80` and `8'sh80` have identical bits. The first represents 128 and the second represents −128.
 
-My ALU uses `always_comb` and blocking assignments (`=`). Every branch supplies a result for the current inputs. There is no clock edge to wait for and no previous cycle to blame. [SystemVerilog defines these specialized procedures in §9.2.2](https://standards.ieee.org/ieee/1800/7743/). The immediate `assert` in this example is also part of the language. You can run the example below without a [UVM testbench](https://www.accellera.org/downloads/standards/uvm).
+## 2. Combinational and sequential logic
 
-These are the declarations in the [formal check](https://github.com/HaibaraAIsuki/rv32i-formallab/blob/d94cdd8c4365be5062b5c279b47bb275ce49dc21/formal/alu_properties.sv).
+**Continuous assignment** uses `assign`. This two-input multiplexer selects `a` when `sel` is 1 and `b` when it is 0.
 
 ```system-verilog
-(* anyconst *) logic [31:0] a;
-(* anyconst *) logic [31:0] b;
-wire [31:0] result;
+wire [7:0] y;
+assign y = sel ? a : b;
 ```
 
-The `(* ... *)` syntax attaches an attribute to a declaration. In this [Yosys formal flow](https://yosyshq.readthedocs.io/projects/sby/en/latest/verilog.html), `anyconst` lets the solver choose an arbitrary constant. For a simulation, I can pick my own values for `a` and `b`. All three vectors are 32 bits wide and unsigned by default.
-
-## How the comparison reaches into the shift
-
-In [RV32I](https://docs.riscv.org/reference/isa/unpriv/rv32.html), register shifts use just the low five bits of the second register. So `b[4:0]` selects a shift count from 0 to 31. Set `b` to 1 and look at the top two bits.
-
-```text
-a                1000 ... 0000    8000_0000
-SRA by 1         1100 ... 0000    c000_0000
-SRL by 1         0100 ... 0000    4000_0000
-```
-
-The count is unsigned in both cases. It has no influence on the sign of the value being shifted. What matters is the type of the **shift expression**.
-
-1. In `result = $signed(a) >>> b[4:0]`, `$signed(a)` preserves all 32 bits and treats them as signed. The assignment destination does not impose its unsigned type on the shift. The top bit is copied.
-2. In `result == ($signed(a) >>> b[4:0])`, the operands of `==` affect each other's type. Unsigned `result` makes the comparison unsigned. That context propagates into the shift, so `>>>` fills the vacant bit with zero. Parentheses group the operators but leave that context intact.
-
-The two rules worth reading together are [shift operators, §11.4.10](https://rfsoc.mit.edu/6S965/_static/F25/documentation/1800-2017.pdf#page=270), and [expression evaluation, §11.8](https://rfsoc.mit.edu/6S965/_static/F25/documentation/1800-2017.pdf#page=287). They explain why printing the shift by itself can hide the bug.
-
-[The fix](https://github.com/HaibaraAIsuki/rv32i-formallab/commit/d94cdd8c4365be5062b5c279b47bb275ce49dc21) changed just the left operand of the assertion.
+**Combinational logic** can also go in an `always_comb` block. With blocking assignments (`=`), I can set a default first and override it when a condition holds. Giving `next` a value on every path avoids inferring a latch.
 
 ```system-verilog
-assert ($signed(result) == ($signed(a) >>> b[4:0]));
+always_comb begin
+  next = b;
+  if (sel) next = a;
+end
 ```
 
-Both operands now agree on signed arithmetic. The ALU stayed exactly as it was.
-
-## Keeping every bit can still lose the sign
-
-Suppose `s` holds the same input as a signed vector. Which of these assignments copy its top bit?
+**Sequential logic** typically uses `always_ff` with nonblocking assignments (`<=`). Here are two registers in series.
 
 ```system-verilog
-// logic signed [31:0] s = 32'sh8000_0000;
-// Each line is a separate assignment to a 32-bit word.
-x = s >>> 1;                   // c000_0000
-x = s[31:0] >>> 1;             // 4000_0000
-x = {s[31], s[30:0]} >>> 1;    // 4000_0000
-x = $signed(s[31:0]) >>> 1;    // c000_0000
+always_ff @(posedge clk) begin
+  q1 <= next;
+  q2 <= q1;
+end
 ```
 
-The full-width part-select `s[31:0]` and the concatenation `{s[31], s[30:0]}` both produce unsigned expressions. Even when all 32 bits survive in the same order, the next operation sees a different type. The last line restores the signed interpretation **after** the selection.
+Suppose `next = 8'hc0` and `q1 = 8'h30` just before the rising edge. After the updates, `q1` holds `8'hc0` and `q2` holds the old value of `q1`, which was `8'h30`. This is the example I use to remember how [nonblocking assignments](https://systemverilog.dev/3.html) work.
 
-The next two branches in the ALU put an unsigned concatenation to good use.
+## 3. Bitwise, logical and reduction operators
 
 ```system-verilog
-OP_SLT:  result = {31'b0, ($signed(a) < $signed(b))};
-OP_SLTU: result = {31'b0, (a < b)};
+a = 8'b1100_0000;
+b = 8'b0011_0000;
+
+mask  = a & b;    // 8'b0000_0000
+both  = a && b;   // 1'b1
+all_a = &a;       // 1'b0
+any_a = |a;       // 1'b1
 ```
 
-With `a = 32'hffff_ffff` and `b = 1`, the signed comparison asks whether −1 is less than 1. The unsigned comparison asks whether 4,294,967,295 is less than 1. Each answer takes one bit. The braces put 31 zeros in front of it, giving the destination register either `0x0000_0001` or `0x0000_0000`.
+- `a & b` applies AND to each pair of bits. Two 8-bit operands give an 8-bit result.
+- `a && b` tests whether both operands are true. Here both are nonzero, so the result is 1 even though the two inputs have no set bits in common.
+- `&a` checks whether every bit is 1. `|a` checks whether at least one bit is 1. Both [reduction operators](https://systemverilog.dev/2.html) return one bit.
 
-## Reading nested braces from the inside out
+## 4. Bit-selects and part-selects
 
-A byte load gives the same syntax a second job. Here is a separate example from the testbench. Try to predict `wide` before reading the next line of prose.
+`word[7]` selects a single bit. `word[15:8]` selects eight consecutive bits. To pick a byte by index, use `+:` or `-:`.
 
 ```system-verilog
-logic [31:0] word, wide;
-logic [7:0] lane;
-logic [1:0] idx;
-
 word = 32'h0080_7f01;
 idx  = 2;
-lane = word[8*idx +: 8];
-wide = {{24{lane[7]}}, lane};
+lane = word[8*idx +: 8];  // word[23:16] = 8'h80
+top  = word[23 -: 8];     // word[23:16] = 8'h80
 ```
 
-Start at bit `8*idx` and take eight bits toward the higher indices. With `idx = 2`, that selects `word[23:16]`, or `8'h80`. In this [indexed part-select](https://standards.ieee.org/ieee/1800/7743/), the starting position can vary, but the width must be constant.
+Here `word` is declared as `logic [31:0]`. The first selection starts at bit 16 and counts up eight positions. The second starts at bit 23 and counts down eight positions. Both give `word[23:16]`, in the same bit order.
 
-Now read `{24{lane[7]}}` as “make 24 copies of the sign bit.” The outer braces join those copies to the original byte. That gives `32'hffff_ff80`. The bits are sign-extended, yet the concatenation is still unsigned. For a later signed shift, use `$signed(wide)`.
+I read the syntax as **start on the left, width on the right**. The start can vary. The width must be constant.
 
-## Reproduce the failure in one file
+## 5. Concatenation, replication and sign extension
 
-Save this as `shift_probe.sv`. It checks for both the original failure and the corrected result, so an unexpected pass of the first comparison also stops the test.
+Using `lane = 8'h80` from the previous example, here are two ways to widen the byte to 32 bits.
 
 ```system-verilog
-module shift_probe;
-  logic [31:0] a, b, result;
-  logic mixed_ok, signed_ok;
-
-  initial begin
-    a = 32'h8000_0000;
-    b = 32'd1;
-    result = $signed(a) >>> b[4:0];
-
-    mixed_ok  = (result == ($signed(a) >>> b[4:0]));
-    signed_ok = ($signed(result) == ($signed(a) >>> b[4:0]));
-
-    $display("result=%h mixed=%b signed=%b",
-             result, mixed_ok, signed_ok);
-    if (result !== 32'hc000_0000 ||
-        mixed_ok !== 1'b0 || signed_ok !== 1'b1)
-      $fatal(1, "Unexpected shift behavior");
-    $finish;
-  end
-endmodule
+zero_ext = {24'b0, lane};          // 32'h0000_0080
+sign_ext = {{24{lane[7]}}, lane};  // 32'hffff_ff80
 ```
 
-In a Vivado command shell, run these three commands.
+- `{a, b}` puts `a` in the high bits and `b` in the low bits.
+- `{24{lane[7]}}` makes 24 copies of the top bit. Here `lane[7]` is 1, so the upper 24 bits are all ones.
+- `{{24{lane[7]}}, lane}` joins those copies to the original byte. The result is the 32-bit two's complement representation of −128.
+
+A concatenation produces an unsigned expression. For subsequent signed arithmetic, I can use `$signed(sign_ext)`.
+
+## 6. Right shifts and signedness
+
+```system-verilog
+s = 8'sh80;                   // -128
+x1 = s >> 1;                  // 8'h40
+x2 = s >>> 1;                 // 8'hc0
+x3 = s[7:0] >>> 1;            // 8'h40
+x4 = $signed(s[7:0]) >>> 1;   // 8'hc0
+```
+
+`>>` shifts in zeros. With `>>>`, a signed shift expression copies the sign bit and an unsigned one shifts in zeros.
+
+The detail I tend to forget is `s[7:0]`. A part-select is unsigned even when it selects every bit. `$signed` gives those eight bits a signed interpretation without changing their width or bit pattern. See the language rules for [shift operators](https://rfsoc.mit.edu/6S965/_static/F25/documentation/1800-2017.pdf#page=270) and [expression evaluation](https://rfsoc.mit.edu/6S965/_static/F25/documentation/1800-2017.pdf#page=287).
+
+## 7. Immediate assertions
+
+An immediate `assert` checks a condition when execution reaches that line. An `else` clause specifies what to do if the check fails.
+
+```system-verilog
+assert (sign_ext == 32'hffff_ff80)
+  else $fatal(1, "Sign extension failed");
+```
+
+Here is an example adapted from my [RV32I ALU check](https://github.com/HaibaraAIsuki/rv32i-formallab/commit/d94cdd8c4365be5062b5c279b47bb275ce49dc21). Both `src` and `result` are unsigned 32-bit vectors, and `shamt` is the shift count.
+
+```system-verilog
+result = $signed(src) >>> shamt;
+assert ($signed(result) == ($signed(src) >>> shamt));
+```
+
+I used `$signed` on both sides of `==`. Leaving `result` unsigned would give the comparison an unsigned context that also affects the shift. For `32'h8000_0000` shifted right by one, the ALU produces `32'hc000_0000`, while the expression in the mixed comparison evaluates to `32'h4000_0000`.
+
+Another line in the [formal harness](https://github.com/HaibaraAIsuki/rv32i-formallab/blob/d94cdd8c4365be5062b5c279b47bb275ce49dc21/formal/alu_properties.sv) reads `(* anyconst *) logic [31:0] a;`. The `(* ... *)` syntax attaches an attribute. In the [Yosys formal flow](https://yosyshq.readthedocs.io/projects/sby/en/latest/verilog.html), `anyconst` lets the solver choose an arbitrary constant.
+
+## Example files
+
+I put the examples in [syntax_notes.sv](/code/syntax_notes.sv). Download the file and run these commands in a Vivado shell. A successful run prints `PASS syntax_notes`.
 
 ```sh
-xvlog --sv shift_probe.sv
-xelab work.shift_probe -s shift_probe_sim
-xsim shift_probe_sim -runall
+xvlog --sv syntax_notes.sv
+xelab work.syntax_notes -s notes_sim
+xsim notes_sim -runall
 ```
 
-Vivado Simulator 2018.3 printed `result=c0000000 mixed=0 signed=1`.
-
-## Would the new check catch a broken ALU?
-
-There is still an uncomfortable similarity between the check and the circuit. They both use `>>>`. To check them independently, I started with the input word and repeated `gold = {gold[31], gold[31:1]}` once per shift position. Each step drops the low bit and copies the sign bit by hand.
-
-I tried eight words, four with the top bit set, at every shift count from 0 through 31. The original comparison rejected **124 correct results**. The count makes sense once you see it. Only the four high-bit-set inputs distinguish the two shifts, and a shift of zero changes nothing. That leaves 4 × 31 cases.
-
-The corrected check passed all 256 cases. Then I deliberately selected the logical right shift, SRL, and ran the SRA check against it. All 124 wrong answers were caught. The simulation covers these eight input words. A proof over all 32-bit inputs would require a separate formal run.
-
-To repeat the sweep, save [alu_probe.sv](/code/alu_probe.sv) and the [matching alu.sv](https://github.com/HaibaraAIsuki/rv32i-formallab/blob/d94cdd8c4365be5062b5c279b47bb275ce49dc21/rtl/alu.sv) in the same directory.
-
-```sh
-xvlog --sv alu.sv alu_probe.sv
-xelab work.alu_probe -s alu_probe_sim
-xsim alu_probe_sim -runall
-```
-
-```text
-PASS cases=256 false_alarms=124 wrong=124 detected=124
-```
-
-The next time a shift looks right in a waveform and wrong in a check, I'll print the **whole comparison** alongside the isolated shift. That one extra bit of output would have pointed straight at `==`.
+The separate [ALU testbench](/code/alu_probe.sv) uses [this version of alu.sv](https://github.com/HaibaraAIsuki/rv32i-formallab/blob/d94cdd8c4365be5062b5c279b47bb275ce49dc21/rtl/alu.sv). It covers eight input words and every shift count from 0 through 31.
