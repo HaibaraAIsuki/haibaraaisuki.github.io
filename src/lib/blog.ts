@@ -2,8 +2,8 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 
 export type Post = CollectionEntry<'posts'>;
 export type Lang = 'en' | 'zh';
-export const name = 'HaibaraAIsuki';
-export const github = 'https://github.com/' + name;
+export const name = 'Henry G';
+export const github = 'https://github.com/HaibaraAIsuki';
 export const locales = () => [
   { params: { lang: undefined }, props: { lang: 'en' as const } },
   { params: { lang: 'zh' }, props: { lang: 'zh' as const } },
@@ -27,6 +27,7 @@ export function formatDate(date: Date, lang: Lang) {
 export const copy = {
   en: {
     nav: ['Home','Categories','Archive','About'],
+    aboutMe: 'About me',
     engineer: 'Chip engineer', artist: 'Animator',
     intro: 'I write about RTL design and verification, with occasional notes on animation and timing.',
     title: 'Technical Notes',
@@ -39,6 +40,7 @@ export const copy = {
   },
   zh: {
     nav: ['首页','分类','归档','关于'],
+    aboutMe: '关于我',
     engineer: '芯片工程师', artist: '动画师',
     intro: '主要写 RTL 设计与硬件验证，偶尔也聊聊动画里的动作和节奏。',
     title: '技术笔记',

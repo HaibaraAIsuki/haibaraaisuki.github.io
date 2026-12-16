@@ -1,4 +1,4 @@
-# HaibaraAIsuki · Technical Notes
+# Henry G · Technical Notes
 
 [English](https://haibaraaisuki.github.io/) · [中文](https://haibaraaisuki.github.io/zh/) · [Actions](https://github.com/HaibaraAIsuki/haibaraaisuki.github.io/actions/workflows/pages.yml)
 

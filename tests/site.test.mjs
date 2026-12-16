@@ -42,7 +42,7 @@ test('both homepages lead with chip engineering and keep the illustration off re
   for (const [base, engineer, artist] of [['/', 'Chip engineer', 'Animator'], ['/zh/', '芯片工程师', '动画师']]) {
     const home = main(base);
     const bio = home.split('</section>')[0].replace(/<[^>]+>/g, ' ');
-    assert.ok(bio.includes('HaibaraAIsuki') && bio.includes(engineer) && bio.includes(artist), base);
+    assert.ok(bio.includes('Henry G') && bio.includes(engineer) && bio.includes(artist), base);
     assert.ok(bio.indexOf(engineer) < bio.indexOf(artist), base);
     const assets = new Set(Array.from(home.matchAll(/url\((\/[^)]+\.webp)\)/g), m => m[1]));
     assert.equal(assets.size, 2, base + ' light and dark illustrations');
@@ -53,6 +53,26 @@ test('both homepages lead with chip engineering and keep the illustration off re
   }
   for (const path of pages.filter(path => !['/', '/zh/'].includes(path))) {
     assert.doesNotMatch(main(path), /class="portrait"/, path);
+  }
+});
+
+test('both languages show Henry G, link to About and retain the GitHub account', () => {
+  const profile = 'https://github.com/HaibaraAIsuki';
+  for (const [base, label] of [['/', 'About me'], ['/zh/', '关于我']]) {
+    const page = html(base);
+    const about = base + 'about/';
+    assert.ok(page.includes('<title>Henry G</title>'), base);
+    assert.ok(page.includes('property="og:title" content="Henry G"'), base);
+    assert.match(main(base), /<h1[^>]*>Henry G<\/h1>/);
+    assert.ok(page.split('</header>')[0].includes('href="' + about + '"'), base);
+    assert.ok(main(base).includes('href="' + about + '">' + label), base);
+    assert.ok(main(about).includes('Henry G'), about);
+    assert.ok(main(about).includes('href="' + profile + '/haibaraaisuki.github.io"'), about);
+    for (const path of [base, about]) {
+      assert.ok(main(path).includes('href="' + profile + '"'), path);
+      assert.match(html(path), /<footer[^>]*>.*?© \d{4} Henry G/s);
+    }
+    assert.ok(html(base + 'rss.xml').includes('<channel><title>Henry G · '), base);
   }
 });
 

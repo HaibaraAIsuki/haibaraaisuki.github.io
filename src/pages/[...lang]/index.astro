@@ -22,8 +22,8 @@ const [day, night] = await Promise.all([portrait, nightPortrait].map(src =>
       <p class="roles">{t.engineer}<span aria-hidden="true">/</span>{t.artist}</p>
       <p>{t.intro}</p>
       <div class="links">
+        <a class="about-me" href={home(lang) + 'about/'}>{t.aboutMe} <Icon icon="next" size={15}/></a>
         <a href={github}><Icon icon="github" size={18}/> GitHub <Icon icon="upRight" size={13}/></a>
-        <a href={home(lang) + 'about/'}>{t.nav[3]} <Icon icon="next" size={15}/></a>
       </div>
     </div>
     <div class="portrait" aria-hidden="true" style={{
