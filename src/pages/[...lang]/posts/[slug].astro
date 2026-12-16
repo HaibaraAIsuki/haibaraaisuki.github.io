@@ -1,0 +1,59 @@
+---
+import { render } from 'astro:content';
+import Site from '../../../layouts/Site.astro';
+import Icon from '../../../components/Icon.astro';
+import { entries, home, slug, copy, postUrl, formatDate, type Post, type Lang } from '../../../lib/blog';
+
+export async function getStaticPaths() {
+  const posts = await entries();
+  const byId = new Map(posts.map(post => [post.id, post]));
+  return posts.map(post => {
+    const lang = post.id.startsWith('en/') ? 'en' : 'zh';
+    const translation = byId.get((lang === 'en' ? 'zh/' : 'en/') + slug(post));
+    return {
+      params: { lang: lang === 'en' ? undefined : lang, slug: slug(post) },
+      props: { lang, post, alternate: translation ? postUrl(translation) : null },
+    };
+  });
+}
+interface Props { lang: Lang; post: Post; alternate: string | null }
+const { post, lang, alternate } = Astro.props;
+const { Content } = await render(post);
+const { title, category, date, description } = post.data;
+const t = copy[lang];
+---
+<Site lang={lang} title={title} description={description} alternate={alternate}>
+  <article class="page prose" data-copy={t.copy} data-done={t.done} data-failed={t.failed}>
+    <a class="back" href={home(lang) + 'archive/'}><Icon icon="prev" size={16}/> {t.back}</a>
+    <h1>{title}</h1>
+    <div class="meta">
+      <time datetime={date.toISOString()}>{formatDate(date,lang)}</time>
+      <a class="category" href={home(lang) + 'categories/#' + encodeURIComponent(category)}>{category}</a>
+    </div>
+    <Content/>
+  </article>
+</Site>
+<script>
+  const labels = document.querySelector('article')!.dataset;
+  document.querySelectorAll('pre').forEach(block => {
+    const code = block.querySelector('code');
+    if (!code || !navigator.clipboard) return;
+    const copy = document.createElement('button');
+    copy.textContent = labels.copy!;
+    copy.className = 'copy';
+    copy.setAttribute('aria-live', 'polite');
+    copy.onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(code.textContent ?? '');
+        copy.textContent = labels.done!;
+      } catch {
+        copy.textContent = labels.failed!;
+      }
+      setTimeout(() => { copy.textContent = labels.copy!; }, 1800);
+    };
+    const box = document.createElement('div');
+    box.className = 'code';
+    block.before(box);
+    box.append(copy, block);
+  });
+</script>

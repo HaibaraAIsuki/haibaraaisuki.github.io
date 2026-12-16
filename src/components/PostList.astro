@@ -1,0 +1,18 @@
+---
+import { formatDate, home, postUrl, type Lang, type Post } from '../lib/blog';
+import Icon from './Icon.astro';
+interface Props { lang: Lang; posts: Post[] }
+const { lang, posts } = Astro.props;
+---
+<ul class="post-list">
+  {posts.map(post => (
+    <li>
+      <div class="meta">
+        <time datetime={post.data.date.toISOString()}>{formatDate(post.data.date,lang)}</time>
+        <a class="category" href={home(lang) + 'categories/#' + encodeURIComponent(post.data.category)}>{post.data.category}</a>
+      </div>
+      <h3><a href={postUrl(post)}>{post.data.title}<Icon icon="next"/></a></h3>
+      <p>{post.data.description}</p>
+    </li>
+  ))}
+</ul>

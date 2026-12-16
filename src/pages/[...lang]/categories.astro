@@ -1,0 +1,24 @@
+---
+import Site from '../../layouts/Site.astro';
+import PostList from '../../components/PostList.astro';
+import { locales, copy, entries, type Lang } from '../../lib/blog';
+export const getStaticPaths = locales;
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = copy[lang];
+const posts = await entries(lang);
+const categories = [...new Set(posts.map(post => post.data.category))].sort();
+---
+<Site lang={lang} active={1} title={t.nav[1]}>
+  <section class="page">
+    <h1>{t.nav[1]}</h1>
+    <div class="category-links">
+      {categories.map(category => <a href={'#' + encodeURIComponent(category)}>{category}</a>)}
+    </div>
+    {categories.map(category => <section class="group" id={category}>
+      <h2>{category}</h2>
+      <PostList lang={lang} posts={posts.filter(post => post.data.category === category)}/>
+    </section>)}
+    {!posts.length && <p>{t.empty}</p>}
+  </section>
+</Site>

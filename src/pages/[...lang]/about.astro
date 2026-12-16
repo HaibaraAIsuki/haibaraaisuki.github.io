@@ -1,0 +1,24 @@
+---
+import Site from '../../layouts/Site.astro';
+import Icon from '../../components/Icon.astro';
+import { locales, home, copy, name, github, type Lang } from '../../lib/blog';
+export const getStaticPaths = locales;
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = copy[lang];
+---
+<Site lang={lang} active={3} title={t.nav[3]}>
+  <section class="page prose">
+    <h1>{t.nav[3]}</h1>
+    {lang === 'en' ? <>
+      <p>Hi, I’m {name}. I use this notebook to keep track of programming problems and the small pieces of code that helped solve them.</p>
+      <p>I write primarily in English. When a Chinese version is available, the language switch in the header takes you straight to it.</p>
+      <p>This blog runs on <a href="https://astro.build/">Astro</a> and GitHub Pages. You can read the <a href={github + '/haibaraaisuki.github.io'}>source code</a> on GitHub.</p>
+    </> : <>
+      <p>你好，我是 {name}。这里记录编程时遇到的具体问题，以及可以动手验证的解法。</p>
+      <p>博客以英文为主。文章有中文版本时，点击页面顶部的语言按钮就能切换到对应译文。</p>
+      <p>本站使用 <a href="https://astro.build/">Astro</a> 构建，托管在 GitHub Pages 上。你可以在 GitHub 查看<a href={github + '/haibaraaisuki.github.io'}>博客源码</a>。</p>
+    </>}
+    <div class="links"><a href={github}><Icon icon="github"/> GitHub</a><a href={home(lang) + 'rss.xml'}><Icon icon="rss"/> {t.rss}</a></div>
+  </section>
+</Site>

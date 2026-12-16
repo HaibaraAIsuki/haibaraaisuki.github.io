@@ -1,0 +1,138 @@
+---
+import '@fontsource-variable/inter';
+import '@fontsource/ibm-plex-mono/latin-400.css';
+import '../styles/site.css';
+import Icon from '../components/Icon.astro';
+import { type Lang, copy, entries, home, name, postUrl } from '../lib/blog';
+
+interface Props {
+  lang: Lang;
+  active?: number;
+  title?: string;
+  description?: string;
+  alternate?: string | null;
+  missing?: boolean;
+}
+const { lang, active, title, description, alternate, missing } = Astro.props;
+const t = copy[lang];
+const base = home(lang);
+const other = lang === 'en' ? 'zh' : 'en';
+const otherPage = alternate === undefined ? home(other) + Astro.url.pathname.slice(base.length) : alternate;
+const paths = ['', 'categories/', 'archive/', 'about/'];
+const pageTitle = (title ?? t.title) + ' · ' + name;
+const posts = await entries(lang);
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang={lang === 'zh' ? 'zh-CN' : 'en'}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description ?? t.intro} />
+    <title>{pageTitle}</title>
+    {missing ? <meta name="robots" content="noindex" /> : <>
+      <link rel="canonical" href={canonical} />
+      <link rel="alternate" hreflang={lang} href={canonical} />
+      {otherPage && <link rel="alternate" hreflang={other} href={new URL(otherPage, Astro.site)}/>}
+      <meta property="og:url" content={canonical} />
+      <meta property="og:title" content={pageTitle} />
+      <meta property="og:description" content={description ?? t.intro} />
+    </>}
+    <link rel="icon" type="image/svg+xml" href="/cat.svg" />
+    <link rel="alternate" type="application/rss+xml" href={base + 'rss.xml'} title={pageTitle} />
+    <script is:inline>
+      let mode;
+      try { mode = localStorage.getItem('theme'); } catch {}
+      document.documentElement.dataset.theme = mode || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">{t.skip}</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href={base}><img src="/cat.svg" width="34" height="34" alt="" />{name}</a>
+        <nav id="nav">
+          {t.nav.map((label, i) => <a href={base + paths[i]} aria-current={active === i ? 'page' : undefined}>{label}</a>)}
+        </nav>
+        <div class="tools">
+          <button id="search" title={t.search + ' (/)'} aria-label={t.search}><Icon icon="search"/></button>
+          <button id="theme" title={t.theme} aria-label={t.theme}>
+            <Icon icon="moon"/><Icon icon="sun"/>
+          </button>
+          <a class="lang" href={otherPage || home(other)} lang={other} hreflang={other} title={otherPage ? undefined : t.fallback}>
+            <Icon icon="globe" size={17}/>{lang === 'en' ? '中文' : 'EN'}
+          </a>
+          <button id="menu" aria-label={t.menu} aria-controls="nav" aria-expanded="false"><Icon icon="menu"/></button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap" id="main"><slot /></main>
+    <footer class="wrap">
+      <span>© {new Date().getUTCFullYear()} {name}</span>
+      <a href={base + 'rss.xml'}><Icon icon="rss" size={15}/>{t.rss}</a>
+    </footer>
+    <dialog aria-label={t.search} id="find">
+      <div class="query">
+        <Icon icon="search" />
+        <input type="search" aria-label={t.search} placeholder={t.placeholder} autofocus />
+        <button aria-label={t.close}><Icon icon="close"/></button>
+      </div>
+      <ul>
+        {posts.map(post => <li data-content={post.data.description}>
+          <a href={postUrl(post)}>{post.data.title}<small>{post.data.category}</small></a>
+        </li>)}
+      </ul>
+      <p hidden={posts.length > 0} role="status">{t.empty}</p>
+    </dialog>
+    <script>
+      const $ = (id: string) => document.getElementById(id)!;
+      const root = document.documentElement;
+      $('theme').onclick = () => {
+        const mode = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        root.dataset.theme = mode;
+        try { localStorage.setItem('theme', mode); } catch {}
+      };
+      const menu = $('menu');
+      const toggleMenu = (open: boolean) => {
+        menu.setAttribute('aria-expanded', String(open));
+        $('nav').classList.toggle('show', open);
+      };
+      menu.onclick = () => toggleMenu(menu.getAttribute('aria-expanded') !== 'true');
+      const dialog = $('find') as HTMLDialogElement;
+      const field = dialog.querySelector('input')!;
+      const results = Array.from(dialog.querySelectorAll('li'));
+      const search = () => {
+        const keyword = field.value.toLowerCase().trim();
+        for (const row of results) {
+          row.hidden = !(row.textContent + ' ' + row.dataset.content).toLowerCase().includes(keyword);
+        }
+        dialog.querySelector('p')!.hidden = results.some(row => !row.hidden);
+      };
+      field.oninput = search;
+      field.onkeydown = event => {
+        if (event.key === 'Escape') {
+          event.preventDefault();
+          dialog.close();
+        }
+        if (event.key === 'Enter') dialog.querySelector<HTMLAnchorElement>('li:not([hidden]) a')?.click();
+      };
+      const show = () => {
+        toggleMenu(false);
+        field.value = '';
+        search();
+        dialog.showModal();
+        field.focus();
+      };
+      $('search').onclick = show;
+      dialog.querySelector('button')!.onclick = () => dialog.close();
+      dialog.onclick = event => { if (event.target === dialog) dialog.close(); };
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape') toggleMenu(false);
+        if (!dialog.open && event.key === '/' && !event.ctrlKey && !event.metaKey && !event.altKey) {
+          event.preventDefault();
+          show();
+        }
+      });
+    </script>
+  </body>
+</html>

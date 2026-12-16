@@ -1,0 +1,93 @@
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { test } from 'node:test';
+import { parseFrontmatter } from 'astro/markdown';
+
+const origin = 'https://haibaraaisuki.github.io';
+const read = path => readFileSync(path, 'utf8');
+const built = path => 'dist' + path + (path.endsWith('/') ? 'index.html' : '');
+const html = path => read(built(path));
+const sitemap = read('dist/sitemap-0.xml');
+const main = path => html(path).split('<main')[1].split('</main>')[0];
+const pages = readdirSync('dist', { recursive: true })
+  .filter(file => file.endsWith('.html'))
+  .map(file => '/' + file.replaceAll('\\', '/').replace(/index\.html$/, ''));
+
+test('all local navigation, styles, images and fragment targets exist', () => {
+  assert.ok(pages.includes('/') && pages.includes('/zh/'));
+  for (const path of pages) {
+    const page = html(path);
+    const refs = page.matchAll(/<(?:a|link|img|script)\s[^>]*?\b(?:href|src)="([^"]+)"/g);
+    for (const [, ref] of refs) {
+      const url = new URL(ref, origin + path);
+      if (url.origin !== origin) continue;
+      const target = decodeURIComponent(url.pathname);
+      assert.ok(existsSync(built(target)), path + ' → ' + ref);
+      if (url.hash && target.endsWith('/')) {
+        const anchor = decodeURIComponent(url.hash.slice(1));
+        assert.ok(html(target).includes('id="' + anchor + '"'), path + ' → ' + ref);
+      }
+    }
+    if (path === '/404.html') {
+      assert.match(page, /noindex/);
+      assert.ok(!sitemap.includes('/404'));
+    } else {
+      assert.ok(page.includes('rel="canonical" href="' + origin + path + '"'), path);
+      assert.ok(sitemap.includes('<loc>' + origin + path + '</loc>'), path);
+    }
+  }
+});
+
+const content = ['en', 'zh'].flatMap(lang => {
+  const dir = 'src/posts/' + lang;
+  const base = lang === 'en' ? '/' : '/zh/';
+  return readdirSync(dir).filter(file => file.endsWith('.md')).map(file => {
+    const { frontmatter: data, content } = parseFrontmatter(read(dir + '/' + file));
+    const path = base + 'posts/' + file.slice(0,-3) + '/';
+    return { lang, file, path, data, content };
+  });
+});
+const published = content.filter(post => !post.data.draft);
+test('only published posts get routes and reciprocal translation links', () => {
+  const routes = pages.filter(path => path.includes('/posts/'));
+  assert.ok(published.length > 0);
+  assert.deepEqual(routes.sort(), published.map(post => post.path).sort());
+  for (const post of published) {
+    const other = post.lang === 'en' ? 'zh' : 'en';
+    const translation = published.find(item => item.lang === other && item.file === post.file);
+    const destination = translation?.path ?? (other === 'zh' ? '/zh/' : '/');
+    const page = html(post.path);
+    assert.ok(page.includes('class="lang" href="' + destination + '"'), post.path);
+    assert.equal(page.includes('rel="alternate" hreflang="' + other + '"'), !!translation, post.path);
+    if (/^```js(?:\s|$)/m.test(post.content)) {
+      assert.match(main(post.path), /<pre[^>]*data-language="js"><code><span/);
+    }
+  }
+});
+
+for (const lang of ['en', 'zh']) {
+  test(lang + ' home, archive, categories and RSS use this language and newest-first dates', () => {
+    const base = lang === 'en' ? '/' : '/zh/';
+    const home = main(base);
+    const archive = main(base + 'archive/');
+    const categories = main(base + 'categories/');
+    const rss = html(base + 'rss.xml');
+    const posts = published.filter(p => p.lang === lang).sort((a,b) =>
+      Date.parse(b.data.date) - Date.parse(a.data.date) || a.file.localeCompare(b.file));
+    const expected = posts.map(post => post.path);
+    const links = fragment => Array.from(fragment.matchAll(/href="([^"]*\/posts\/[^"]+)"/g), m => m[1]);
+    assert.ok(html(base).includes('<html lang="' + (lang === 'zh' ? 'zh-CN' : 'en') + '"'));
+    assert.deepEqual(links(home), expected.slice(0,6));
+    assert.deepEqual(links(archive), expected);
+    assert.deepEqual(links(categories).sort(), [...expected].sort());
+    assert.ok(rss.includes('<language>' + lang + '</language>'));
+    assert.deepEqual(Array.from(rss.matchAll(/<item>.*?<link>([^<]+)<\/link>/gs), m => m[1]),
+      expected.map(path => origin + path));
+    for (const { path, data } of posts) {
+      const date = new Date(data.date);
+      assert.ok(archive.includes('<h2>' + date.getUTCFullYear() + '</h2>'));
+      assert.ok(main(path).includes('datetime="' + date.toISOString() + '"'));
+      assert.ok(main(path).includes('categories/#' + encodeURIComponent(data.category)));
+    }
+  });
+}
