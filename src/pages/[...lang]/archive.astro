@@ -22,6 +22,6 @@ const years = [...new Set(posts.map(post => post.data.date.getUTCFullYear()))];
         )}
       </ul>
     </section>)}
-    {!posts.length && <p>{t.empty}</p>}
+    {!posts.length && <p>{t.unpublished}</p>}
   </section>
 </Site>

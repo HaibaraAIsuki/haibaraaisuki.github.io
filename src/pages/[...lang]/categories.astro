@@ -19,6 +19,6 @@ const categories = [...new Set(posts.map(post => post.data.category))].sort();
       <h2>{category}</h2>
       <PostList lang={lang} posts={posts.filter(post => post.data.category === category)}/>
     </section>)}
-    {!posts.length && <p>{t.empty}</p>}
+    {!posts.length && <p>{t.unpublished}</p>}
   </section>
 </Site>

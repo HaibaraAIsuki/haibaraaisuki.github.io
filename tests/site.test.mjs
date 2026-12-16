@@ -50,8 +50,14 @@ const content = ['en', 'zh'].flatMap(lang => {
 const published = content.filter(post => !post.data.draft);
 test('only published posts get routes and reciprocal translation links', () => {
   const routes = pages.filter(path => path.includes('/posts/'));
-  assert.ok(published.length > 0);
+  if (process.env.BLOG_FIXTURE === '1') {
+    assert.ok(published.length > 0);
+    assert.equal(published.length, 3);
+    assert.equal(content.length, 4);
+  }
   assert.deepEqual(routes.sort(), published.map(post => post.path).sort());
+  const indexed = Array.from(sitemap.matchAll(/<loc>[^<]*?(\/(?:zh\/)?posts\/[^<]+)<\/loc>/g), m => m[1]);
+  assert.deepEqual(indexed.sort(), routes);
   for (const post of published) {
     const other = post.lang === 'en' ? 'zh' : 'en';
     const translation = published.find(item => item.lang === other && item.file === post.file);
@@ -80,6 +86,15 @@ for (const lang of ['en', 'zh']) {
     assert.deepEqual(links(home), expected.slice(0,6));
     assert.deepEqual(links(archive), expected);
     assert.deepEqual(links(categories).sort(), [...expected].sort());
+    for (const path of pages.filter(path => path.startsWith('/zh/') === (lang === 'zh'))) {
+      const dialog = html(path).split('<dialog')[1].split('</dialog>')[0];
+      assert.deepEqual(links(dialog), expected, path + ' search index');
+    }
+    if (posts.length === 0) {
+      const empty = lang === 'en' ? 'No posts yet.' : '暂无文章。';
+      for (const section of [home, archive, categories]) assert.ok(section.includes(empty));
+      assert.doesNotMatch(rss, /<item\b/);
+    }
     assert.ok(rss.includes('<language>' + lang + '</language>'));
     assert.deepEqual(Array.from(rss.matchAll(/<item>.*?<link>([^<]+)<\/link>/gs), m => m[1]),
       expected.map(path => origin + path));

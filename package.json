@@ -10,7 +10,7 @@
     "build": "astro build",
     "check": "astro check",
     "preview": "astro preview",
-    "test": "node --test tests/*.test.mjs"
+    "test": "node --test tests/*.test.mjs && node tests/with-posts.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "4.0.20",

@@ -1,0 +1,33 @@
+// Exercise real article pages even when there are no published posts.
+// Build in a separate project so these files cannot enter the Pages artifact.
+import { execFileSync } from 'node:child_process';
+import { cpSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+
+const scratch = resolve('.local');
+mkdirSync(scratch, { recursive: true });
+const cwd = mkdtempSync(join(scratch, 'blog-test-'));
+const post = (file, date, draft = false) => {
+  writeFileSync(join(cwd, 'src/posts', file + '.md'), [
+    '---', 'title: ' + file, 'description: Search fixture',
+    'date: ' + date, 'category: Web', 'draft: ' + draft, '---',
+    '```js', 'const answer = 42;', '```',
+  ].join('\n'));
+};
+
+try {
+  for (const file of ['astro.config.mjs', 'package.json', 'tsconfig.json', 'public', 'src']) {
+    cpSync(file, join(cwd, file), { recursive: true, filter: path => resolve(path) !== resolve('src/posts') });
+  }
+  for (const lang of ['en', 'zh']) mkdirSync(join(cwd, 'src/posts', lang), { recursive: true });
+  post('en/paired', '2025-12-31');
+  post('zh/paired', '2025-12-31');
+  post('en/solo', '2026-01-01');
+  post('zh/solo', '2026-01-01', true);
+  const env = { ...process.env, BLOG_FIXTURE: '1', TZ: 'America/Los_Angeles' };
+  console.log('Checking translated posts, drafts and a missing translation in isolation');
+  execFileSync(process.execPath, [resolve('node_modules/astro/bin/astro.mjs'), 'build'], { cwd, env, stdio: 'inherit' });
+  execFileSync(process.execPath, ['--test', resolve('tests/site.test.mjs')], { cwd, env, stdio: 'inherit' });
+} finally {
+  rmSync(cwd, { recursive: true, force: true });
+}
