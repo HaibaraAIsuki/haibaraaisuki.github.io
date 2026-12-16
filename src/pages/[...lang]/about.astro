@@ -11,11 +11,15 @@ const t = copy[lang];
   <section class="page prose">
     <h1>{t.nav[3]}</h1>
     {lang === 'en' ? <>
-      <p>Hi, I’m {name}. I use this notebook to keep track of programming problems and the small pieces of code that helped solve them.</p>
+      <p>Hi, I’m {name}, a chip engineer and animator.</p>
+      <p>In my hardware notes, I write about RTL design and verification. I like to show the trade-offs, the waveforms, and the tests behind a design decision.</p>
+      <p>In animation, I think about timing in frames. How long should a pose hold? What changes if I move a keyframe forward by one frame?</p>
       <p>I write primarily in English. When a Chinese version is available, the language switch in the header takes you straight to it.</p>
       <p>This blog runs on <a href="https://astro.build/">Astro</a> and GitHub Pages. You can read the <a href={github + '/haibaraaisuki.github.io'}>source code</a> on GitHub.</p>
     </> : <>
-      <p>你好，我是 {name}。这里记录编程时遇到的具体问题，以及可以动手验证的解法。</p>
+      <p>你好，我是 {name}，一名芯片工程师，也是一名动画师。</p>
+      <p>硬件笔记主要写 RTL 设计和验证。我想把设计时做过的取舍、仿真波形和测试结果放在一起，方便回头查阅。</p>
+      <p>做动画时，我也很在意时间。一个姿势该停几帧？把一个关键帧往前移一格，动作的感觉会有什么变化？</p>
       <p>博客以英文为主。文章有中文版本时，点击页面顶部的语言按钮就能切换到对应译文。</p>
       <p>本站使用 <a href="https://astro.build/">Astro</a> 构建，托管在 GitHub Pages 上。你可以在 GitHub 查看<a href={github + '/haibaraaisuki.github.io'}>博客源码</a>。</p>
     </>}

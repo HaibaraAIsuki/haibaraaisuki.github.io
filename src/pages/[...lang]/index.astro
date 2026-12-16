@@ -1,25 +1,35 @@
 ---
+import { getImage } from 'astro:assets';
+import portrait from '../../assets/wind.png';
+import nightPortrait from '../../assets/wind-night.png';
 import Site from '../../layouts/Site.astro';
 import PostList from '../../components/PostList.astro';
 import Icon from '../../components/Icon.astro';
-import { locales, home, github, entries, copy, type Lang } from '../../lib/blog';
+import { locales, home, github, entries, copy, name, type Lang } from '../../lib/blog';
 export const getStaticPaths = locales;
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = copy[lang];
 const posts = await entries(lang);
+const [day, night] = await Promise.all([portrait, nightPortrait].map(src =>
+  getImage({ src, width: 840, format: 'webp', quality: 86 })
+));
 ---
 <Site lang={lang} active={0}>
   <section class="hero">
-    <div>
-      <h1>{t.title}<span class="cursor" aria-hidden="true">_</span></h1>
+    <div class="bio">
+      <h1 lang="en">{name}</h1>
+      <p class="roles">{t.engineer}<span aria-hidden="true">/</span>{t.artist}</p>
       <p>{t.intro}</p>
       <div class="links">
         <a href={github}><Icon icon="github" size={18}/> GitHub <Icon icon="upRight" size={13}/></a>
-        <a href={home(lang) + 'rss.xml'}><Icon icon="rss" size={18}/> {t.rss}</a>
+        <a href={home(lang) + 'about/'}>{t.nav[3]} <Icon icon="next" size={15}/></a>
       </div>
     </div>
-    <img src="/desk.svg" width="420" height="250" alt="" fetchpriority="high" />
+    <div class="portrait" aria-hidden="true" style={{
+      '--day': `url(${day.src})`,
+      '--night': `url(${night.src})`,
+    }}></div>
   </section>
   <section class="latest">
     <div class="section-title">

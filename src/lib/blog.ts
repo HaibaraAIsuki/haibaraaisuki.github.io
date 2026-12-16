@@ -27,7 +27,8 @@ export function formatDate(date: Date, lang: Lang) {
 export const copy = {
   en: {
     nav: ['Home','Categories','Archive','About'],
-    intro: 'A personal blog about programming, developer tools, and building for the web.',
+    engineer: 'Chip engineer', artist: 'Animator',
+    intro: 'I write about RTL design and verification, with occasional notes on animation and timing.',
     title: 'Technical Notes',
     latest: 'Latest posts', archive: 'View archive', back: 'All posts',
     unpublished: 'No posts yet.',
@@ -38,7 +39,8 @@ export const copy = {
   },
   zh: {
     nav: ['首页','分类','归档','关于'],
-    intro: '记录编程、开发工具和网站搭建中的问题与解法。',
+    engineer: '芯片工程师', artist: '动画师',
+    intro: '主要写 RTL 设计与硬件验证，偶尔也聊聊动画里的动作和节奏。',
     title: '技术笔记',
     latest: '最新文章', archive: '查看归档', back: '全部文章',
     unpublished: '暂无文章。',

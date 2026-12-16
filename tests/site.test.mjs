@@ -38,6 +38,24 @@ test('all local navigation, styles, images and fragment targets exist', () => {
   }
 });
 
+test('both homepages lead with chip engineering and keep the illustration off reading pages', () => {
+  for (const [base, engineer, artist] of [['/', 'Chip engineer', 'Animator'], ['/zh/', '芯片工程师', '动画师']]) {
+    const home = main(base);
+    const bio = home.split('</section>')[0].replace(/<[^>]+>/g, ' ');
+    assert.ok(bio.includes('HaibaraAIsuki') && bio.includes(engineer) && bio.includes(artist), base);
+    assert.ok(bio.indexOf(engineer) < bio.indexOf(artist), base);
+    const assets = new Set(Array.from(home.matchAll(/url\((\/[^)]+\.webp)\)/g), m => m[1]));
+    assert.equal(assets.size, 2, base + ' light and dark illustrations');
+    for (const asset of assets) {
+      const bytes = readFileSync(built(asset));
+      assert.equal(bytes.toString('ascii', 8, 12), 'WEBP', asset);
+    }
+  }
+  for (const path of pages.filter(path => !['/', '/zh/'].includes(path))) {
+    assert.doesNotMatch(main(path), /class="portrait"/, path);
+  }
+});
+
 const content = ['en', 'zh'].flatMap(lang => {
   const dir = 'src/posts/' + lang;
   const base = lang === 'en' ? '/' : '/zh/';
