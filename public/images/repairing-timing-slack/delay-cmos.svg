@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="353" viewBox="0 0 760 353">
+<rect x="0" y="0" width="760" height="353" fill="#f6f8fc" rx="12" stroke="none" stroke-width="2"/>
+<path d="M46 70 L701 70" fill="none" stroke="#bd3927" stroke-width="3" stroke-dasharray="none"/>
+<path d="M46 268 L701 268" fill="none" stroke="#2258ab" stroke-width="3" stroke-dasharray="none"/>
+<text x="33" y="51" font-family="system-ui,sans-serif" font-size="18" font-weight="650" fill="#bd3927" text-anchor="start">VDD</text>
+<text x="33" y="296" font-family="system-ui,sans-serif" font-size="18" font-weight="650" fill="#2258ab" text-anchor="start">VSS</text>
+<path d="M145 82 L145 91" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M145 91 L131 91" fill="none" stroke="#526880" stroke-width="3" stroke-dasharray="none"/>
+<path d="M131 90 L131 138" fill="none" stroke="#526880" stroke-width="4" stroke-dasharray="none"/>
+<path d="M131 137 L145 137" fill="none" stroke="#526880" stroke-width="3" stroke-dasharray="none"/>
+<path d="M145 137 L145 146" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M122 92 L122 136" fill="none" stroke="#183047" stroke-width="3" stroke-dasharray="none"/>
+<path d="M80 114 L122 114" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="115" cy="114" r="6" fill="white" stroke="#183047" stroke-width="2"/>
+<text x="157" y="120" font-family="system-ui,sans-serif" font-size="17" font-weight="650" fill="#526880" text-anchor="start">P0</text>
+<path d="M145 192 L145 201" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M145 201 L131 201" fill="none" stroke="#007868" stroke-width="3" stroke-dasharray="none"/>
+<path d="M131 200 L131 248" fill="none" stroke="#007868" stroke-width="4" stroke-dasharray="none"/>
+<path d="M131 247 L145 247" fill="none" stroke="#007868" stroke-width="3" stroke-dasharray="none"/>
+<path d="M145 247 L145 256" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M122 202 L122 246" fill="none" stroke="#183047" stroke-width="3" stroke-dasharray="none"/>
+<path d="M80 224 L122 224" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<text x="157" y="230" font-family="system-ui,sans-serif" font-size="17" font-weight="650" fill="#007868" text-anchor="start">N0</text>
+<path d="M145 146 L145 192" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M80 114 L80 224" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="145" cy="169" r="4" fill="#183047" stroke="none" stroke-width="2"/>
+<circle cx="80" cy="169" r="4" fill="#183047" stroke="none" stroke-width="2"/>
+<path d="M145 70 L145 82" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M145 256 L145 268" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="145" cy="70" r="4" fill="#bd3927" stroke="none" stroke-width="2"/>
+<circle cx="145" cy="268" r="4" fill="#2258ab" stroke="none" stroke-width="2"/>
+<path d="M145 169 L244 169" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<text x="145" y="49" font-family="system-ui,sans-serif" font-size="19" font-weight="600" fill="#526880" text-anchor="middle">130 nm</text>
+<text x="197" y="157" font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="#183047" text-anchor="middle">net1</text>
+<text x="197" y="200" font-family="system-ui,sans-serif" font-size="23" font-weight="600" fill="#007868" text-anchor="middle">0</text>
+<path d="M309 82 L309 91" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M309 91 L295 91" fill="none" stroke="#007868" stroke-width="3" stroke-dasharray="none"/>
+<path d="M295 90 L295 138" fill="none" stroke="#007868" stroke-width="4" stroke-dasharray="none"/>
+<path d="M295 137 L309 137" fill="none" stroke="#007868" stroke-width="3" stroke-dasharray="none"/>
+<path d="M309 137 L309 146" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M286 92 L286 136" fill="none" stroke="#183047" stroke-width="3" stroke-dasharray="none"/>
+<path d="M244 114 L286 114" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="279" cy="114" r="6" fill="white" stroke="#183047" stroke-width="2"/>
+<text x="321" y="120" font-family="system-ui,sans-serif" font-size="17" font-weight="650" fill="#007868" text-anchor="start">P1</text>
+<path d="M309 192 L309 201" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M309 201 L295 201" fill="none" stroke="#526880" stroke-width="3" stroke-dasharray="none"/>
+<path d="M295 200 L295 248" fill="none" stroke="#526880" stroke-width="4" stroke-dasharray="none"/>
+<path d="M295 247 L309 247" fill="none" stroke="#526880" stroke-width="3" stroke-dasharray="none"/>
+<path d="M309 247 L309 256" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M286 202 L286 246" fill="none" stroke="#183047" stroke-width="3" stroke-dasharray="none"/>
+<path d="M244 224 L286 224" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<text x="321" y="230" font-family="system-ui,sans-serif" font-size="17" font-weight="650" fill="#526880" text-anchor="start">N1</text>
+<path d="M309 146 L309 192" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M244 114 L244 224" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="309" cy="169" r="4" fill="#183047" stroke="none" stroke-width="2"/>
+<circle cx="244" cy="169" r="4" fill="#183047" stroke="none" stroke-width="2"/>
+<path d="M309 70 L309 82" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M309 256 L309 268" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="309" cy="70" r="4" fill="#bd3927" stroke="none" stroke-width="2"/>
+<circle cx="309" cy="268" r="4" fill="#2258ab" stroke="none" stroke-width="2"/>
+<path d="M309 169 L408 169" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<text x="309" y="49" font-family="system-ui,sans-serif" font-size="19" font-weight="600" fill="#975618" text-anchor="middle">500 nm</text>
+<text x="361" y="157" font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="#183047" text-anchor="middle">net2</text>
+<text x="361" y="200" font-family="system-ui,sans-serif" font-size="23" font-weight="600" fill="#007868" text-anchor="middle">1</text>
+<path d="M473 82 L473 91" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M473 91 L459 91" fill="none" stroke="#526880" stroke-width="3" stroke-dasharray="none"/>
+<path d="M459 90 L459 138" fill="none" stroke="#526880" stroke-width="4" stroke-dasharray="none"/>
+<path d="M459 137 L473 137" fill="none" stroke="#526880" stroke-width="3" stroke-dasharray="none"/>
+<path d="M473 137 L473 146" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M450 92 L450 136" fill="none" stroke="#183047" stroke-width="3" stroke-dasharray="none"/>
+<path d="M408 114 L450 114" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="443" cy="114" r="6" fill="white" stroke="#183047" stroke-width="2"/>
+<text x="485" y="120" font-family="system-ui,sans-serif" font-size="17" font-weight="650" fill="#526880" text-anchor="start">P2</text>
+<path d="M473 192 L473 201" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M473 201 L459 201" fill="none" stroke="#007868" stroke-width="3" stroke-dasharray="none"/>
+<path d="M459 200 L459 248" fill="none" stroke="#007868" stroke-width="4" stroke-dasharray="none"/>
+<path d="M459 247 L473 247" fill="none" stroke="#007868" stroke-width="3" stroke-dasharray="none"/>
+<path d="M473 247 L473 256" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M450 202 L450 246" fill="none" stroke="#183047" stroke-width="3" stroke-dasharray="none"/>
+<path d="M408 224 L450 224" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<text x="485" y="230" font-family="system-ui,sans-serif" font-size="17" font-weight="650" fill="#007868" text-anchor="start">N2</text>
+<path d="M473 146 L473 192" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M408 114 L408 224" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="473" cy="169" r="4" fill="#183047" stroke="none" stroke-width="2"/>
+<circle cx="408" cy="169" r="4" fill="#183047" stroke="none" stroke-width="2"/>
+<path d="M473 70 L473 82" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M473 256 L473 268" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="473" cy="70" r="4" fill="#bd3927" stroke="none" stroke-width="2"/>
+<circle cx="473" cy="268" r="4" fill="#2258ab" stroke="none" stroke-width="2"/>
+<path d="M473 169 L572 169" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<text x="473" y="49" font-family="system-ui,sans-serif" font-size="19" font-weight="600" fill="#975618" text-anchor="middle">500 nm</text>
+<text x="525" y="157" font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="#183047" text-anchor="middle">net3</text>
+<text x="525" y="200" font-family="system-ui,sans-serif" font-size="23" font-weight="600" fill="#007868" text-anchor="middle">0</text>
+<path d="M637 82 L637 91" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M637 91 L623 91" fill="none" stroke="#007868" stroke-width="3" stroke-dasharray="none"/>
+<path d="M623 90 L623 138" fill="none" stroke="#007868" stroke-width="4" stroke-dasharray="none"/>
+<path d="M623 137 L637 137" fill="none" stroke="#007868" stroke-width="3" stroke-dasharray="none"/>
+<path d="M637 137 L637 146" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M614 92 L614 136" fill="none" stroke="#183047" stroke-width="3" stroke-dasharray="none"/>
+<path d="M572 114 L614 114" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="607" cy="114" r="6" fill="white" stroke="#183047" stroke-width="2"/>
+<text x="649" y="120" font-family="system-ui,sans-serif" font-size="17" font-weight="650" fill="#007868" text-anchor="start">P3</text>
+<path d="M637 192 L637 201" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M637 201 L623 201" fill="none" stroke="#526880" stroke-width="3" stroke-dasharray="none"/>
+<path d="M623 200 L623 248" fill="none" stroke="#526880" stroke-width="4" stroke-dasharray="none"/>
+<path d="M623 247 L637 247" fill="none" stroke="#526880" stroke-width="3" stroke-dasharray="none"/>
+<path d="M637 247 L637 256" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M614 202 L614 246" fill="none" stroke="#183047" stroke-width="3" stroke-dasharray="none"/>
+<path d="M572 224 L614 224" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<text x="649" y="230" font-family="system-ui,sans-serif" font-size="17" font-weight="650" fill="#526880" text-anchor="start">N3</text>
+<path d="M637 146 L637 192" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M572 114 L572 224" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="637" cy="169" r="4" fill="#183047" stroke="none" stroke-width="2"/>
+<circle cx="572" cy="169" r="4" fill="#183047" stroke="none" stroke-width="2"/>
+<path d="M637 70 L637 82" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M637 256 L637 268" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="637" cy="70" r="4" fill="#bd3927" stroke="none" stroke-width="2"/>
+<circle cx="637" cy="268" r="4" fill="#2258ab" stroke="none" stroke-width="2"/>
+<path d="M637 169 L736 169" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<text x="637" y="49" font-family="system-ui,sans-serif" font-size="19" font-weight="600" fill="#526880" text-anchor="middle">130 nm</text>
+<text x="689" y="157" font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="#183047" text-anchor="middle">X</text>
+<text x="689" y="200" font-family="system-ui,sans-serif" font-size="23" font-weight="600" fill="#007868" text-anchor="middle">1</text>
+<path d="M26 169 L80 169" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<text x="47" y="157" font-family="system-ui,sans-serif" font-size="19" font-weight="600" fill="#183047" text-anchor="middle">A</text>
+<text x="47" y="200" font-family="system-ui,sans-serif" font-size="23" font-weight="600" fill="#007868" text-anchor="middle">1</text>
+<text x="380" y="328" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#183047" text-anchor="middle">sg13cmos5l_dlygate4sd3_1</text>
+</svg>

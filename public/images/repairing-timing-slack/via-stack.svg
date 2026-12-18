@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="365" viewBox="0 0 760 365">
+<rect x="0" y="0" width="760" height="365" fill="#f6f8fc" rx="12" stroke="none" stroke-width="2"/>
+<text x="134" y="32" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#183047" text-anchor="middle">Metal1</text>
+<polygon points="24.00,264.00 24.00,76.80 52.80,76.80 52.80,136.00 84.00,136.00 84.00,188.80 52.80,188.80 52.80,264.00" fill="#dce4ed"/>
+<polygon points="96.00,284.00 96.00,216.80 127.20,216.80 127.20,185.60 116.00,185.60 116.00,139.20 127.20,139.20 127.20,99.20 103.20,99.20 103.20,45.60 161.60,45.60 161.60,284.00" fill="#6789c5"/>
+<polygon points="117.60,177.60 117.60,147.20 148.00,147.20 148.00,177.60" fill="#ffe697"/>
+<rect x="117.60000000000001" y="147.2" width="30.4" height="30.4" fill="none" rx="0" stroke="#183047" stroke-width="2"/>
+<path d="M117.80000000000001 147.39999999999998 L147.8 177.39999999999998" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M147.8 147.39999999999998 L117.80000000000001 177.39999999999998" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<text x="134" y="312" font-family="system-ui,sans-serif" font-size="19" font-weight="650" fill="#183047" text-anchor="middle">Via1</text>
+<text x="378" y="32" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#183047" text-anchor="middle">Metal2</text>
+<polygon points="360.80,284.00 360.80,185.60 360.00,185.60 360.00,139.20 393.60,139.20 393.60,185.60 392.80,185.60 392.80,284.00" fill="#1d9580"/>
+<polygon points="437.60,284.00 437.60,45.60 469.60,45.60 469.60,284.00" fill="#dce4ed"/>
+<polygon points="361.60,177.60 361.60,147.20 392.00,147.20 392.00,177.60" fill="#ffe697"/>
+<rect x="361.6" y="147.2" width="30.4" height="30.4" fill="none" rx="0" stroke="#183047" stroke-width="2"/>
+<path d="M361.8 147.39999999999998 L391.8 177.39999999999998" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M391.8 147.39999999999998 L361.8 177.39999999999998" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<text x="378" y="312" font-family="system-ui,sans-serif" font-size="19" font-weight="650" fill="#183047" text-anchor="middle">Via1 + Via2</text>
+<text x="622" y="32" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#183047" text-anchor="middle">Metal3</text>
+<polygon points="512.00,284.00 512.00,280.80 732.80,280.80 732.80,284.00" fill="#dce4ed"/>
+<polygon points="512.00,245.60 512.00,213.60 732.80,213.60 732.80,245.60" fill="#dce4ed"/>
+<polygon points="512.00,178.40 512.00,146.40 644.00,146.40 644.00,178.40" fill="#9570bd"/>
+<polygon points="512.00,111.20 512.00,79.20 732.80,79.20 732.80,111.20" fill="#dce4ed"/>
+<polygon points="605.60,177.60 605.60,147.20 636.00,147.20 636.00,177.60" fill="#ffe697"/>
+<rect x="605.5999999999999" y="147.2" width="30.4" height="30.4" fill="none" rx="0" stroke="#183047" stroke-width="2"/>
+<path d="M605.8 147.39999999999998 L635.8 177.39999999999998" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M635.8 147.39999999999998 L605.8 177.39999999999998" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<text x="622" y="312" font-family="system-ui,sans-serif" font-size="19" font-weight="650" fill="#183047" text-anchor="middle">Via2</text>
+<text x="380" y="346" font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="#526880" text-anchor="middle">190 nm × 190 nm</text>
+</svg>

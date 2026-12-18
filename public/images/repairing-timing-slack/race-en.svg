@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320">
+<rect x="0" y="0" width="760" height="320" fill="#f6f8fc" rx="12" stroke="none" stroke-width="2"/>
+<text x="25" y="37" font-family="system-ui,sans-serif" font-size="21" font-weight="700" fill="#183047" text-anchor="start">One rising edge   /   fast corner</text>
+<text x="730" y="37" font-family="system-ui,sans-serif" font-size="20" font-weight="500" fill="#526880" text-anchor="end">ps</text>
+<rect x="407.35" y="132" width="224.82999999999993" height="42" fill="#ffded5" rx="3" stroke="none" stroke-width="2"/>
+<path d="M39 153 L725 153" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M39.0 153 L39.0 160" fill="none" stroke="#526880" stroke-width="1" stroke-dasharray="none"/>
+<text x="39.0" y="181" font-family="system-ui,sans-serif" font-size="15" font-weight="450" fill="#526880" text-anchor="middle">400</text>
+<path d="M76.8 153 L76.8 160" fill="none" stroke="#526880" stroke-width="1" stroke-dasharray="none"/>
+<path d="M114.6 153 L114.6 160" fill="none" stroke="#526880" stroke-width="1" stroke-dasharray="none"/>
+<path d="M152.4 153 L152.4 160" fill="none" stroke="#526880" stroke-width="1" stroke-dasharray="none"/>
+<path d="M190.2 153 L190.2 160" fill="none" stroke="#526880" stroke-width="1" stroke-dasharray="none"/>
+<path d="M228.0 153 L228.0 160" fill="none" stroke="#526880" stroke-width="1" stroke-dasharray="none"/>
+<text x="228.0" y="181" font-family="system-ui,sans-serif" font-size="15" font-weight="450" fill="#526880" text-anchor="middle">500</text>
+<path d="M265.8 153 L265.8 160" fill="none" stroke="#526880" stroke-width="1" stroke-dasharray="none"/>
+<path d="M303.6 153 L303.6 160" fill="none" stroke="#526880" stroke-width="1" stroke-dasharray="none"/>
+<path d="M341.4 153 L341.4 160" fill="none" stroke="#526880" stroke-width="1" stroke-dasharray="none"/>
+<path d="M379.2 153 L379.2 160" fill="none" stroke="#526880" stroke-width="1" stroke-dasharray="none"/>
+<path d="M417.0 153 L417.0 160" fill="none" stroke="#526880" stroke-width="1" stroke-dasharray="none"/>
+<text x="417.0" y="181" font-family="system-ui,sans-serif" font-size="15" font-weight="450" fill="#526880" text-anchor="middle">600</text>
+<path d="M454.8 153 L454.8 160" fill="none" stroke="#526880" stroke-width="1" stroke-dasharray="none"/>
+<path d="M492.6 153 L492.6 160" fill="none" stroke="#526880" stroke-width="1" stroke-dasharray="none"/>
+<path d="M530.4 153 L530.4 160" fill="none" stroke="#526880" stroke-width="1" stroke-dasharray="none"/>
+<path d="M568.2 153 L568.2 160" fill="none" stroke="#526880" stroke-width="1" stroke-dasharray="none"/>
+<path d="M606.0 153 L606.0 160" fill="none" stroke="#526880" stroke-width="1" stroke-dasharray="none"/>
+<text x="606.0" y="181" font-family="system-ui,sans-serif" font-size="15" font-weight="450" fill="#526880" text-anchor="middle">700</text>
+<path d="M643.8 153 L643.8 160" fill="none" stroke="#526880" stroke-width="1" stroke-dasharray="none"/>
+<path d="M681.6 153 L681.6 160" fill="none" stroke="#526880" stroke-width="1" stroke-dasharray="none"/>
+<path d="M719.4 153 L719.4 160" fill="none" stroke="#526880" stroke-width="1" stroke-dasharray="none"/>
+<path d="M118.81 153 L118.81 104" fill="none" stroke="#2258ab" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="118.81" cy="153" r="6" fill="#2258ab" stroke="none" stroke-width="2"/>
+<text x="118.81" y="72" font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="#2258ab" text-anchor="middle">old1.CLK</text>
+<text x="118.81" y="95" font-family="system-ui,sans-serif" font-size="20" font-weight="700" fill="#2258ab" text-anchor="middle">442.230</text>
+<path d="M247.49 153 L247.49 209" fill="none" stroke="#2258ab" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="247.49" cy="153" r="6" fill="#2258ab" stroke="none" stroke-width="2"/>
+<text x="247.49" y="230" font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="#2258ab" text-anchor="middle">old2.CLK</text>
+<text x="247.49" y="253" font-family="system-ui,sans-serif" font-size="20" font-weight="700" fill="#2258ab" text-anchor="middle">510.311</text>
+<path d="M407.35 153 L407.35 104" fill="none" stroke="#bd3927" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="407.35" cy="153" r="6" fill="#bd3927" stroke="none" stroke-width="2"/>
+<text x="407.35" y="72" font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="#bd3927" text-anchor="middle">old2.D ↓</text>
+<text x="407.35" y="95" font-family="system-ui,sans-serif" font-size="20" font-weight="700" fill="#bd3927" text-anchor="middle">594.892</text>
+<path d="M632.18 153 L632.18 209" fill="none" stroke="#007868" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="632.18" cy="153" r="6" fill="#007868" stroke="none" stroke-width="2"/>
+<text x="632.18" y="230" font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="#007868" text-anchor="middle">Earliest allowed</text>
+<text x="632.18" y="253" font-family="system-ui,sans-serif" font-size="20" font-weight="700" fill="#007868" text-anchor="middle">713.850</text>
+<text x="519.765" y="119" font-family="system-ui,sans-serif" font-size="21" font-weight="700" fill="#bd3927" text-anchor="middle">118.958 ps</text>
+<text x="380" y="297" font-family="system-ui,sans-serif" font-size="22" font-weight="600" fill="#bd3927" text-anchor="middle">594.892 − 713.850 = −118.958 ps</text>
+</svg>

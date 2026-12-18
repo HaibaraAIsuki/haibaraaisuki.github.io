@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="660" viewBox="0 0 760 660">
+<rect x="0" y="0" width="760" height="660" fill="#f6f8fc" rx="12" stroke="none" stroke-width="2"/>
+<polygon points="71.00,587.45 71.00,544.55 688.76,544.55 688.76,587.45" fill="#82d7bd"/>
+<polygon points="111.04,481.63 111.04,421.57 352.71,421.57 352.71,481.63" fill="#82d7bd"/>
+<polygon points="515.73,481.63 515.73,435.87 384.17,435.87 384.17,375.81 631.56,375.81 631.56,481.63" fill="#82d7bd"/>
+<polygon points="196.84,254.26 196.84,200.64 111.04,200.64 111.04,140.58 196.84,140.58 196.84,111.26 352.71,111.26 352.71,254.26" fill="#82d7bd"/>
+<polygon points="384.17,271.42 384.17,128.42 514.30,128.42 514.30,111.26 635.85,111.26 635.85,271.42" fill="#82d7bd"/>
+<polygon points="71.00,46.91 71.00,4.01 688.76,4.01 688.76,46.91" fill="#82d7bd"/>
+<polygon points="159.66,507.37 159.66,364.37 155.37,364.37 155.37,317.18 159.66,317.18 159.66,114.84 178.25,114.84 178.25,317.18 202.56,317.18 202.56,364.37 178.25,364.37 178.25,507.37" fill="#f3c369"/>
+<polygon points="432.79,461.61 432.79,348.64 402.04,348.64 402.04,301.45 432.79,301.45 432.79,102.68 504.29,102.68 504.29,301.45 505.00,301.45 505.00,348.64 504.29,348.64 504.29,461.61" fill="#f3c369"/>
+<polygon points="232.59,507.37 232.59,85.52 304.09,85.52 304.09,507.37" fill="#f3c369"/>
+<polygon points="564.35,507.37 564.35,349.36 535.03,349.36 535.03,302.17 562.92,302.17 562.92,85.52 581.51,85.52 581.51,302.17 587.23,302.17 587.23,349.36 582.94,349.36 582.94,507.37" fill="#f3c369"/>
+<rect x="159.66" y="140.57500000000005" width="18.59" height="60.059999999999995" fill="#bd3927" rx="0" stroke="none" stroke-width="2"/>
+<text x="168.95499999999998" y="41" font-family="system-ui,sans-serif" font-size="19" font-weight="600" fill="#183047" text-anchor="middle">130 nm</text>
+<path d="M168.95499999999998 90 L168.95499999999998 140.57500000000005" fill="none" stroke="#183047" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="168.95499999999998" y="79" font-family="system-ui,sans-serif" font-size="17" font-weight="600" fill="#183047" text-anchor="middle">P0</text>
+<rect x="232.58999999999997" y="111.26000000000005" width="71.5" height="143.0" fill="#bd3927" rx="0" stroke="none" stroke-width="2"/>
+<text x="268.34" y="41" font-family="system-ui,sans-serif" font-size="19" font-weight="600" fill="#183047" text-anchor="middle">500 nm</text>
+<path d="M268.34 90 L268.34 111.26000000000005" fill="none" stroke="#183047" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="268.34" y="79" font-family="system-ui,sans-serif" font-size="17" font-weight="600" fill="#183047" text-anchor="middle">P1</text>
+<rect x="432.78999999999996" y="128.42000000000002" width="71.5" height="143.0" fill="#bd3927" rx="0" stroke="none" stroke-width="2"/>
+<text x="468.53999999999996" y="41" font-family="system-ui,sans-serif" font-size="19" font-weight="600" fill="#183047" text-anchor="middle">500 nm</text>
+<path d="M468.53999999999996 90 L468.53999999999996 128.42000000000002" fill="none" stroke="#183047" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="468.53999999999996" y="79" font-family="system-ui,sans-serif" font-size="17" font-weight="600" fill="#183047" text-anchor="middle">P2</text>
+<rect x="562.92" y="111.26000000000005" width="18.59" height="160.16" fill="#bd3927" rx="0" stroke="none" stroke-width="2"/>
+<text x="572.2149999999999" y="41" font-family="system-ui,sans-serif" font-size="19" font-weight="600" fill="#183047" text-anchor="middle">130 nm</text>
+<path d="M572.2149999999999 90 L572.2149999999999 111.26000000000005" fill="none" stroke="#183047" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="572.2149999999999" y="79" font-family="system-ui,sans-serif" font-size="17" font-weight="600" fill="#183047" text-anchor="middle">P3</text>
+<rect x="159.66" y="421.57000000000005" width="18.59" height="60.059999999999995" fill="#bd3927" rx="0" stroke="none" stroke-width="2"/>
+<path d="M168.95499999999998 481.63000000000005 L168.95499999999998 528" fill="none" stroke="#183047" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="168.95499999999998" y="553" font-family="system-ui,sans-serif" font-size="17" font-weight="600" fill="#183047" text-anchor="middle">N0</text>
+<rect x="232.58999999999997" y="421.57000000000005" width="71.5" height="60.059999999999995" fill="#bd3927" rx="0" stroke="none" stroke-width="2"/>
+<path d="M268.34 481.63000000000005 L268.34 528" fill="none" stroke="#183047" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="268.34" y="553" font-family="system-ui,sans-serif" font-size="17" font-weight="600" fill="#183047" text-anchor="middle">N1</text>
+<rect x="432.78999999999996" y="375.81" width="71.5" height="60.059999999999995" fill="#bd3927" rx="0" stroke="none" stroke-width="2"/>
+<path d="M468.53999999999996 435.87 L468.53999999999996 528" fill="none" stroke="#183047" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="468.53999999999996" y="553" font-family="system-ui,sans-serif" font-size="17" font-weight="600" fill="#183047" text-anchor="middle">N2</text>
+<rect x="564.3499999999999" y="375.81" width="18.59" height="105.82" fill="#bd3927" rx="0" stroke="none" stroke-width="2"/>
+<path d="M573.6449999999999 481.63 L573.6449999999999 528" fill="none" stroke="#183047" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="573.6449999999999" y="553" font-family="system-ui,sans-serif" font-size="17" font-weight="600" fill="#183047" text-anchor="middle">N3</text>
+<rect x="98" y="600" width="25" height="25" fill="#82d7bd" rx="4" stroke="none" stroke-width="2"/>
+<text x="134" y="620" font-family="system-ui,sans-serif" font-size="19" font-weight="600" fill="#183047" text-anchor="start">Activ</text>
+<rect x="269" y="600" width="25" height="25" fill="#f3c369" rx="4" stroke="none" stroke-width="2"/>
+<text x="305" y="620" font-family="system-ui,sans-serif" font-size="19" font-weight="600" fill="#183047" text-anchor="start">GatPoly</text>
+<rect x="472" y="600" width="25" height="25" fill="#bd3927" rx="4" stroke="none" stroke-width="2"/>
+<text x="508" y="620" font-family="system-ui,sans-serif" font-size="19" font-weight="600" fill="#183047" text-anchor="start">Activ ∩ GatPoly</text>
+</svg>

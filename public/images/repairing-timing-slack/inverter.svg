@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="346" viewBox="0 0 760 346">
+<rect x="0" y="0" width="760" height="346" fill="#f6f8fc" rx="12" stroke="none" stroke-width="2"/>
+<rect x="17" y="18" width="355" height="307" fill="white" rx="9" stroke="#cedeeb" stroke-width="2"/>
+<path d="M166 74 L166 83" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M166 83 L152 83" fill="none" stroke="#007868" stroke-width="3" stroke-dasharray="none"/>
+<path d="M152 82 L152 130" fill="none" stroke="#007868" stroke-width="4" stroke-dasharray="none"/>
+<path d="M152 129 L166 129" fill="none" stroke="#007868" stroke-width="3" stroke-dasharray="none"/>
+<path d="M166 129 L166 138" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M143 84 L143 128" fill="none" stroke="#183047" stroke-width="3" stroke-dasharray="none"/>
+<path d="M101 106 L143 106" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="136" cy="106" r="6" fill="white" stroke="#183047" stroke-width="2"/>
+<text x="178" y="112" font-family="system-ui,sans-serif" font-size="17" font-weight="650" fill="#007868" text-anchor="start">PMOS</text>
+<path d="M166 184 L166 193" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M166 193 L152 193" fill="none" stroke="#526880" stroke-width="3" stroke-dasharray="none"/>
+<path d="M152 192 L152 240" fill="none" stroke="#526880" stroke-width="4" stroke-dasharray="none"/>
+<path d="M152 239 L166 239" fill="none" stroke="#526880" stroke-width="3" stroke-dasharray="none"/>
+<path d="M166 239 L166 248" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M143 194 L143 238" fill="none" stroke="#183047" stroke-width="3" stroke-dasharray="none"/>
+<path d="M101 216 L143 216" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<text x="178" y="222" font-family="system-ui,sans-serif" font-size="17" font-weight="650" fill="#526880" text-anchor="start">NMOS</text>
+<path d="M166 138 L166 184" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M101 106 L101 216" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="166" cy="161" r="4" fill="#183047" stroke="none" stroke-width="2"/>
+<circle cx="101" cy="161" r="4" fill="#183047" stroke="none" stroke-width="2"/>
+<text x="166" y="51" font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="#183047" text-anchor="middle">VDD</text>
+<path d="M166 59 L166 74" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M166 248 L166 267" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<text x="166" y="290" font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="#183047" text-anchor="middle">VSS</text>
+<path d="M48 161 L101 161" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<text x="68" y="149" font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="#2258ab" text-anchor="middle">A = 0</text>
+<path d="M166 161 L291 161" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M291 161 L291 200" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M274 200 L308 200" fill="none" stroke="#183047" stroke-width="3" stroke-dasharray="none"/>
+<path d="M274 209 L308 209" fill="none" stroke="#183047" stroke-width="3" stroke-dasharray="none"/>
+<path d="M291 209 L291 267" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<text x="291" y="290" font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="#183047" text-anchor="middle">VSS</text>
+<text x="253" y="149" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#007868" text-anchor="middle">Y → 1</text>
+<text x="324" y="212" font-family="system-ui,sans-serif" font-size="19" font-weight="600" fill="#183047" text-anchor="middle">C</text>
+<text x="297" y="186" font-family="system-ui,sans-serif" font-size="23" font-weight="700" fill="#007868" text-anchor="start">↓</text>
+<text x="80" y="256" font-family="system-ui,sans-serif" font-size="16" font-weight="600" fill="#526880" text-anchor="middle">OFF</text>
+<text x="80" y="78" font-family="system-ui,sans-serif" font-size="16" font-weight="600" fill="#007868" text-anchor="middle">ON</text>
+<rect x="388" y="18" width="355" height="307" fill="white" rx="9" stroke="#cedeeb" stroke-width="2"/>
+<path d="M537 74 L537 83" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M537 83 L523 83" fill="none" stroke="#526880" stroke-width="3" stroke-dasharray="none"/>
+<path d="M523 82 L523 130" fill="none" stroke="#526880" stroke-width="4" stroke-dasharray="none"/>
+<path d="M523 129 L537 129" fill="none" stroke="#526880" stroke-width="3" stroke-dasharray="none"/>
+<path d="M537 129 L537 138" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M514 84 L514 128" fill="none" stroke="#183047" stroke-width="3" stroke-dasharray="none"/>
+<path d="M472 106 L514 106" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="507" cy="106" r="6" fill="white" stroke="#183047" stroke-width="2"/>
+<text x="549" y="112" font-family="system-ui,sans-serif" font-size="17" font-weight="650" fill="#526880" text-anchor="start">PMOS</text>
+<path d="M537 184 L537 193" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M537 193 L523 193" fill="none" stroke="#007868" stroke-width="3" stroke-dasharray="none"/>
+<path d="M523 192 L523 240" fill="none" stroke="#007868" stroke-width="4" stroke-dasharray="none"/>
+<path d="M523 239 L537 239" fill="none" stroke="#007868" stroke-width="3" stroke-dasharray="none"/>
+<path d="M537 239 L537 248" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M514 194 L514 238" fill="none" stroke="#183047" stroke-width="3" stroke-dasharray="none"/>
+<path d="M472 216 L514 216" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<text x="549" y="222" font-family="system-ui,sans-serif" font-size="17" font-weight="650" fill="#007868" text-anchor="start">NMOS</text>
+<path d="M537 138 L537 184" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M472 106 L472 216" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="537" cy="161" r="4" fill="#183047" stroke="none" stroke-width="2"/>
+<circle cx="472" cy="161" r="4" fill="#183047" stroke="none" stroke-width="2"/>
+<text x="537" y="51" font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="#183047" text-anchor="middle">VDD</text>
+<path d="M537 59 L537 74" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M537 248 L537 267" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<text x="537" y="290" font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="#183047" text-anchor="middle">VSS</text>
+<path d="M419 161 L472 161" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<text x="439" y="149" font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="#2258ab" text-anchor="middle">A = 1</text>
+<path d="M537 161 L662 161" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M662 161 L662 200" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M645 200 L679 200" fill="none" stroke="#183047" stroke-width="3" stroke-dasharray="none"/>
+<path d="M645 209 L679 209" fill="none" stroke="#183047" stroke-width="3" stroke-dasharray="none"/>
+<path d="M662 209 L662 267" fill="none" stroke="#183047" stroke-width="2" stroke-dasharray="none"/>
+<text x="662" y="290" font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="#183047" text-anchor="middle">VSS</text>
+<text x="624" y="149" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#007868" text-anchor="middle">Y → 0</text>
+<text x="695" y="212" font-family="system-ui,sans-serif" font-size="19" font-weight="600" fill="#183047" text-anchor="middle">C</text>
+<text x="668" y="186" font-family="system-ui,sans-serif" font-size="23" font-weight="700" fill="#007868" text-anchor="start">↑</text>
+<text x="451" y="256" font-family="system-ui,sans-serif" font-size="16" font-weight="600" fill="#007868" text-anchor="middle">ON</text>
+<text x="451" y="78" font-family="system-ui,sans-serif" font-size="16" font-weight="600" fill="#526880" text-anchor="middle">OFF</text>
+</svg>

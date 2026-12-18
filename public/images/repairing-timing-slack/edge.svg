@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="328" viewBox="0 0 760 328">
+<rect x="0" y="0" width="760" height="328" fill="#f6f8fc" rx="12" stroke="none" stroke-width="2"/>
+<text x="31" y="37" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#183047" text-anchor="start">B   /   CLK ↑   50 ns</text>
+<text x="75" y="117" font-family="system-ui,sans-serif" font-size="23" font-weight="600" fill="#526880" text-anchor="middle">B − ε</text>
+<rect x="230" y="71" width="170" height="80" fill="white" rx="10" stroke="#cedeeb" stroke-width="2"/>
+<text x="315" y="61" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#183047" text-anchor="middle">old1</text>
+<text x="254" y="118" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#526880" text-anchor="middle">D</text>
+<text x="375" y="118" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#526880" text-anchor="middle">Q</text>
+<circle cx="288" cy="110" r="21" fill="#e0e8f2" stroke="none" stroke-width="2"/>
+<text x="288" y="119" font-family="system-ui,sans-serif" font-size="26" font-weight="700" fill="#2258ab" text-anchor="middle">0</text>
+<circle cx="341" cy="110" r="21" fill="#007868" stroke="none" stroke-width="2"/>
+<text x="341" y="119" font-family="system-ui,sans-serif" font-size="26" font-weight="700" fill="white" text-anchor="middle">1</text>
+<rect x="502" y="71" width="170" height="80" fill="white" rx="10" stroke="#cedeeb" stroke-width="2"/>
+<text x="587" y="61" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#183047" text-anchor="middle">old2</text>
+<text x="526" y="118" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#526880" text-anchor="middle">D</text>
+<text x="647" y="118" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#526880" text-anchor="middle">Q</text>
+<circle cx="560" cy="110" r="21" fill="#007868" stroke="none" stroke-width="2"/>
+<text x="560" y="119" font-family="system-ui,sans-serif" font-size="26" font-weight="700" fill="white" text-anchor="middle">1</text>
+<circle cx="613" cy="110" r="21" fill="#e0e8f2" stroke="none" stroke-width="2"/>
+<text x="613" y="119" font-family="system-ui,sans-serif" font-size="26" font-weight="700" fill="#2258ab" text-anchor="middle">0</text>
+<path d="M144 110 L221 110" fill="none" stroke="#2258ab" stroke-width="3" stroke-dasharray="none"/>
+<path d="M212 104 L221 110" fill="none" stroke="#2258ab" stroke-width="3" stroke-dasharray="none"/>
+<path d="M212 116 L221 110" fill="none" stroke="#2258ab" stroke-width="3" stroke-dasharray="none"/>
+<path d="M408 110 L493 110" fill="none" stroke="#007868" stroke-width="3" stroke-dasharray="none"/>
+<path d="M484 104 L493 110" fill="none" stroke="#007868" stroke-width="3" stroke-dasharray="none"/>
+<path d="M484 116 L493 110" fill="none" stroke="#007868" stroke-width="3" stroke-dasharray="none"/>
+<path d="M680 110 L726 110" fill="none" stroke="#2258ab" stroke-width="3" stroke-dasharray="none"/>
+<path d="M717 104 L726 110" fill="none" stroke="#2258ab" stroke-width="3" stroke-dasharray="none"/>
+<path d="M717 116 L726 110" fill="none" stroke="#2258ab" stroke-width="3" stroke-dasharray="none"/>
+<text x="75" y="262" font-family="system-ui,sans-serif" font-size="23" font-weight="600" fill="#526880" text-anchor="middle">B + ε</text>
+<rect x="230" y="216" width="170" height="80" fill="white" rx="10" stroke="#cedeeb" stroke-width="2"/>
+<text x="315" y="206" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#183047" text-anchor="middle">old1</text>
+<text x="254" y="263" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#526880" text-anchor="middle">D</text>
+<text x="375" y="263" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#526880" text-anchor="middle">Q</text>
+<circle cx="288" cy="255" r="21" fill="#e0e8f2" stroke="none" stroke-width="2"/>
+<text x="288" y="264" font-family="system-ui,sans-serif" font-size="26" font-weight="700" fill="#2258ab" text-anchor="middle">0</text>
+<circle cx="341" cy="255" r="21" fill="#e0e8f2" stroke="none" stroke-width="2"/>
+<text x="341" y="264" font-family="system-ui,sans-serif" font-size="26" font-weight="700" fill="#2258ab" text-anchor="middle">0</text>
+<rect x="502" y="216" width="170" height="80" fill="white" rx="10" stroke="#cedeeb" stroke-width="2"/>
+<text x="587" y="206" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#183047" text-anchor="middle">old2</text>
+<text x="526" y="263" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#526880" text-anchor="middle">D</text>
+<text x="647" y="263" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#526880" text-anchor="middle">Q</text>
+<circle cx="560" cy="255" r="21" fill="#e0e8f2" stroke="none" stroke-width="2"/>
+<text x="560" y="264" font-family="system-ui,sans-serif" font-size="26" font-weight="700" fill="#2258ab" text-anchor="middle">0</text>
+<circle cx="613" cy="255" r="21" fill="#007868" stroke="none" stroke-width="2"/>
+<text x="613" y="264" font-family="system-ui,sans-serif" font-size="26" font-weight="700" fill="white" text-anchor="middle">1</text>
+<path d="M144 255 L221 255" fill="none" stroke="#2258ab" stroke-width="3" stroke-dasharray="none"/>
+<path d="M212 249 L221 255" fill="none" stroke="#2258ab" stroke-width="3" stroke-dasharray="none"/>
+<path d="M212 261 L221 255" fill="none" stroke="#2258ab" stroke-width="3" stroke-dasharray="none"/>
+<path d="M408 255 L493 255" fill="none" stroke="#2258ab" stroke-width="3" stroke-dasharray="none"/>
+<path d="M484 249 L493 255" fill="none" stroke="#2258ab" stroke-width="3" stroke-dasharray="none"/>
+<path d="M484 261 L493 255" fill="none" stroke="#2258ab" stroke-width="3" stroke-dasharray="none"/>
+<path d="M680 255 L726 255" fill="none" stroke="#007868" stroke-width="3" stroke-dasharray="none"/>
+<path d="M717 249 L726 255" fill="none" stroke="#007868" stroke-width="3" stroke-dasharray="none"/>
+<path d="M717 261 L726 255" fill="none" stroke="#007868" stroke-width="3" stroke-dasharray="none"/>
+<path d="M31 176 L732 176" fill="none" stroke="#cedeeb" stroke-width="1" stroke-dasharray="none"/>
+</svg>
