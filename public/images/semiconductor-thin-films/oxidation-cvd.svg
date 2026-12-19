@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<pattern id="si" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#A8B3C1"/><path d="M-1 1L1-1M0 8L8 0M7 9L9 7" stroke="#102548" stroke-width=".7" opacity=".36"/></pattern>
+<pattern id="ox" width="11" height="11" patternUnits="userSpaceOnUse"><rect width="11" height="11" fill="#E8EDF2"/><circle r=".85" cx="4" cy="4" fill="#A8B3C1"/></pattern>
+<pattern id="wire" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#E5BE57"/><path d="M0 2H8M0 5H8" stroke="#94712F" stroke-width=".65" opacity=".68"/></pattern>
+
+<marker id="a971C29" viewBox="0 0 10 8" refX="9.2" refY="4" markerWidth="6" markerHeight="5" orient="auto-start-reverse"><path fill="#971C29" d="M0 0L10 4L0 8L2 4Z"/></marker>
+</defs>
+<rect x="0" y="0" width="760" height="300" fill="#FAF4DF" stroke="none" stroke-width="1.8" /><rect x="8" y="8" width="744" height="284" fill="none" stroke="#94712F" stroke-width="0.8" />
+<g transform="translate(0 0) scale(1 1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(0 299) scale(1 -1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(759 0) scale(-1 1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(759 299) scale(-1 -1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g>
+<text x="192" y="49" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#183B78">Si + 2O* → SiO₂</text>
+<text x="566" y="49" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#183B78">CVD</text>
+<path d="M380 33V264" stroke="#94712F" stroke-width="1" fill="none" stroke-dasharray="6 5"/>
+<rect x="44" y="135" width="300" height="69" fill="url(#ox)" stroke="#102548" stroke-width="1.8" />
+<rect x="44" y="204" width="300" height="59" fill="url(#si)" stroke="#102548" stroke-width="1.8" />
+<path d="M34 170H354" stroke="#971C29" stroke-width="2" fill="none" stroke-dasharray="6 5"/>
+<text x="194" y="159" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="21" fill="#102548">SiO₂</text>
+<text x="194" y="244" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="21" fill="#102548">Si</text>
+<text x="95" y="84" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="20" fill="#971C29">O*</text>
+<path d="M95 95v32" stroke="#971C29" stroke-width="2.3" fill="none" marker-end="url(#a971C29)"/>
+<text x="195" y="84" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="20" fill="#971C29">O*</text>
+<path d="M195 95v32" stroke="#971C29" stroke-width="2.3" fill="none" marker-end="url(#a971C29)"/>
+<text x="295" y="84" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="20" fill="#971C29">O*</text>
+<path d="M295 95v32" stroke="#971C29" stroke-width="2.3" fill="none" marker-end="url(#a971C29)"/>
+<path d="M70 174V200" stroke="#971C29" stroke-width="2.4" fill="none" marker-end="url(#a971C29)"/>
+<path d="M317 174V200" stroke="#971C29" stroke-width="2.4" fill="none" marker-end="url(#a971C29)"/>
+<rect x="416" y="217" width="300" height="46" fill="url(#si)" stroke="#102548" stroke-width="1.8" />
+<rect x="416" y="217" width="300" height="12" fill="url(#ox)" stroke="#102548" stroke-width="1.8" />
+<rect x="456" y="162" width="79" height="55" fill="url(#wire)" stroke="#102548" stroke-width="1.8" />
+<rect x="597" y="162" width="79" height="55" fill="url(#wire)" stroke="#102548" stroke-width="1.8" />
+<path d="M416 135H716V217H676V162H597V217H535V162H456V217H416Z" stroke="#102548" stroke-width="1.6" fill="url(#ox)" />
+<text x="495" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="21" fill="#102548">Al</text>
+<text x="636" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="21" fill="#102548">Al</text>
+<text x="566" y="247" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="21" fill="#102548">Si</text>
+<text x="566" y="157" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="19" fill="#102548">SiO₂</text>
+<text x="500" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="21" fill="#971C29">SiH₄</text>
+<text x="634" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="21" fill="#971C29">O₂</text>
+<path d="M500 95v32" stroke="#971C29" stroke-width="2.7" fill="none" marker-end="url(#a971C29)"/>
+<path d="M634 95v32" stroke="#971C29" stroke-width="2.7" fill="none" marker-end="url(#a971C29)"/>
+</svg>

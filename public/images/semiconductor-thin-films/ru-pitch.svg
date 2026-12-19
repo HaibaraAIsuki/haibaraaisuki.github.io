@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="296" viewBox="0 0 760 296" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<pattern id="si" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#A8B3C1"/><path d="M-1 1L1-1M0 8L8 0M7 9L9 7" stroke="#102548" stroke-width=".7" opacity=".36"/></pattern>
+
+
+
+<marker id="a971C29" viewBox="0 0 10 8" refX="9.2" refY="4" markerWidth="6" markerHeight="5" orient="auto-start-reverse"><path fill="#971C29" d="M0 0L10 4L0 8L2 4Z"/></marker>
+</defs>
+<rect x="0" y="0" width="760" height="296" fill="#FAF4DF" stroke="none" stroke-width="1.8" /><rect x="8" y="8" width="744" height="280" fill="none" stroke="#94712F" stroke-width="0.8" />
+<g transform="translate(0 0) scale(1 1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(0 295) scale(1 -1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(759 0) scale(-1 1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(759 295) scale(-1 -1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g>
+<rect x="73" y="238" width="614" height="28" fill="url(#si)" stroke="#102548" stroke-width="1.8" />
+<g transform="translate(119 0)">
+<rect x="0" y="108" width="73" height="130" fill="#183B78" stroke="#102548" stroke-width="2" />
+<path d="M6 114V230" stroke="#A8B3C1" stroke-width="1.2" fill="none" opacity=".5"/>
+<path d="M11 114V230" stroke="#A8B3C1" stroke-width="1.2" fill="none" opacity=".5"/>
+<path d="M16 114V230" stroke="#A8B3C1" stroke-width="1.2" fill="none" opacity=".5"/>
+<text x="39" y="189" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="21" fill="#FAF4DF">Ru</text>
+</g>
+<g transform="translate(269 0)">
+<rect x="0" y="108" width="73" height="130" fill="#183B78" stroke="#102548" stroke-width="2" />
+<path d="M6 114V230" stroke="#A8B3C1" stroke-width="1.2" fill="none" opacity=".5"/>
+<path d="M11 114V230" stroke="#A8B3C1" stroke-width="1.2" fill="none" opacity=".5"/>
+<path d="M16 114V230" stroke="#A8B3C1" stroke-width="1.2" fill="none" opacity=".5"/>
+<text x="39" y="189" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="21" fill="#FAF4DF">Ru</text>
+</g>
+<g transform="translate(419 0)">
+<rect x="0" y="108" width="73" height="130" fill="#183B78" stroke="#102548" stroke-width="2" />
+<path d="M6 114V230" stroke="#A8B3C1" stroke-width="1.2" fill="none" opacity=".5"/>
+<path d="M11 114V230" stroke="#A8B3C1" stroke-width="1.2" fill="none" opacity=".5"/>
+<path d="M16 114V230" stroke="#A8B3C1" stroke-width="1.2" fill="none" opacity=".5"/>
+<text x="39" y="189" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="21" fill="#FAF4DF">Ru</text>
+</g>
+<g transform="translate(569 0)">
+<rect x="0" y="108" width="73" height="130" fill="#183B78" stroke="#102548" stroke-width="2" />
+<path d="M6 114V230" stroke="#A8B3C1" stroke-width="1.2" fill="none" opacity=".5"/>
+<path d="M11 114V230" stroke="#A8B3C1" stroke-width="1.2" fill="none" opacity=".5"/>
+<path d="M16 114V230" stroke="#A8B3C1" stroke-width="1.2" fill="none" opacity=".5"/>
+<text x="39" y="189" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="21" fill="#FAF4DF">Ru</text>
+</g>
+<path d="M305.5 44V149M455.5 44V149" stroke="#971C29" stroke-width="1.9" fill="none" stroke-dasharray="6 5"/>
+<path d="M306 70H455" stroke="#971C29" stroke-width="2.7" fill="none" marker-end="url(#a971C29)" marker-start="url(#a971C29)"/>
+<text x="380" y="54" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" fill="#102548">16 nm</text>
+</svg>

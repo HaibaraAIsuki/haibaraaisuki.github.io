@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+
+<pattern id="ox" width="11" height="11" patternUnits="userSpaceOnUse"><rect width="11" height="11" fill="#E8EDF2"/><circle r=".85" cx="4" cy="4" fill="#A8B3C1"/></pattern>
+
+<linearGradient id="alloy" x2="0" y2="1"><stop stop-color="#A8B3C1"/><stop offset=".45" stop-color="#E8EDF2"/><stop offset="1" stop-color="#A8B3C1"/></linearGradient>
+<marker id="a971C29" viewBox="0 0 10 8" refX="9.2" refY="4" markerWidth="6" markerHeight="5" orient="auto-start-reverse"><path fill="#971C29" d="M0 0L10 4L0 8L2 4Z"/></marker><marker id="a183B78" viewBox="0 0 10 8" refX="9.2" refY="4" markerWidth="6" markerHeight="5" orient="auto-start-reverse"><path fill="#183B78" d="M0 0L10 4L0 8L2 4Z"/></marker>
+</defs>
+<rect x="0" y="0" width="760" height="380" fill="#FAF4DF" stroke="none" stroke-width="1.8" /><rect x="8" y="8" width="744" height="364" fill="none" stroke="#94712F" stroke-width="0.8" />
+<g transform="translate(0 0) scale(1 1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(0 379) scale(1 -1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(759 0) scale(-1 1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(759 379) scale(-1 -1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g>
+<path d="M115 303V80Q115 35 160 35H330Q375 35 375 80V303H115Z" stroke="#102548" stroke-width="2.2" fill="url(#ox)" />
+<path d="M145 74V303H345V74" stroke="#102548" stroke-width="2.8" fill="none" />
+<rect x="186" y="96" width="118" height="8" fill="url(#alloy)" stroke="#102548" stroke-width="1.4" />
+<rect x="186" y="116" width="118" height="8" fill="url(#alloy)" stroke="#102548" stroke-width="1.4" />
+<rect x="186" y="136" width="118" height="8" fill="url(#alloy)" stroke="#102548" stroke-width="1.4" />
+<rect x="186" y="156" width="118" height="8" fill="url(#alloy)" stroke="#102548" stroke-width="1.4" />
+<rect x="186" y="176" width="118" height="8" fill="url(#alloy)" stroke="#102548" stroke-width="1.4" />
+<rect x="186" y="196" width="118" height="8" fill="url(#alloy)" stroke="#102548" stroke-width="1.4" />
+<rect x="186" y="216" width="118" height="8" fill="url(#alloy)" stroke="#102548" stroke-width="1.4" />
+<rect x="186" y="236" width="118" height="8" fill="url(#alloy)" stroke="#102548" stroke-width="1.4" />
+<rect x="186" y="256" width="118" height="8" fill="url(#alloy)" stroke="#102548" stroke-width="1.4" />
+<rect x="66" y="69" width="31" height="62" fill="#E5BE57" stroke="#94712F" stroke-width="1.5" />
+<path d="M71 74l21 52m0-52l-21 52" stroke="#94712F" stroke-width="1.65" fill="none" />
+<rect x="394" y="69" width="31" height="62" fill="#E5BE57" stroke="#94712F" stroke-width="1.5" />
+<path d="M399 74l21 52m0-52l-21 52" stroke="#94712F" stroke-width="1.65" fill="none" />
+<rect x="66" y="143" width="31" height="62" fill="#F3E3B2" stroke="#94712F" stroke-width="1.5" />
+<path d="M71 148l21 52m0-52l-21 52" stroke="#94712F" stroke-width="1.65" fill="none" />
+<rect x="394" y="143" width="31" height="62" fill="#F3E3B2" stroke="#94712F" stroke-width="1.5" />
+<path d="M399 148l21 52m0-52l-21 52" stroke="#94712F" stroke-width="1.65" fill="none" />
+<rect x="66" y="217" width="31" height="62" fill="#F3E3B2" stroke="#94712F" stroke-width="1.5" />
+<path d="M71 222l21 52m0-52l-21 52" stroke="#94712F" stroke-width="1.65" fill="none" />
+<rect x="394" y="217" width="31" height="62" fill="#F3E3B2" stroke="#94712F" stroke-width="1.5" />
+<path d="M399 222l21 52m0-52l-21 52" stroke="#94712F" stroke-width="1.65" fill="none" />
+<path d="M246 350V280" stroke="#971C29" stroke-width="3.5" fill="none" marker-end="url(#a971C29)"/>
+<path d="M245 279H169V86Q169 55 149 55Q130 55 130 91V284H49" stroke="#183B78" stroke-width="2.7" fill="none" marker-end="url(#a183B78)"/>
+<path d="M245 279H321V86Q321 55 341 55Q361 55 361 91V276" stroke="#183B78" stroke-width="2.7" fill="none" marker-end="url(#a183B78)"/>
+<text x="203" y="344" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="16" fill="#971C29">IN</text>
+<text x="61" y="309" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="16" fill="#183B78">OUT</text>
+<path d="M441 94H494M441 247H494" stroke="#94712F" stroke-width="1.7" fill="none" />
+<text x="575" y="99" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="25" fill="#102548">T₂    C₂</text>
+<text x="575" y="253" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="25" fill="#102548">T₁    C₁</text>
+<path d="M544 213V129" stroke="#971C29" stroke-width="3.5" fill="none" marker-end="url(#a971C29)"/>
+<path d="M605 129V213" stroke="#183B78" stroke-width="3.5" fill="none" marker-end="url(#a183B78)"/>
+<text x="594" y="303" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="21" fill="#971C29">T₂ > T₁</text>
+<text x="594" y="337" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="21" fill="#183B78">C₂ &lt; C₁</text>
+<text x="584" y="53" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#183B78">LP-CVD</text>
+</svg>

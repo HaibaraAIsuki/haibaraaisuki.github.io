@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="352" viewBox="0 0 760 352" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<pattern id="si" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#A8B3C1"/><path d="M-1 1L1-1M0 8L8 0M7 9L9 7" stroke="#102548" stroke-width=".7" opacity=".36"/></pattern>
+
+
+
+<marker id="a971C29" viewBox="0 0 10 8" refX="9.2" refY="4" markerWidth="6" markerHeight="5" orient="auto-start-reverse"><path fill="#971C29" d="M0 0L10 4L0 8L2 4Z"/></marker><marker id="a94712F" viewBox="0 0 10 8" refX="9.2" refY="4" markerWidth="6" markerHeight="5" orient="auto-start-reverse"><path fill="#94712F" d="M0 0L10 4L0 8L2 4Z"/></marker><marker id="a183B78" viewBox="0 0 10 8" refX="9.2" refY="4" markerWidth="6" markerHeight="5" orient="auto-start-reverse"><path fill="#183B78" d="M0 0L10 4L0 8L2 4Z"/></marker>
+</defs>
+<rect x="0" y="0" width="760" height="352" fill="#FAF4DF" stroke="none" stroke-width="1.8" /><rect x="8" y="8" width="744" height="336" fill="none" stroke="#94712F" stroke-width="0.8" />
+<g transform="translate(0 0) scale(1 1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(0 351) scale(1 -1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(759 0) scale(-1 1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(759 351) scale(-1 -1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g>
+<g transform="translate(50 13)">
+<circle cx="9" cy="28" r="15" fill="#102548" stroke="#94712F" stroke-width="1.2"/>
+<text x="9" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="18" fill="#FAF4DF">1</text>
+<rect x="0" y="111" width="286" height="22" fill="url(#si)" stroke="#102548" stroke-width="1.8" />
+<g transform="translate(26 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#E5BE57" stroke="#102548" stroke-width="1.6"/>
+</g>
+<g transform="translate(73 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#E5BE57" stroke="#102548" stroke-width="1.6"/>
+</g>
+<g transform="translate(120 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#E5BE57" stroke="#102548" stroke-width="1.6"/>
+</g>
+<g transform="translate(167 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#E5BE57" stroke="#102548" stroke-width="1.6"/>
+</g>
+<g transform="translate(214 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#E5BE57" stroke="#102548" stroke-width="1.6"/>
+</g>
+<g transform="translate(261 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#E5BE57" stroke="#102548" stroke-width="1.6"/>
+</g>
+<text x="141" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="23" fill="#102548">A</text>
+<path d="M84 51V75" stroke="#971C29" stroke-width="2.1" fill="none" marker-end="url(#a971C29)"/>
+<path d="M142 51V75" stroke="#971C29" stroke-width="2.1" fill="none" marker-end="url(#a971C29)"/>
+<path d="M200 51V75" stroke="#971C29" stroke-width="2.1" fill="none" marker-end="url(#a971C29)"/>
+<circle cx="44" cy="53" r="7" fill="#E5BE57" stroke="#102548" stroke-width="1.8"/>
+<circle cx="247" cy="43" r="7" fill="#E5BE57" stroke="#102548" stroke-width="1.8"/>
+</g>
+<g transform="translate(421 13)">
+<circle cx="9" cy="28" r="15" fill="#102548" stroke="#94712F" stroke-width="1.2"/>
+<text x="9" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="18" fill="#FAF4DF">2</text>
+<rect x="0" y="111" width="286" height="22" fill="url(#si)" stroke="#102548" stroke-width="1.8" />
+<g transform="translate(26 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#E5BE57" stroke="#102548" stroke-width="1.6"/>
+</g>
+<g transform="translate(73 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#E5BE57" stroke="#102548" stroke-width="1.6"/>
+</g>
+<g transform="translate(120 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#E5BE57" stroke="#102548" stroke-width="1.6"/>
+</g>
+<g transform="translate(167 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#E5BE57" stroke="#102548" stroke-width="1.6"/>
+</g>
+<g transform="translate(214 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#E5BE57" stroke="#102548" stroke-width="1.6"/>
+</g>
+<g transform="translate(261 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#E5BE57" stroke="#102548" stroke-width="1.6"/>
+</g>
+<text x="145" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="23" fill="#102548">Ar</text>
+<path d="M25 57H264" stroke="#183B78" stroke-width="2.8" fill="none" marker-end="url(#a183B78)"/>
+<circle cx="232" cy="37" r="6" fill="#E5BE57" stroke="#102548" stroke-width="1.8"/>
+<circle cx="265" cy="23" r="6" fill="#A8B3C1" stroke="#102548" stroke-width="1.8"/>
+</g>
+<g transform="translate(50 173)">
+<circle cx="9" cy="28" r="15" fill="#102548" stroke="#94712F" stroke-width="1.2"/>
+<text x="9" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="18" fill="#FAF4DF">3</text>
+<rect x="0" y="111" width="286" height="22" fill="url(#si)" stroke="#102548" stroke-width="1.8" />
+<g transform="translate(26 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#183B78" stroke="#102548" stroke-width="1.6"/>
+<circle cx="0" cy="93" r="4.7" fill="#E5BE57" stroke="none" stroke-width="0"/>
+</g>
+<g transform="translate(73 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#183B78" stroke="#102548" stroke-width="1.6"/>
+<circle cx="0" cy="93" r="4.7" fill="#E5BE57" stroke="none" stroke-width="0"/>
+</g>
+<g transform="translate(120 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#183B78" stroke="#102548" stroke-width="1.6"/>
+<circle cx="0" cy="93" r="4.7" fill="#E5BE57" stroke="none" stroke-width="0"/>
+</g>
+<g transform="translate(167 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#183B78" stroke="#102548" stroke-width="1.6"/>
+<circle cx="0" cy="93" r="4.7" fill="#E5BE57" stroke="none" stroke-width="0"/>
+</g>
+<g transform="translate(214 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#183B78" stroke="#102548" stroke-width="1.6"/>
+<circle cx="0" cy="93" r="4.7" fill="#E5BE57" stroke="none" stroke-width="0"/>
+</g>
+<g transform="translate(261 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#183B78" stroke="#102548" stroke-width="1.6"/>
+<circle cx="0" cy="93" r="4.7" fill="#E5BE57" stroke="none" stroke-width="0"/>
+</g>
+<text x="141" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="23" fill="#102548">B</text>
+<path d="M84 51V75" stroke="#971C29" stroke-width="2.1" fill="none" marker-end="url(#a971C29)"/>
+<path d="M142 51V75" stroke="#971C29" stroke-width="2.1" fill="none" marker-end="url(#a971C29)"/>
+<path d="M200 51V75" stroke="#971C29" stroke-width="2.1" fill="none" marker-end="url(#a971C29)"/>
+<circle cx="44" cy="53" r="7" fill="#183B78" stroke="#102548" stroke-width="1.8"/>
+<circle cx="247" cy="43" r="7" fill="#183B78" stroke="#102548" stroke-width="1.8"/>
+</g>
+<g transform="translate(421 173)">
+<circle cx="9" cy="28" r="15" fill="#102548" stroke="#94712F" stroke-width="1.2"/>
+<text x="9" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="18" fill="#FAF4DF">4</text>
+<rect x="0" y="111" width="286" height="22" fill="url(#si)" stroke="#102548" stroke-width="1.8" />
+<g transform="translate(26 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#183B78" stroke="#102548" stroke-width="1.6"/>
+<circle cx="0" cy="93" r="4.7" fill="#E5BE57" stroke="none" stroke-width="0"/>
+</g>
+<g transform="translate(73 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#183B78" stroke="#102548" stroke-width="1.6"/>
+<circle cx="0" cy="93" r="4.7" fill="#E5BE57" stroke="none" stroke-width="0"/>
+</g>
+<g transform="translate(120 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#183B78" stroke="#102548" stroke-width="1.6"/>
+<circle cx="0" cy="93" r="4.7" fill="#E5BE57" stroke="none" stroke-width="0"/>
+</g>
+<g transform="translate(167 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#183B78" stroke="#102548" stroke-width="1.6"/>
+<circle cx="0" cy="93" r="4.7" fill="#E5BE57" stroke="none" stroke-width="0"/>
+</g>
+<g transform="translate(214 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#183B78" stroke="#102548" stroke-width="1.6"/>
+<circle cx="0" cy="93" r="4.7" fill="#E5BE57" stroke="none" stroke-width="0"/>
+</g>
+<g transform="translate(261 0)">
+<path d="M0 111V96" stroke="#102548" stroke-width="2" fill="none" />
+<circle cx="0" cy="93" r="11" fill="#183B78" stroke="#102548" stroke-width="1.6"/>
+<circle cx="0" cy="93" r="4.7" fill="#E5BE57" stroke="none" stroke-width="0"/>
+</g>
+<text x="145" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="23" fill="#102548">Ar</text>
+<path d="M25 57H264" stroke="#183B78" stroke-width="2.8" fill="none" marker-end="url(#a183B78)"/>
+<circle cx="232" cy="37" r="6" fill="#183B78" stroke="#102548" stroke-width="1.8"/>
+<circle cx="265" cy="23" r="6" fill="#A8B3C1" stroke="#102548" stroke-width="1.8"/>
+</g>
+<path d="M349 81H395" stroke="#94712F" stroke-width="3" fill="none" marker-end="url(#a94712F)"/>
+<path d="M704 166H60" stroke="#94712F" stroke-width="2.1" fill="none" marker-end="url(#a94712F)"/>
+<path d="M349 242H395" stroke="#94712F" stroke-width="3" fill="none" marker-end="url(#a94712F)"/>
+</svg>

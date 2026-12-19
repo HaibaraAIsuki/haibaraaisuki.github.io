@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="348" viewBox="0 0 760 348" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<pattern id="si" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#A8B3C1"/><path d="M-1 1L1-1M0 8L8 0M7 9L9 7" stroke="#102548" stroke-width=".7" opacity=".36"/></pattern>
+
+<pattern id="wire" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#E5BE57"/><path d="M0 2H8M0 5H8" stroke="#94712F" stroke-width=".65" opacity=".68"/></pattern>
+<linearGradient id="alloy" x2="0" y2="1"><stop stop-color="#A8B3C1"/><stop offset=".45" stop-color="#E8EDF2"/><stop offset="1" stop-color="#A8B3C1"/></linearGradient>
+<marker id="a971C29" viewBox="0 0 10 8" refX="9.2" refY="4" markerWidth="6" markerHeight="5" orient="auto-start-reverse"><path fill="#971C29" d="M0 0L10 4L0 8L2 4Z"/></marker><marker id="a183B78" viewBox="0 0 10 8" refX="9.2" refY="4" markerWidth="6" markerHeight="5" orient="auto-start-reverse"><path fill="#183B78" d="M0 0L10 4L0 8L2 4Z"/></marker>
+</defs>
+<rect x="0" y="0" width="760" height="348" fill="#FAF4DF" stroke="none" stroke-width="1.8" /><rect x="8" y="8" width="744" height="332" fill="none" stroke="#94712F" stroke-width="0.8" />
+<g transform="translate(0 0) scale(1 1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(0 347) scale(1 -1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(759 0) scale(-1 1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(759 347) scale(-1 -1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g>
+<path d="M380 30V316" stroke="#94712F" stroke-width="1" fill="none" stroke-dasharray="6 5"/>
+<g transform="translate(0 0)">
+<circle cx="53" cy="43" r="15" fill="#102548" stroke="#94712F" stroke-width="1.2"/>
+<text x="53" y="49" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="18" fill="#FAF4DF">A</text>
+<rect x="64" y="114" width="260" height="27" fill="url(#alloy)" stroke="#102548" stroke-width="1.8" />
+<text x="194" y="135" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="22" fill="#102548">Ti</text>
+<rect x="78" y="288" width="232" height="19" fill="url(#si)" stroke="#102548" stroke-width="1.8" />
+<rect x="78" y="281" width="232" height="7" fill="url(#wire)" stroke="#102548" stroke-width="1.8" />
+<text x="193" y="334" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="18" fill="#102548">Si</text>
+<path d="M218 195V146" stroke="#183B78" stroke-width="2.2" fill="none" marker-end="url(#a183B78)"/>
+<text x="293" y="184" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="18" fill="#183B78">Ar⁺</text>
+<rect x="54" y="205" width="9" height="36" fill="#A8B3C1" stroke="#102548" stroke-width="1.2" />
+<rect x="82" y="205" width="9" height="36" fill="#A8B3C1" stroke="#102548" stroke-width="1.2" />
+<rect x="110" y="205" width="9" height="36" fill="#A8B3C1" stroke="#102548" stroke-width="1.2" />
+<rect x="138" y="205" width="9" height="36" fill="#A8B3C1" stroke="#102548" stroke-width="1.2" />
+<rect x="166" y="205" width="9" height="36" fill="#A8B3C1" stroke="#102548" stroke-width="1.2" />
+<rect x="194" y="205" width="9" height="36" fill="#A8B3C1" stroke="#102548" stroke-width="1.2" />
+<rect x="222" y="205" width="9" height="36" fill="#A8B3C1" stroke="#102548" stroke-width="1.2" />
+<rect x="250" y="205" width="9" height="36" fill="#A8B3C1" stroke="#102548" stroke-width="1.2" />
+<rect x="278" y="205" width="9" height="36" fill="#A8B3C1" stroke="#102548" stroke-width="1.2" />
+<rect x="306" y="205" width="9" height="36" fill="#A8B3C1" stroke="#102548" stroke-width="1.2" />
+<path d="M181 145V276" stroke="#971C29" stroke-width="2.7" fill="none" marker-end="url(#a971C29)"/>
+<path d="M124 145L127 276" stroke="#971C29" stroke-width="2.7" fill="none" marker-end="url(#a971C29)"/>
+<path d="M266 145L265 276" stroke="#971C29" stroke-width="2.7" fill="none" marker-end="url(#a971C29)"/>
+<path d="M181 145L257 205" stroke="#655C4B" stroke-width="1.65" fill="none" stroke-dasharray="6 5"/>
+<path d="M181 145L85 205" stroke="#655C4B" stroke-width="1.65" fill="none" stroke-dasharray="6 5"/>
+<circle cx="257" cy="205" r="3.4" fill="#102548" stroke="#102548" stroke-width="1.8"/>
+<circle cx="85" cy="205" r="3.4" fill="#102548" stroke="#102548" stroke-width="1.8"/>
+</g>
+<g transform="translate(372 0)">
+<circle cx="53" cy="43" r="15" fill="#102548" stroke="#94712F" stroke-width="1.2"/>
+<text x="53" y="49" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="18" fill="#FAF4DF">B</text>
+<rect x="64" y="68" width="260" height="27" fill="url(#alloy)" stroke="#102548" stroke-width="1.8" />
+<text x="194" y="89" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="22" fill="#102548">Ti</text>
+<rect x="78" y="288" width="232" height="19" fill="url(#si)" stroke="#102548" stroke-width="1.8" />
+<rect x="78" y="281" width="232" height="7" fill="url(#wire)" stroke="#102548" stroke-width="1.8" />
+<text x="193" y="334" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="18" fill="#102548">Si</text>
+<path d="M218 149V100" stroke="#183B78" stroke-width="2.2" fill="none" marker-end="url(#a183B78)"/>
+<text x="293" y="147" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="18" fill="#183B78">Ar⁺</text>
+<path d="M177 97L88 275" stroke="#971C29" stroke-width="2.8" fill="none" marker-end="url(#a971C29)"/>
+<path d="M177 97V275" stroke="#971C29" stroke-width="2.8" fill="none" marker-end="url(#a971C29)"/>
+<path d="M177 97L267 275" stroke="#971C29" stroke-width="2.8" fill="none" marker-end="url(#a971C29)"/>
+<path d="M177 97L353 245" stroke="#655C4B" stroke-width="1.65" fill="none" stroke-dasharray="6 5"/>
+<path d="M353 95V279M36 95V279" stroke="#183B78" stroke-width="2.3" fill="none" />
+</g>
+</svg>
