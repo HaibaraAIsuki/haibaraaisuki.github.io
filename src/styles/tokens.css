@@ -31,17 +31,31 @@
   --binding: var(--royal-blue);
   color-scheme: light;
 }
+/* The reverse of the title page retains its pigments while it fades out. */
+:root[data-theme="dark"], .hero::after {
+  --carbon-black: #111214;
+  --gunmetal-gray: #212326;
+  --deep-crimson: #971C29;
+  --silver-white: #DFE2E6;
+  --antique-gold: #B39A64;
+  --ruby-red: #D13B47;
+
+  --enamel: color-mix(in srgb, var(--deep-crimson) 74%, var(--carbon-black));
+}
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --paper: color-mix(in srgb, var(--royal-blue) 65%, black);
-  --edge: var(--royal-blue);
-  --ink: color-mix(in srgb, var(--silver-white) 85%, var(--parchment-yellow));
-  --text: color-mix(in srgb, var(--silver-white) 38%, var(--silver-shadow));
-  --heading: var(--parchment-yellow);
+  --paper: var(--carbon-black);
+  --edge: var(--gunmetal-gray);
+  --ink: var(--silver-white);
+  --text: color-mix(in srgb, var(--silver-white) 81%, var(--gunmetal-gray));
+  --heading: var(--silver-white);
   --blue: var(--silver-white);
   --metal: var(--antique-gold);
-  --rubric: var(--gold-highlight);
-  --binding: color-mix(in srgb, var(--royal-blue) 56%, black);
+  --rubric: var(--antique-gold);
+  --binding: var(--gunmetal-gray);
+  --hairline: color-mix(in srgb, var(--silver-white) 30%, var(--carbon-black));
+  --polish: color-mix(in srgb, var(--silver-white) 64%, var(--gunmetal-gray));
+  --blush: color-mix(in srgb, var(--ruby-red) 45%, var(--silver-white));
 }
 :root, :root[data-theme] {
   --rule: color-mix(in srgb, var(--metal) 48%, transparent);

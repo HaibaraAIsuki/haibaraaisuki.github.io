@@ -2,13 +2,10 @@
   --inset: clamp(16px,1.7vw,30px);
   position: relative; isolation: isolate; overflow: hidden; text-align: center;
   color: var(--heading); padding: clamp(32px,3vw,56px) 0 clamp(56px,4.6vw,82px);
-  background: radial-gradient(ellipse at 50% 43%, var(--paper) 6%, color-mix(in srgb,var(--paper) 60%,var(--edge)) 54%,var(--edge));
+  background: radial-gradient(ellipse at 50% 43%, var(--ivory-paper) 6%, color-mix(in srgb,var(--ivory-paper) 60%,var(--parchment-yellow)) 54%,var(--parchment-yellow));
   border-bottom: 1px solid var(--metal);
 }
 .hero::before { opacity: .32 }
-[data-theme="dark"] .hero {
-  background: radial-gradient(ellipse at 50% 42%, var(--edge), var(--paper) 86%);
-}
 .frame { position: absolute; inset: var(--inset); border: 1px solid var(--metal); outline: 1px solid var(--rule); outline-offset: -6px; z-index: -1; pointer-events: none }
 .frame i { position: absolute; width: clamp(118px,14vw,210px); aspect-ratio: 1; background: url(/ornaments/corner.svg) center / contain no-repeat }
 .nw { left: -6px; top: -6px }
@@ -22,8 +19,8 @@
   mask-image: linear-gradient(90deg, var(--ink) 20%, transparent 97%);
 }
 .engraving::after { right: -3%; left: auto; transform: scaleX(-1) }
-[data-theme="dark"] .engraving { mix-blend-mode: screen; opacity: .35 }
-[data-theme="dark"] .engraving::before, [data-theme="dark"] .engraving::after { filter: invert(1) }
+
+
 .rose {
   display: block; width: clamp(420px,min(41vw,65vh),600px); height: auto;
   margin: 0 auto; color: var(--metal); overflow: visible;
@@ -47,12 +44,12 @@
 .signature::after { transform: scaleX(-1) }
 .roles { display: flex; align-items: center; justify-content: center; gap: 16px; font: 650 15px/1.7 var(--inscription); text-transform: uppercase; letter-spacing: .095em }
 .roles:lang(zh) { font-size: 17px; letter-spacing: .14em }
-.roles span { background: var(--metal) }
+
 .introduction {
   max-width: min(50vw,510px); margin: 12px auto 0; font-size: 20px; line-height: 1.45;
   color: var(--ink); text-wrap: balance;
 }
-.introduction span { display: inline-block }
+
 .introduction:lang(zh) { max-width: min(50vw,460px); font-size: 17px; line-height: 1.85 }
 @media(min-width:1750px) { .hero { padding-bottom: 80px } }
 @media(max-width:990px) {

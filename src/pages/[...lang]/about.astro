@@ -11,22 +11,19 @@ const t = copy[lang];
   <section class="page prose about">
     <h1>{t.nav[3]}</h1>
     {lang === 'en' ? <>
-      <p>Hi, I’m {name}, a chip engineer and animator.</p>
+      <p>Hi, I’m {name}, a chip engineer.</p>
       <p>In my hardware notes, I write about RTL design and verification. I like to show the trade-offs, the waveforms, and the tests behind a design decision.</p>
-      <p>In animation, I think about timing in frames. How long should a pose hold? What changes if I move a keyframe forward by one frame?</p>
-      <p>I write Aureum Codex primarily in English. Use the language links above to switch between English, Chinese and German.</p>
+      <p>Choose English, Chinese or German at the top of the page. On your first visit to the root homepage without a saved choice, your browser asks <a href="https://country.is/" rel="noreferrer">Country.is</a> for your country. The service receives your IP address. This blog saves only the language preference on your device. Your choice takes priority.</p>
       <p>This blog runs on <a href="https://astro.build/">Astro</a> and GitHub Pages. You can read the <a href={github + '/haibaraaisuki.github.io'}>source code</a> on GitHub.</p>
     </> : lang === 'de' ? <>
-      <p>Hallo, ich bin {name}, Chipentwickler und Animator.</p>
+      <p>Hallo, ich bin {name}, Chipentwickler.</p>
       <p>In meinen Hardware-Notizen geht es um RTL-Entwurf und Verifikation. Ich zeige, welche Abwägungen, Signalverläufe und Tests hinter einer Entwurfsentscheidung stehen.</p>
-      <p>Bei der Animation denke ich in Einzelbildern. Wie lange soll eine Figur eine Pose halten? Was ändert sich, wenn ich ein Schlüsselbild um ein einziges Bild vorziehe?</p>
-      <p>Ich schreibe Aureum Codex vor allem auf Englisch. Oben kannst du zwischen Englisch, Chinesisch und Deutsch wechseln.</p>
+      <p>Oben kannst du zwischen Deutsch, Chinesisch und Englisch wechseln. Wenn du die Startseite zum ersten Mal ohne gespeicherte Sprachwahl aufrufst, fragt dein Browser bei <a href="https://country.is/" rel="noreferrer">Country.is</a> das Land ab. Der Dienst erhält dabei deine IP-Adresse. Für die Sprachwahl speichert der Blog auf deinem Gerät nur die Sprache. Deine Auswahl hat Vorrang.</p>
       <p>Dieses Blog läuft mit <a href="https://astro.build/">Astro</a> auf GitHub Pages. Der <a href={github + '/haibaraaisuki.github.io'}>Quellcode</a> liegt auf GitHub.</p>
     </> : <>
-      <p>你好，我是 {name}，一名芯片工程师，也是一名动画师。</p>
+      <p>你好，我是 {name}，一名芯片工程师。</p>
       <p>硬件笔记主要写 RTL 设计和验证。我想把设计时做过的取舍、仿真波形和测试结果放在一起，方便回头查阅。</p>
-      <p>做动画时，我也很在意时间。一个姿势该停几帧？把一个关键帧往前移一格，动作的感觉会有什么变化？</p>
-      <p>《黄金圣典》（Aureum Codex）以英文为主。页首可以切换英文、中文和德文。</p>
+      <p>页首可以切换中文、英文和德文。首次打开网站根首页时，如果没有已保存的语言偏好，浏览器会向 <a href="https://country.is/" rel="noreferrer">Country.is</a> 查询所在国家。该服务会收到你的 IP 地址。本站只在本机保存语言选择，手动选择优先。</p>
       <p>本站使用 <a href="https://astro.build/">Astro</a> 构建，托管在 GitHub Pages 上。你可以在 GitHub 查看<a href={github + '/haibaraaisuki.github.io'}>博客源码</a>。</p>
     </>}
     <div class="links"><a href={github}><Icon icon="github"/> GitHub</a><a href={home(lang) + 'rss.xml'}><Icon icon="rss"/> {t.rss}</a></div>

@@ -1,0 +1,94 @@
+/* Keep the five masked surfaces outside the sticky header's backdrop root. */
+:root { --fade-depth: 120px; --bar-height: 81px; --fade-ink: var(--ivory-paper); scroll-padding-top: calc(var(--bar-height) + var(--fade-depth)) }
+:root[data-theme="dark"] { --fade-ink: var(--carbon-black) }
+#top { height: 0; flex: none }
+header.binding {
+  position: sticky; top: 0; z-index: 5; padding-top: env(safe-area-inset-top);
+  -webkit-backdrop-filter: blur(15px); backdrop-filter: blur(15px);
+}
+header .wrap { padding-inline: env(safe-area-inset-left) env(safe-area-inset-right) }
+.reading-edge {
+  position: fixed; z-index: 4; pointer-events: none; top: calc(var(--bar-height) - 1px);
+  left: 0; right: 0; height: min(var(--fade-depth), 20vh); user-select: none;
+}
+.reading-edge > i, .reading-edge::after {
+  position: absolute; inset: 0; pointer-events: none; opacity: 0;
+  transition: opacity 180ms ease-out, background-color .55s;
+}
+.reading-edge::after {
+  content: ''; background-color: var(--fade-ink);
+  --veil: linear-gradient(to bottom, black, rgba(0,0,0,.8) 16.7%, rgba(0,0,0,.5) 33%, rgba(0,0,0,.25) 50%, rgba(0,0,0,.05) 75%, transparent);
+  -webkit-mask-image: var(--veil); mask-image: var(--veil);
+}
+.reading-edge i:nth-child(1) { --stop: 100%; --solid: 73% }
+.reading-edge i:nth-child(2) { --stop: 78%; --solid: 50% }
+.reading-edge i:nth-child(3) { --stop: 58%; --solid: 33% }
+.reading-edge i:nth-child(4) { --stop: 39%; --solid: 16% }
+.reading-edge i:nth-child(5) { --stop: 23%; --solid: 0% }
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) and ((mask-image: linear-gradient(black,transparent)) or (-webkit-mask-image: linear-gradient(black,transparent))) {
+  .reading-edge i {
+    --gradient: linear-gradient(to bottom, black var(--solid), transparent var(--stop));
+    -webkit-mask-image: var(--gradient); mask-image: var(--gradient);
+    -webkit-backdrop-filter: blur(var(--radius)); backdrop-filter: blur(var(--radius));
+  }
+}
+@supports not ((mask-image: linear-gradient(black,transparent)) or (-webkit-mask-image: linear-gradient(black,transparent))) {
+  .reading-edge::after { background: linear-gradient(var(--fade-ink),transparent) }
+}
+[data-scrolled] .reading-edge > i, [data-scrolled] .reading-edge::after { opacity: 1 }
+@supports (animation-timeline: scroll(root block)) and (animation-range: 0px 64px) {
+  .reading-edge > i, .reading-edge::after {
+    /* Keep longhands separate. A minified animation shorthand with scroll() is dropped in Chromium. */
+    animation-name: approach; animation-timing-function: linear; animation-fill-mode: both;
+    animation-timeline: scroll(root block);
+    animation-range: 0px 64px;
+  }
+  @keyframes approach { from { opacity: 0 } to { opacity: 1 } }
+}
+@media (max-width: 940px) {
+  :root { --fade-depth: 86px; --bar-height: 69px }
+  .reading-edge i:nth-child(even) { display: none }
+  .reading-edge i:nth-child(3) { --stop: 72%; --solid: 31%; --radius: 4px !important }
+  .reading-edge i:nth-child(5) { --stop: 43%; --radius: 12px !important }
+  nav.show { max-height: 52dvh; overflow-y: auto }
+}
+@media (prefers-reduced-transparency: reduce), (prefers-reduced-motion: reduce) {
+  .reading-edge { display: none }
+  :root { --fade-depth: 16px }
+  header.binding { -webkit-backdrop-filter: none; backdrop-filter: none }
+  :root[data-theme="dark"] header.binding { background: var(--gunmetal-gray) }
+}
+
+.theme-control { display: flex; align-items: center; perspective: 300px }
+.tools #theme { width: 36px; perspective: 250px }
+.medal { position: relative; display: block; transform-style: preserve-3d; width: 32px; height: 32px; transition: transform 560ms cubic-bezier(.3,.08,.24,1) }
+.tools .medal svg { stroke-width: 1.15; width: 100%; height: 100%; position: absolute; inset: 0; backface-visibility: hidden }
+.gold-face { color: #F3D98B }
+.iron-face { transform: rotateY(180deg); color: #DFE2E6 }
+[data-theme=dark] .medal { transform: rotateY(180deg) }
+#theme:active { transform: translateY(1px) }
+.preferences { position: relative; color: var(--silver-white) }
+.preferences summary { display: grid; place-items: center; width: 24px; height: 40px; cursor: pointer; list-style: none }
+.preferences summary::-webkit-details-marker { display: none }
+.preferences summary:hover { color: var(--rubric) }
+.preferences[open] summary svg { transform: rotate(180deg) }
+.preferences > div {
+  position: absolute; right: -36px; top: calc(100% + 7px); z-index: 10;
+  width: 164px; padding: 6px; border: 3px double var(--metal); background: var(--binding);
+  box-shadow: 0 8px 20px color-mix(in srgb, var(--binding) 32%,transparent);
+}
+.tools .preferences button { display: flex; width: 100%; min-height: 42px; height: auto; justify-content: flex-start; font: 500 14px var(--ui); padding: 0 14px; gap: 14px; outline-offset: -3px }
+.preferences button::before { content: ''; width: 6px; height: 6px; transform: rotate(45deg); border: 1px solid var(--metal) }
+.preferences button[aria-pressed=true]::before { background: var(--ruby-red,var(--gold-highlight)) }
+.preferences button:hover { background: var(--wash) }
+@media(max-width:380px) {
+  .tools .lang { width: 29px }
+  .tools #menu { margin-left: 2px }
+  .tools .languages { margin-left: 0; padding-left: 3px }
+  .tools .medal { width: 29px; height: 29px }
+}
+.turn-page .engraving::before, .turn-page .engraving::after, .turn-page .frame i { transition: opacity .52s, background-image .52s }
+.turn-page, .turn-page :is(main,.hero,.binding,dialog,.number, .chapter, .toc, .code, pre, .binding a, h1, h2, h3, .roles, .introduction, .meta, .ornament) {
+  transition: color 520ms, background-color 520ms, border-color 520ms, box-shadow 520ms;
+}
+@media(prefers-reduced-motion: reduce) { .turn-page { transition: none !important } }

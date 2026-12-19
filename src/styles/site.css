@@ -47,7 +47,7 @@ header.binding { border-bottom: 1px solid var(--antique-gold); box-shadow: inset
 nav { gap: clamp(28px,3.4vw,58px) }
 nav a { position: relative; padding-block: 14px; font: 550 14px/1.4 var(--inscription); letter-spacing: .09em; text-transform: uppercase }
 nav a:lang(zh) { font-size: 17px; letter-spacing: .17em }
-nav a + a::before, .roles span {
+nav a + a::before {
   content: ""; width: 5px; height: 5px; border: 1px solid var(--antique-gold); transform: rotate(45deg);
 }
 nav a + a::before { position: absolute; left: calc(clamp(14px,1.7vw,29px) * -1 - 4px); top: calc(50% - 4px) }
@@ -64,7 +64,7 @@ nav a:is(:hover,[aria-current])::after { transform: scaleX(1) }
 .languages::before { position: absolute; content: ""; left: 0; height: 23px; border-left: 1px solid var(--antique-gold) }
 .lang { position: relative; display: grid; place-items: center; width: 36px; min-height: 42px }
 .lang[aria-current]::after { content: ""; position: absolute; bottom: 4px; width: 4px; height: 4px; background: currentColor; transform: rotate(45deg) }
-#menu, [data-theme="dark"] #theme svg:first-child, :root:not([data-theme="dark"]) #theme svg:last-child { display: none }
+#menu { display: none }
 footer.binding { border-top: 1px solid var(--antique-gold); box-shadow: inset 0 4px var(--binding), inset 0 5px var(--antique-gold) }
 .colophon { font: 500 13px var(--ui); min-height: 96px }
 .colophon a { justify-self: end }

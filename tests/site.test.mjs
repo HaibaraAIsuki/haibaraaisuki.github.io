@@ -45,8 +45,12 @@ test('all homepages lead with chip engineering and keep the illustration off rea
   for (const [base, engineer, artist] of [['/', 'Chip engineer', 'Animator'], ['/zh/', '芯片工程师', '动画师'], ['/de/', 'Chipentwickler', 'Animator']]) {
     const home = main(base);
     const bio = home.split('</section>')[0].replace(/<[^>]+>/g, ' ');
-    assert.ok(bio.includes('Henry G') && bio.includes(engineer) && bio.includes(artist), base);
-    assert.ok(bio.indexOf(engineer) < bio.indexOf(artist), base);
+    assert.ok(bio.includes('JI') && bio.includes(engineer) && !bio.includes(artist), base);
+    assert.ok(bio.indexOf(engineer) < bio.indexOf('RTL'), base);
+    for (const page of [html(base), html(base + 'about/'), html(base + 'rss.xml')]) {
+      assert.doesNotMatch(page, /Henry G|animator|animation and timing|der Animation|动画/i);
+      assert.match(page, /JI/);
+    }
     const assets = new Set(Array.from(home.matchAll(/url\((\/[^)]+\.webp)\)/g), m => m[1]));
     assert.equal(assets.size, 2, base + ' light and dark illustrations');
     for (const asset of assets) {
@@ -59,23 +63,23 @@ test('all homepages lead with chip engineering and keep the illustration off rea
   }
 });
 
-test('all languages show Henry G, link to About and retain the GitHub account', () => {
+test('all languages show JI, link to About and retain the GitHub account', () => {
   const profile = 'https://github.com/HaibaraAIsuki';
   for (const [base, label] of [['/', 'About me'], ['/zh/', '关于我'], ['/de/', 'Über mich']]) {
     const page = html(base);
     const about = base + 'about/';
-    assert.ok(page.includes('<title>Henry G</title>'), base);
-    assert.ok(page.includes('property="og:title" content="Henry G"'), base);
-    assert.match(main(base), /<h1[^>]*>Henry G<\/h1>/);
+    assert.ok(page.includes('<title>JI</title>'), base);
+    assert.ok(page.includes('property="og:title" content="JI"'), base);
+    assert.match(main(base), /<h1[^>]*>JI<\/h1>/);
     assert.ok(page.split('</header>')[0].includes('href="' + about + '"'), base);
     assert.ok(main(base).includes('href="' + about + '">' + label), base);
-    assert.ok(main(about).includes('Henry G'), about);
+    assert.ok(main(about).includes('JI'), about);
     assert.ok(main(about).includes('href="' + profile + '/haibaraaisuki.github.io"'), about);
     for (const path of [base, about]) {
       assert.ok(main(path).includes('href="' + profile + '"'), path);
-      assert.match(html(path), /<footer[^>]*>.*?© \d{4} Henry G/s);
+      assert.match(html(path), /<footer[^>]*>.*?© \d{4} JI/s);
     }
-    assert.ok(html(base + 'rss.xml').includes('<channel><title>Henry G · '), base);
+    assert.ok(html(base + 'rss.xml').includes('<channel><title>JI · '), base);
   }
 });
 

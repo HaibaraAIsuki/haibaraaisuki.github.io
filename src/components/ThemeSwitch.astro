@@ -1,0 +1,73 @@
+---
+import { type Lang, copy } from '../lib/blog';
+interface Props { lang: Lang }
+const t = copy[Astro.props.lang];
+const sides = ['light','dark','system'];
+---
+<div class="theme-control">
+  <button id="theme" type="button" title={t.theme} aria-label={t.theme}>
+    <span class="medal" aria-hidden="true">
+      {[false, true].map(night => (
+        <svg class={night ? 'iron-face' : 'gold-face'} viewBox="-20 -20 40 40" stroke="currentColor" fill="none" stroke-width="1.1">
+          <circle r="18" fill={night ? '#212326' : '#102548'} />
+          <circle r="15.5" stroke-dasharray="1 2.04"/>
+          {Array.from({length: night ? 8 : 12},(_,i) => <path transform={'rotate('+i*(night?45:30)+')'} d={night ? 'M-2-7v-4l-2-2M2-7v-6M0-7v-8' : 'M-1-7 0-13 1-7M0-13v-2'}/>)}
+          {night ? <>
+            <path d="M-8-4-4-8H4L8-4V4L4 8H-4L-8 4Z" fill="#971C29"/>
+            <path d="M-6 0 0-6 6 0 0 6Z" fill="#D13B47"/><path d="M-6 0 0 6 6 0Z" fill="#971C29" stroke="none"/>
+          </> : <><circle r="6"/><circle r="3.8" fill="currentColor"/></>}
+        </svg>
+      ))}
+    </span>
+  </button>
+  <details class="preferences">
+    <summary aria-label={t.preference} title={t.preference}><svg viewBox="0 0 16 16" width="14" height="14" stroke="currentColor" fill="none" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg></summary>
+    <div role="group" aria-label={t.preference}>
+      {sides.map((mode,i) => <button type="button" data-mode={mode}>{t.modes[i]}</button>)}
+    </div>
+  </details>
+</div>
+<script>
+  const root = document.documentElement;
+  const button = document.getElementById('theme')!;
+  const choices = document.querySelector<HTMLDetailsElement>('.preferences')!;
+  const options = choices.querySelectorAll('button');
+  const system = window.matchMedia('(prefers-color-scheme: dark)');
+  let timer: number;
+  function render(preference: string, animate = true) {
+    const dark = preference === 'dark' || (preference === 'system' && system.matches);
+    if (animate && dark !== (root.dataset.theme === 'dark')) {
+      root.classList.add('turn-page');
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => root.classList.remove('turn-page'), 650);
+    }
+    root.dataset.preference = preference;
+    root.dataset.theme = dark ? 'dark' : 'light';
+    button.setAttribute('aria-pressed', String(dark));
+    options.forEach(option => option.setAttribute('aria-pressed', String(option.dataset.mode === preference)));
+  }
+  function select(preference: string) {
+    render(preference);
+    try { localStorage.setItem('theme', preference); } catch {}
+    choices.open = false;
+  }
+  render(root.dataset.preference ?? 'light', false);
+  button.onclick = () => select(root.dataset.theme === 'dark' ? 'light' : 'dark');
+  options.forEach(option => option.onclick = () => {
+    select(option.dataset.mode!);
+    button.focus({preventScroll: true});
+  });
+  system.addEventListener('change', () => { if (root.dataset.preference === 'system') render('system'); });
+  window.addEventListener('storage', e => {
+    if (e.key === 'theme' || e.key === null) render(e.newValue === 'system' || e.newValue === 'dark' ? e.newValue : 'light');
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && choices.open) {
+      choices.open = false;
+      choices.querySelector('summary')!.focus();
+    }
+  });
+  for (const event of ['click','focusin']) document.addEventListener(event, e => {
+    if (!choices.contains(e.target as Node)) choices.open = false;
+  });
+</script>

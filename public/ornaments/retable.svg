@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 620" preserveAspectRatio="none" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <linearGradient id="vitre">
+      <stop stop-color="#111214"/><stop offset=".1" stop-color="#971C29"/><stop offset=".46" stop-color="#971C29"/>
+      <stop offset=".68" stop-color="#971C29"/><stop offset="1" stop-color="#111214"/>
+    </linearGradient>
+    <linearGradient id="inlay" x2=".1" y2="1">
+      <stop stop-color="#DFE2E6"/><stop offset=".21" stop-color="#212326"/><stop offset=".32" stop-color="#DFE2E6"/>
+      <stop offset=".52" stop-color="#B39A64"/><stop offset=".77" stop-color="#DFE2E6"/><stop offset=".88" stop-color="#212326"/><stop offset="1" stop-color="#DFE2E6"/>
+    </linearGradient>
+    <pattern id="lozenges" width="32" height="56" patternUnits="userSpaceOnUse">
+      <path d="M16 0 0 28 16 56 32 28Z M16 5 3 28 16 51 29 28Z" stroke="#111214" stroke-width=".7"/>
+      <path d="M16 0 0 28 16 56" stroke="#DFE2E6" stroke-width=".5" opacity=".5"/>
+      <path d="M16 19q-5 6 0 9-6-6-8 0 3 5 8 0-5 5 0 9 5-5 0-9 6 5 8 0-3-5-8 0 5-4 0-9" fill="#111214"/>
+    </pattern>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M-1 1 1-1M0 5 5 0M4 6 6 4" stroke="#DFE2E6" stroke-width=".65"/>
+      <path d="M0 0 5 5" stroke="#111214" stroke-width=".6"/>
+    </pattern>
+    <pattern id="chisel" width="29" height="29" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+      <rect width="29" height="29" fill="#DFE2E6"/>
+      <path d="M0 0H29M0 4H29M0 12H29M0 24H29" stroke="#212326" stroke-width=".6" opacity=".45"/>
+      <path d="M0 19H29" stroke="#B39A64" stroke-width="1.2"/>
+    </pattern>
+    <pattern id="contacts" width="18" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 1H11L15 6 11 11H0" fill="url(#chisel)" stroke="#DFE2E6" stroke-width=".75"/>
+      <path d="M0 5H11V7H0Z" fill="#212326"/>
+    </pattern>
+    <g id="column">
+      <path d="M0 378V142Q0 90 39 38Q78 90 78 142V378Z" fill="#111214" stroke="#B39A64" stroke-width="1.6"/>
+      <path d="M4 376V142Q4 94 39 46Q74 94 74 142V376" fill="#971C29" stroke="url(#chisel)" stroke-width="4.8"/>
+      <path d="M6 377V148Q6 96 39 53Q72 96 72 148V377" fill="url(#lozenges)" opacity=".62"/>
+      <path d="M11 380V192Q11 154 24 143Q38 157 38 192V380M40 380V192Q40 154 54 143Q67 157 67 192V380" stroke="url(#chisel)" stroke-width="5"/>
+      <path d="M11 380V192Q11 154 24 143Q38 157 38 192V380M40 380V192Q40 154 54 143Q67 157 67 192V380" stroke="url(#inlay)" stroke-width="1.4"/>
+      <circle cx="39" cy="113" r="26" stroke="#111214" stroke-width="4"/>
+      <circle cx="39" cy="113" r="26" stroke="#DFE2E6" stroke-width="1"/>
+      <circle cx="39" cy="113" r="23" fill="url(#hatch)" stroke="#B39A64"/>
+      <path d="M29 103a10 10 0 1 1 20 0 10 10 0 1 1 0 20 10 10 0 1 1-20 0 10 10 0 1 1 0-20Z" fill="#971C29" stroke="#DFE2E6"/>
+      <path d="M39 95Q36 109 21 113Q36 116 39 131Q42 116 57 113Q42 110 39 95" fill="#111214" stroke="#B39A64"/>
+      <path d="M39 103 45 113 39 123 33 113Z" fill="#D13B47" stroke="#DFE2E6"/>
+      <path d="M20 324V172l4-15 5 15V290M49 324V172l5-15 5 15V294M39 55V84" stroke="#D13B47" stroke-width="2"/>
+    </g>
+    <g id="via">
+      <circle r="6.5" fill="#212326" stroke="#DFE2E6"/><circle r="4.6" fill="#D13B47"/>
+    </g>
+    <g id="bottom">
+      <path d="M14 0H280L204 34V74L178 100V182L141 219V245L109 278V320L91 338V351L56 390V410L31 435H14Z" fill="#111214" stroke="#B39A64"/>
+      <path d="M15 5H228L197 28V70L170 97V176L134 212V242L101 275V317L82 336V351L47 386V405L29 427H15Z" fill="url(#chisel)" stroke="#DFE2E6" stroke-width="1"/>
+      <path d="M16 9H205L190 24V65L164 91V172L128 208V238L94 272V312L73 333V350L39 383V399L15 421Z" fill="url(#chisel)" stroke="#111214" stroke-width="2"/>
+      <path d="M18 363V134L116 36V16H138L138 43 29 152V294Z" fill="#971C29"/>
+      <path d="M35 329V166L151 50V28H166V59L49 176V303Z" fill="url(#chisel)"/>
+      <path d="M40 316V176L159 57V29M47 308V184L170 61V37" stroke="#111214" stroke-width="4"/>
+      <path d="M21 390V115L112 24H185V65L159 91V121L125 155V184L114 195V171L93 192V232L68 257V269L50 287V347L28 370" fill="url(#vitre)" stroke="#111214" stroke-width="3"/>
+      <path d="M29 308V146L132 43V19H147V49L36 160V301Z" fill="#D13B47" stroke="#111214" stroke-width="2"/>
+      <path d="M62 342L81 323V301L107 275V247L117 237M32 378L51 359V344L72 323V298L98 272V244L117 225M43 366V344L64 323V296L91 269V241L117 215M189 71L160 100V159L133 186M180 70L155 95V156L123 188" stroke="#212326" stroke-width="1.1"/>
+      <path d="M38 356V341L59 320V290L83 266V236L110 209" stroke="#971C29" stroke-width="2.2"/>
+      <use href="#via" x="110" y="209"/><use href="#via" x="155" y="155"/>
+      <g stroke="#DFE2E6" stroke-width="1.65">
+        <path d="M25 388V138L120 43V18M33 343V165L148 50V23M40 316V176L159 57V29M47 308V184L170 61V37M56 271V193L144 105V85M64 261V198L153 109M73 252V206L151 128M82 234V210L140 152"/>
+        <path d="M97 193V173L112 158V149M122 183V163L151 134M28 117V56L57 27H99M34 110V62L61 35H83M42 99V66L65 43H74"/>
+      </g>
+      <path d="M87 245V215L158 144V97M29 295V149L134 44V17M18 365V134L116 36V16" stroke="#D13B47" stroke-width="2.4"/>
+      <path d="M0 12H117L19 115H0Z" fill="#971C29" stroke="#B39A64" stroke-width="1.4"/>
+      <path d="M0 17H105L22 104H0Z" fill="url(#lozenges)"/>
+      <use href="#via" x="82" y="234"/><use href="#via" x="148" y="23"/><use href="#via" x="170" y="37"/>
+      <use href="#via" x="140" y="152"/><use href="#via" x="112" y="149"/>
+    </g>
+  </defs>
+  <path d="M0 0H269Q165 56 165 194V401L149 431V620H0Z" fill="url(#vitre)"/>
+  <path d="M0 0H269Q165 56 165 194V401L149 431V620H0Z" fill="url(#lozenges)" opacity=".46"/>
+  <path d="M268 2Q164 58 164 188V397L145 428V600M277 3Q169 59 169 191V404L148 436V597" stroke="url(#inlay)" stroke-width="1.6"/>
+  <path d="M18 147Q19 66 91 4Q162 64 164 142V336L157 367V140Q155 70 91 13Q26 69 25 146Z" fill="url(#chisel)" stroke="#111214"/>
+  <path d="M24 421V144Q24 68 92 8Q158 68 158 144V480" stroke="#111214" stroke-width="12"/>
+  <path d="M24 421V144Q24 68 92 8Q158 68 158 144V480" stroke="url(#chisel)" stroke-width="9"/>
+  <path d="M24 421V144Q24 68 92 8Q158 68 158 144V480" stroke="#111214" stroke-width="5"/>
+  <path d="M24 421V144Q24 68 92 8Q158 68 158 144V480" stroke="url(#inlay)" stroke-width="3"/>
+  <use href="#column" transform="translate(27 68) scale(.79 1.12)"/>
+  <use href="#column" transform="translate(94 68) scale(.79 1.12)"/>
+  <path d="M91 10V132M42 77Q89 20 141 77Q91 54 91 137Q88 56 42 77" stroke="#B39A64"/>
+  <circle cx="91" cy="68" r="24" fill="#212326" stroke="#DFE2E6"/>
+  <circle cx="91" cy="68" r="20" fill="url(#hatch)" stroke="#B39A64"/>
+  <path d="M91 47 97 61 111 68 97 75 91 89 85 75 71 68 85 61Z" fill="#971C29" stroke="#DFE2E6"/>
+  <use href="#via" x="91" y="68"/>
+  <use href="#bottom" transform="translate(0 620) scale(1 -1)"/>
+  <path d="M181 407V434L233 486V510L269 546M187 409V431L240 484V505L269 534M193 409V428L247 482V500L269 522" stroke="#DFE2E6" opacity=".46" stroke-width=".82"/>
+  <path d="M188 159V136L221 104V78L270 29M196 157V141L227 110V81L272 36" stroke="#971C29" stroke-width="1.8"/>
+  <use href="#via" x="188" y="159"/><use href="#via" x="181" y="407"/>
+  <rect width="17" height="620" fill="#212326" stroke="#DFE2E6"/>
+  <rect width="17" height="620" fill="url(#contacts)"/>
+</svg>

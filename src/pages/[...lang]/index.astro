@@ -5,6 +5,7 @@ import nightPortrait from '../../assets/wind-night.png';
 import Site from '../../layouts/Site.astro';
 import PostList from '../../components/PostList.astro';
 import Icon from '../../components/Icon.astro';
+import SiliconRose from '../../components/SiliconRose.astro';
 import RoseWindow from '../../components/RoseWindow.astro';
 import Ornament from '../../components/Ornament.astro';
 import { locales, home, github, entries, copy, name, numbers, type Lang } from '../../lib/blog';
@@ -23,11 +24,14 @@ const [day, night] = await Promise.all([portrait, nightPortrait].map(src =>
     <div class="frame" aria-hidden="true">
       {['nw','ne','sw','se'].map(c => <i class={c}></i>)}
     </div>
-    <RoseWindow/>
-    <p class="book-title" lang="la">Aureum Codex</p>
+    <div class="illumination"><RoseWindow/><SiliconRose/></div>
+    <div class="edition">
+      <p class="book-title" lang="la">Aureum Codex</p>
+      <p class="book-title ferrum-title" lang="la">Ferrum Codex</p>
+    </div>
     <div class="signature"><h1 lang="en">{name}</h1></div>
-    <p class="roles">{t.engineer}<span aria-hidden="true"></span>{t.artist}</p>
-    <p class="introduction">{lang === 'zh' ? t.intro.split(/(?<=，)/).map(phrase => <span>{phrase}</span>) : t.intro}</p>
+    <p class="roles">{t.engineer}</p>
+    <p class="introduction">{t.intro}</p>
   </section>
   <section class="latest">
     <div class="section-title">
