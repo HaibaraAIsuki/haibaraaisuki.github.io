@@ -1,0 +1,44 @@
+/* In flow the full-width illustrations reserve the original space. The two square
+   faces share one centre here and one transform when attached to the sticky bar. */
+.illumination > .face {
+  position: absolute; top: 0; justify-self: center; height: 100%; width: auto;
+}
+.face { display: block; overflow: visible; pointer-events: none }
+.emblem {
+  position: absolute; top: 0; left: 0; aspect-ratio: 1; z-index: 1;
+  pointer-events: none; transform-origin: center; line-height: 0;
+}
+.emblem .face {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  transition: opacity 480ms, visibility 480ms;
+}
+.ferrum, [data-theme=dark] .aureum { visibility: hidden; opacity: 0 }
+[data-theme=dark] .ferrum { visibility: visible; opacity: 1 }
+/* A shadow behind the metal avoids rasterising the SVG with a filter before scaling. */
+:root:not([data-theme=dark]) .emblem::before {
+  content: ''; position: absolute; inset: 9%; border-radius: 50%;
+  box-shadow: 0 2px 2px color-mix(in srgb,var(--ink-black) 18%,transparent);
+}
+.bar .tools, .bar nav.show { z-index: 2 }
+/* Expanding and collapsing the second row must not scroll the hero underneath it. */
+@media (max-width: 940px) { body:has(.emblem) { overflow-anchor: none } }
+
+/* Apply the fade to the leads and their terminals only. The mask extends
+   beyond the central SVG viewport to include the ends of the long traces. */
+#disconnect .near { stop-opacity: var(--near,1) }
+#disconnect .middle { stop-opacity: var(--middle,1) }
+#disconnect .far { stop-opacity: var(--far,1) }
+.inner-pin { opacity: var(--near,1) }
+.middle-pin { opacity: var(--middle,1) }
+.outer-pin { opacity: var(--far,1) }
+
+.etch { opacity: var(--etch,1) }
+.hatching { fill-opacity: var(--etch,1) }
+.filigree { opacity: var(--filigree,1) }
+.inlay { fill-opacity: var(--inlay,1) }
+
+/* Below 60px compensate for subpixel strokes along the existing outlines. */
+.aureum .rim { stroke-width: calc(9 - 5 * var(--inlay,1)) }
+.ferrum .rim { stroke-width: calc(8 - 3 * var(--inlay,1)) }
+.petal { stroke-width: calc(7 - 3.5 * var(--inlay,1)) }
+.inner-leaf, .petal-lace { stroke-opacity: calc(.3 + .7 * var(--inlay,1)) }

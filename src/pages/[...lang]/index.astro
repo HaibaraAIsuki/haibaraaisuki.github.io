@@ -1,4 +1,5 @@
 ---
+import '../../styles/emblem.css';
 import { getImage } from 'astro:assets';
 import portrait from '../../assets/wind.png';
 import nightPortrait from '../../assets/wind-night.png';
@@ -24,7 +25,23 @@ const [day, night] = await Promise.all([portrait, nightPortrait].map(src =>
     <div class="frame" aria-hidden="true">
       {['nw','ne','sw','se'].map(c => <i class={c}></i>)}
     </div>
-    <div class="illumination"><RoseWindow/><SiliconRose/></div>
+    <div class="illumination" aria-hidden="true">
+      <svg width="0" height="0" style="position:absolute">
+        <defs>
+          <!-- Both mirrored ornaments use the same origin and coordinate system. -->
+          <radialGradient id="disconnect" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="480">
+            <stop offset=".35" stop-color="white" class="near"/>
+            <stop offset=".6" stop-color="white" class="middle"/>
+            <stop offset="1" stop-color="white" class="far"/>
+          </radialGradient>
+          <mask id="leads" maskUnits="userSpaceOnUse" x="-480" y="-198" width="960" height="396">
+            <rect x="-480" y="-198" width="960" height="396" fill="url(#disconnect)"/>
+          </mask>
+        </defs>
+      </svg>
+      <RoseWindow/>
+      <SiliconRose/>
+    </div>
     <div class="edition">
       <p class="book-title" lang="la">Aureum Codex</p>
       <p class="book-title ferrum-title" lang="la">Ferrum Codex</p>
@@ -48,4 +65,7 @@ const [day, night] = await Promise.all([portrait, nightPortrait].map(src =>
       <a href={github}><Icon icon="github" size={17}/> GitHub <Icon icon="upRight" size={13}/></a>
     </div>
   </section>
+  <script>
+    import '../../lib/dock-emblem';
+  </script>
 </Site>
