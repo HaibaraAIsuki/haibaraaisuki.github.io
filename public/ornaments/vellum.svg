@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="210">
+ <filter id="paper">
+  <feTurbulence type="fractalNoise" baseFrequency=".67 .49" numOctaves="4" stitchTiles="stitch"/>
+  <feColorMatrix type="saturate" values="0"/>
+  <feComponentTransfer>
+   <feFuncR type="linear" slope="0" intercept=".188"/>
+   <feFuncG type="linear" slope="0" intercept=".161"/>
+   <feFuncB type="linear" slope="0" intercept=".122"/>
+   <feFuncA type="linear" slope="1.3" intercept="-.57"/>
+  </feComponentTransfer>
+ </filter>
+ <path d="M0 0H210V210H0Z" fill="#30291F" filter="url(#paper)"/>
+</svg>

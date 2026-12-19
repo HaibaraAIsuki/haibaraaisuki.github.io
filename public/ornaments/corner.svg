@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" fill="none" stroke="#94712F" stroke-linecap="round" stroke-linejoin="round">
+ <defs>
+  <linearGradient id="leaf" x2=".28" y2="1"><stop stop-color="#F3D98B"/><stop offset=".36" stop-color="#C5A04B"/><stop offset=".7" stop-color="#E5BE57"/><stop offset="1" stop-color="#94712F"/></linearGradient>
+  <g id="arc">
+   <path d="M5 5H187M13 12H157M27 20H91L100 12M9 9H140l7-4M42 29H83L95 19M6 40Q75 35 106 78Q65 36 12 44" stroke-width=".8"/>
+   <path d="M109 12l5-4 6 4-6 4zm44 0 5-3 12 3-12 3zM183 5l4-3 4 3-4 3z" fill="url(#leaf)"/>
+   <path d="M34 34C90 19 98 61 135 29Q156 10 174 19M71 34C93 21 121 10 135 27Q150 46 128 54C111 59 100 44 108 35Q115 28 121 35C126 42 118 46 116 40" stroke-width="1.4"/>
+   <path d="M54 29C75 23 82 37 105 26C96 35 91 33 83 36C88 37 93 41 95 47C82 39 63 38 54 29Z" fill="#183B78"/>
+   <path d="M60 30Q78 35 89 32" stroke="#A8B3C1" stroke-width=".8"/>
+   <path d="M93 45C110 60 122 62 133 50Q113 62 112 45Q100 48 93 45ZM125 22Q142 18 149 11Q143 23 133 27ZM142 30Q155 12 176 22Q157 20 153 32Q151 27 142 30ZM75 45C92 46 101 59 100 70Q95 57 80 57Q87 55 75 45Z" fill="url(#leaf)"/>
+   <path d="M143 34Q163 16 175 34C160 26 166 43 154 39Q159 36 157 33Q151 39 143 34Z" fill="#183B78"/>
+   <path d="M76 42C115 63 108 78 93 84Q84 87 78 77C72 64 90 61 88 71" />
+   <path d="M50 43C73 29 87 59 63 60Q57 56 64 54Q54 54 50 43ZM101 78Q106 71 97 65Q100 72 94 76Q90 79 87 76Q89 86 101 78" fill="url(#leaf)"/>
+   <path d="M80 61Q97 57 94 70Q92 64 88 64Z" fill="#183B78"/>
+   <path d="M120 68Q131 62 142 47Q137 61 120 68ZM26 26Q35 13 46 20Q34 20 26 26" fill="url(#leaf)"/>
+   <path d="M122 60C150 59 144 39 161 44Q168 47 164 53C161 57 155 54 157 51M132 64Q150 61 147 73"/>
+   <circle cx="147" cy="73" r="2.1" fill="#183B78"/><circle cx="184" cy="27" r="2.4" fill="url(#leaf)"/><circle cx="109" cy="65" r="2" fill="#183B78"/>
+   <circle cx="127" cy="34" r="2.8" fill="url(#leaf)"/>
+   <path d="m122 76 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="url(#leaf)"/>
+  </g>
+ </defs>
+ <use href="#arc"/><use href="#arc" transform="matrix(0 1 1 0 0 0)"/>
+ <path d="M12 12Q48 9 56 49Q57 55 72 72Q55 57 49 56Q9 48 12 12" fill="#102548" stroke-width="1.4"/>
+ <path d="M16 16Q48 16 53 50Q16 48 16 16" fill="#183B78" stroke="#F3D98B"/>
+ <path d="M20 20Q42 21 45 35Q41 32 38 34Q39 38 49 49Q38 39 34 38Q32 41 35 45Q21 42 20 20" fill="url(#leaf)"/>
+ <path d="M25 25Q38 25 37 37Q25 38 25 25" fill="#183B78" stroke="#F3D98B"/>
+ <path d="M6 0l6 6-6 6-6-6Z" fill="url(#leaf)"/>
+ <circle cx="6" cy="6" r="2.4" fill="#183B78"/>
+ <path d="M64 64Q90 88 95 95M69 69Q84 72 87 87Q72 84 69 69" fill="url(#leaf)"/>
+ <circle cx="96" cy="96" r="2.2" fill="#183B78"/>
+</svg>

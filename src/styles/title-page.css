@@ -1,0 +1,85 @@
+.hero {
+  --inset: clamp(16px,1.7vw,30px);
+  position: relative; isolation: isolate; overflow: hidden; text-align: center;
+  color: var(--heading); padding: clamp(32px,3vw,56px) 0 clamp(56px,4.6vw,82px);
+  background: radial-gradient(ellipse at 50% 43%, var(--paper) 6%, color-mix(in srgb,var(--paper) 60%,var(--edge)) 54%,var(--edge));
+  border-bottom: 1px solid var(--metal);
+}
+.hero::before { opacity: .32 }
+[data-theme="dark"] .hero {
+  background: radial-gradient(ellipse at 50% 42%, var(--edge), var(--paper) 86%);
+}
+.frame { position: absolute; inset: var(--inset); border: 1px solid var(--metal); outline: 1px solid var(--rule); outline-offset: -6px; z-index: -1; pointer-events: none }
+.frame i { position: absolute; width: clamp(118px,14vw,210px); aspect-ratio: 1; background: url(/ornaments/corner.svg) center / contain no-repeat }
+.nw { left: -6px; top: -6px }
+.ne { right: -6px; top: -6px; transform: scaleX(-1) }
+.sw { left: -6px; bottom: -6px; transform: scaleY(-1) }
+.se { right: -6px; bottom: -6px; transform: scale(-1) }
+.engraving { position: absolute; inset: calc(var(--inset) + 6px); pointer-events: none; z-index: -1; overflow: hidden; mix-blend-mode: multiply; opacity: .64 }
+.engraving::before, .engraving::after {
+  content: ""; position: absolute; width: min(33vw,512px); aspect-ratio: .88; bottom: -3%; left: -3%;
+  background: url(/ornaments/abbey.svg) bottom left / contain no-repeat;
+  mask-image: linear-gradient(90deg, var(--ink) 20%, transparent 97%);
+}
+.engraving::after { right: -3%; left: auto; transform: scaleX(-1) }
+[data-theme="dark"] .engraving { mix-blend-mode: screen; opacity: .35 }
+[data-theme="dark"] .engraving::before, [data-theme="dark"] .engraving::after { filter: invert(1) }
+.rose {
+  display: block; width: clamp(420px,min(41vw,65vh),600px); height: auto;
+  margin: 0 auto; color: var(--metal); overflow: visible;
+  filter: drop-shadow(0 2px 1px color-mix(in srgb,var(--ink-black) 18%,transparent));
+}
+.rose .glass { animation: illuminate 1.05s ease-out }
+.rose .flourish { animation: illuminate 1.36s ease-out }
+.rose .tracing { stroke-dasharray: 1; animation: trace 1.25s ease-in-out }
+@keyframes illuminate { from { opacity: .18 } to { opacity: 1 } }
+@keyframes trace { from { stroke-dashoffset: 1 } to { stroke-dashoffset: 0 } }
+.book-title {
+  font: 560 clamp(53px,5.3vw,86px)/1.15 var(--inscription); letter-spacing: .105em; padding-left: .105em;
+  text-transform: uppercase; margin: 9px auto 8px; text-shadow: 0 1px var(--paper), 0 2px 0 var(--rule);
+}
+.signature { display: flex; justify-content: center; align-items: center; gap: 18px; margin: 12px 0 10px }
+.signature h1 { font: italic 600 clamp(30px,2.65vw,42px)/1.15 var(--display); color: var(--rubric) }
+.signature::before, .signature::after {
+  content: ""; width: clamp(90px,10vw,156px); height: 14px; background: var(--metal);
+  clip-path: polygon(0 50%,6% 41%,9% 50%,76% 41%,82% 27%,89% 45%,91% 50%,95% 9%,100% 50%,95% 91%,91% 50%,89% 55%,82% 73%,76% 59%,9% 50%,6% 59%);
+}
+.signature::after { transform: scaleX(-1) }
+.roles { display: flex; align-items: center; justify-content: center; gap: 16px; font: 650 15px/1.7 var(--inscription); text-transform: uppercase; letter-spacing: .095em }
+.roles:lang(zh) { font-size: 17px; letter-spacing: .14em }
+.roles span { background: var(--metal) }
+.introduction {
+  max-width: min(50vw,510px); margin: 12px auto 0; font-size: 20px; line-height: 1.45;
+  color: var(--ink); text-wrap: balance;
+}
+.introduction span { display: inline-block }
+.introduction:lang(zh) { max-width: min(50vw,460px); font-size: 17px; line-height: 1.85 }
+@media(min-width:1750px) { .hero { padding-bottom: 80px } }
+@media(max-width:990px) {
+  .book-title { font-size: 5.7vw }
+  .engraving { opacity: .5 }
+  .introduction { max-width: 55vw; font-size: 19px }
+  .frame i { width: 13vw }
+}
+@media(max-width:740px) {
+  .hero { --inset: 12px; padding: 35px 24px 52px }
+  .frame i { width: clamp(68px,15vw,102px) }
+  .rose { width: min(87vw,390px); position: relative; left: 50%; transform: translateX(-50%); margin: 0 }
+  .book-title { font-size: 7.25vw; margin-block: 16px 8px; white-space: nowrap; letter-spacing: .075em }
+  .signature { gap: 13px; margin-block: 12px }
+  .signature h1 { font-size: 28px }
+  .signature::before,.signature::after { width: 17vw }
+  .roles { font-size: 13px; gap: 11px; letter-spacing: .06em }
+  .roles:lang(zh) { font-size: 15px }
+  .introduction, .introduction:lang(zh) { max-width: min(78vw,420px); font-size: 18px }
+  .introduction:lang(zh) { font-size: 17px }
+  .engraving { opacity: .19 }
+  .engraving::before, .engraving::after { width: 26vw; bottom: -2% }
+}
+@media(max-width:480px) {
+  .engraving { display: none }
+  .hero { padding-bottom: 57px }
+  .rose { width: 83vw }
+  .roles { font-size: 12px }
+  .book-title { letter-spacing: .05em }
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" fill="none">
+ <rect x="1" y="1" width="70" height="70" fill="#102548" stroke="#94712F" stroke-width="2"/>
+ <rect x="5" y="5" width="62" height="62" stroke="#E5BE57" fill="#183B78"/>
+ <defs>
+  <g id="corner" stroke="#F3D98B" stroke-width="1.2">
+    <path d="M4 37Q5 4 37 4M11 40C5 13 26 11 24 19S15 20 19 17M40 11C13 5 11 26 19 24S20 15 17 19"/>
+    <path d="M7 7Q16 6 14 14Q6 16 7 7Z" fill="#C5A04B"/>
+    <circle cx="11" cy="34" r="2" fill="#E8EDF2"/>
+  </g>
+ </defs>
+ <use href="#corner"/><use href="#corner" transform="rotate(90 36 36)"/><use href="#corner" transform="rotate(180 36 36)"/><use href="#corner" transform="rotate(270 36 36)"/>
+</svg>

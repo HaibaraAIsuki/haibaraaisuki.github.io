@@ -1,30 +1,39 @@
 ---
-import '@fontsource-variable/geist';
-import '@fontsource-variable/geist-mono';
+import '@fontsource-variable/cinzel';
+import '@fontsource-variable/cormorant-garamond';
+import '@fontsource-variable/cormorant-garamond/wght-italic.css';
+import '@fontsource-variable/eb-garamond';
+import '@fontsource-variable/eb-garamond/wght-italic.css';
+import '@fontsource-variable/inter';
+import '@fontsource/ibm-plex-mono/latin-400.css';
+import '@fontsource-variable/noto-serif-sc';
+import '@fontsource-variable/noto-sans-sc';
+import '../styles/tokens.css';
 import '../styles/site.css';
 import Icon from '../components/Icon.astro';
-import { type Lang, copy, entries, home, name, postUrl } from '../lib/blog';
+import Ornament from '../components/Ornament.astro';
+import { type Lang, copy, entries, home, name, postUrl, languages, labels } from '../lib/blog';
 
 interface Props {
   lang: Lang;
   active?: number;
   title?: string;
   description?: string;
-  alternate?: string | null;
+  translations?: Lang[];
   missing?: boolean;
 }
-const { lang, active, title, description, alternate, missing } = Astro.props;
+const { lang, active, title, description, translations = languages, missing } = Astro.props;
 const t = copy[lang];
 const base = home(lang);
-const other = lang === 'en' ? 'zh' : 'en';
-const otherPage = alternate === undefined ? home(other) + Astro.url.pathname.slice(base.length) : alternate;
+const relative = Astro.url.pathname.slice(base.length);
+const translated = (code: Lang) => home(code) + (missing || !translations.includes(code) ? '' : relative);
 const paths = ['', 'categories/', 'archive/', 'about/'];
 const pageTitle = title ? title + ' · ' + name : name;
 const posts = await entries(lang);
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
 <!doctype html>
-<html lang={lang === 'zh' ? 'zh-CN' : 'en'}>
+<html lang={lang === 'zh' ? 'zh-CN' : lang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -32,25 +41,24 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <title>{pageTitle}</title>
     {missing ? <meta name="robots" content="noindex" /> : <>
       <link rel="canonical" href={canonical} />
-      <link rel="alternate" hreflang={lang} href={canonical} />
-      {otherPage && <link rel="alternate" hreflang={other} href={new URL(otherPage, Astro.site)}/>}
+      {translations.map(code => <link rel="alternate" hreflang={code} href={new URL(translated(code), Astro.site)}/>)}
       <meta property="og:url" content={canonical} />
       <meta property="og:title" content={pageTitle} />
       <meta property="og:description" content={description ?? t.intro} />
     </>}
-    <link rel="icon" type="image/svg+xml" href="/chip.svg" />
+    <link rel="icon" type="image/svg+xml" href="/ornaments/book.svg" />
     <link rel="alternate" type="application/rss+xml" href={base + 'rss.xml'} title={pageTitle} />
     <script is:inline>
       let mode;
       try { mode = localStorage.getItem('theme'); } catch {}
-      document.documentElement.dataset.theme = mode || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.dataset.theme = (mode === 'dark' || mode === 'light') ? mode : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
     </script>
   </head>
   <body>
     <a class="skip" href="#main">{t.skip}</a>
-    <header>
+    <header class="binding" id="top">
       <div class="wrap bar">
-        <a class="brand" href={base} aria-label={t.title}><img src="/chip.svg" width="32" height="32" alt="" /><span>{t.title}</span></a>
+        <a class="brand" href={base} aria-label={name + ' · ' + t.title}><img src="/ornaments/book.svg" width="42" height="42" alt="" /><span>{name}</span></a>
         <nav id="nav">
           {t.nav.map((label, i) => <a href={base + paths[i]} class:list={{'nav-about': paths[i] === 'about/'}} aria-current={active === i ? 'page' : undefined}>{label}</a>)}
         </nav>
@@ -59,18 +67,24 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
           <button id="theme" title={t.theme} aria-label={t.theme}>
             <Icon icon="moon"/><Icon icon="sun"/>
           </button>
-          <a class="lang" href={otherPage || home(other)} lang={other} hreflang={other} title={otherPage ? undefined : t.fallback}>
-            <Icon icon="globe" size={17}/>{lang === 'en' ? '中文' : 'EN'}
-          </a>
+          <div class="languages">
+            {languages.map(code => (
+              <a class="lang" href={translated(code)} lang={code} hreflang={code}
+                aria-current={code === lang && !missing ? 'true' : undefined}
+                title={translations.includes(code) && !missing ? labels[code] : t.fallback + ' ' + labels[code]}
+                aria-label={labels[code]}>{code === 'zh' ? '中文' : code.toUpperCase()}</a>
+            ))}
+          </div>
           <button id="menu" aria-label={t.menu} aria-controls="nav" aria-expanded="false"><Icon icon="menu"/></button>
         </div>
       </div>
     </header>
-    <main class="wrap" id="main"><slot /></main>
-    <footer class="wrap">
+    <main id="main"><slot /></main>
+    <footer class="binding"><div class="wrap colophon">
       <span>© {new Date().getUTCFullYear()} {name}</span>
+      <Ornament kind="tail"/>
       <a href={base + 'rss.xml'}><Icon icon="rss" size={15}/>{t.rss}</a>
-    </footer>
+    </div></footer>
     <dialog aria-label={t.search} id="find">
       <div class="query">
         <Icon icon="search" />
@@ -78,7 +92,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
         <button aria-label={t.close}><Icon icon="close"/></button>
       </div>
       <ul>
-        {posts.map(post => <li data-content={post.data.description}>
+        {posts.map(post => <li data-content={[post.data.description, ...(post.data.tags || [])].join(' ')}>
           <a href={postUrl(post)}>{post.data.title}<small>{post.data.category}</small></a>
         </li>)}
       </ul>
@@ -92,6 +106,9 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
         root.dataset.theme = mode;
         try { localStorage.setItem('theme', mode); } catch {}
       };
+      document.addEventListener('click', event => {
+        if (!(event.target as Element).closest('header')) toggleMenu(false);
+      });
       const menu = $('menu');
       const toggleMenu = (open: boolean) => {
         menu.setAttribute('aria-expanded', String(open));

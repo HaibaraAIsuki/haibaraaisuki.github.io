@@ -5,7 +5,9 @@ import nightPortrait from '../../assets/wind-night.png';
 import Site from '../../layouts/Site.astro';
 import PostList from '../../components/PostList.astro';
 import Icon from '../../components/Icon.astro';
-import { locales, home, github, entries, copy, name, type Lang } from '../../lib/blog';
+import RoseWindow from '../../components/RoseWindow.astro';
+import Ornament from '../../components/Ornament.astro';
+import { locales, home, github, entries, copy, name, numbers, type Lang } from '../../lib/blog';
 export const getStaticPaths = locales;
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -17,25 +19,29 @@ const [day, night] = await Promise.all([portrait, nightPortrait].map(src =>
 ---
 <Site lang={lang} active={0}>
   <section class="hero">
-    <div class="bio">
-      <h1 lang="en">{name}</h1>
-      <p class="roles">{t.engineer}<span aria-hidden="true">/</span>{t.artist}</p>
-      <p>{t.intro}</p>
-      <div class="links">
-        <a class="about-me" href={home(lang) + 'about/'}>{t.aboutMe} <Icon icon="next" size={15}/></a>
-        <a href={github}><Icon icon="github" size={18}/> GitHub <Icon icon="upRight" size={13}/></a>
-      </div>
+    <div class="engraving" aria-hidden="true"></div>
+    <div class="frame" aria-hidden="true">
+      {['nw','ne','sw','se'].map(c => <i class={c}></i>)}
     </div>
-    <div class="portrait" aria-hidden="true" style={{
-      '--day': `url(${day.src})`,
-      '--night': `url(${night.src})`,
-    }}></div>
+    <RoseWindow/>
+    <p class="book-title" lang="la">Aureum Codex</p>
+    <div class="signature"><h1 lang="en">{name}</h1></div>
+    <p class="roles">{t.engineer}<span aria-hidden="true"></span>{t.artist}</p>
+    <p class="introduction">{lang === 'zh' ? t.intro.split(/(?<=，)/).map(phrase => <span>{phrase}</span>) : t.intro}</p>
   </section>
   <section class="latest">
     <div class="section-title">
-      <h2>{t.latest}</h2>
-      <a href={home(lang) + 'archive/'}>{t.archive} <Icon icon="next" size={17}/></a>
+      <h2><Ornament kind="flower"/>{t.latest}</h2>
+      <a href={home(lang) + 'archive/'}>{t.archive} <Icon icon="next" size={16}/></a>
     </div>
-    {posts.length ? <PostList lang={lang} posts={posts.slice(0,6)}/> : <p>{t.unpublished}</p>}
+    {posts.length ? <PostList lang={lang} posts={posts.slice(0,6)} chapters={numbers(posts)}/> : <p>{t.unpublished}</p>}
+    <div class="links author">
+      <div class="portrait" aria-hidden="true" style={{
+        '--day': 'url(' + day.src + ')',
+        '--night': 'url(' + night.src + ')',
+      }}></div>
+      <a href={home(lang) + 'about/'}>{t.aboutMe} <Icon icon="next" size={15}/></a>
+      <a href={github}><Icon icon="github" size={17}/> GitHub <Icon icon="upRight" size={13}/></a>
+    </div>
   </section>
 </Site>

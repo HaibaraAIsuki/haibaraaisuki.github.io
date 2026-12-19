@@ -1,0 +1,68 @@
+article.page { margin-top: 36px }
+.frontispiece { margin: 12px 0 23px; text-align: center }
+.chapter { font: 600 16px var(--inscription); color: var(--rubric); letter-spacing: .13em; text-transform: uppercase; margin-bottom: 12px }
+.chapter .flower { width: 42px; margin: 0 auto 13px }
+.frontispiece .meta { justify-content: center; margin: 20px auto 15px }
+.frontispiece h1 { font-size: clamp(35px,4.4vw,55px); line-height: 1.12 }
+.frontispiece h1:lang(zh) { font-size: clamp(28px,3.4vw,43px); line-height: 1.46 }
+.toc { background: var(--wash); border-block: 1px solid var(--rule); margin-bottom: 36px }
+.toc summary { cursor: pointer; color: var(--blue); font: 550 15px/1.55 var(--ui); padding: 14px 20px }
+.toc summary::marker { color: var(--rubric); font-size: 13px }
+.toc ol { list-style: none; margin: 0; padding: 0 22px 16px; font-size: .93em }
+.toc li { margin: 7px 0 }
+.toc .sub { padding-left: 1em }
+.toc[open] ol { animation: open-index .26s ease-out }
+@keyframes open-index { from { opacity: .3 } }
+.manuscript.initial > p:first-child::first-letter {
+  float: left; font: 600 48px/1 var(--display); padding: 12px 20px; margin: .08em 14px 2px 0;
+  background: var(--royal-blue) url(/ornaments/initial.svg) center / 100% 100% no-repeat;
+  color: var(--gold-highlight); text-shadow: 1px 1px var(--deep-gold);
+}
+.manuscript.initial > p:first-child:lang(zh)::first-letter { font: 600 34px/1.3 var(--body); padding: 11px 15px; margin-top: .16em }
+.manuscript h2, .manuscript h3 { color: var(--blue); margin: 1.6em 0 .65em; text-wrap: pretty; scroll-margin-top: 1em }
+.manuscript h2 { border-top: 1px solid var(--rule); padding-top: .86em; font-size: 1.58em }
+.manuscript h3 { font-size: 1.29em }
+.manuscript h2:lang(zh) { font-size: 1.4em }
+.manuscript ul { list-style: disc; padding-inline-start: 1.35em }
+.manuscript ol { padding-inline-start: 1.45em }
+.manuscript li::marker { color: var(--rubric) }
+.manuscript img { max-width: 100%; height: auto; border-radius: 0 !important }
+.manuscript figure { margin: 2em 0 }
+.manuscript figure img { outline: 1px solid var(--rule); outline-offset: 3px }
+.manuscript blockquote, .manuscript aside { color: var(--text); background: var(--wash); padding: 1px 1em; margin: 1.5em 0; border-left: 3px double var(--metal) }
+.manuscript aside { font-size: .92em; border-left-style: solid; padding-block: .8em }
+.manuscript table { border-collapse: collapse; font-size: .92em; display: block; overflow-x: auto }
+.manuscript :is(th,td) { border: 1px solid var(--rule); padding: .44em .8em; min-width: 6em }
+.manuscript th { color: var(--blue); background: var(--wash) }
+.manuscript .footnotes { font-size: .88em; border-top: 1px solid var(--rule); margin-top: 2em }
+.manuscript hr { border: 0; border-block: 1px solid var(--rule); width: 39%; height: 6px; margin: 2.4em auto }
+.manuscript .katex { font-size: 1.05em; overflow-wrap: normal }
+.manuscript .katex-display { padding: .65em 0; overflow: auto hidden }
+code, pre { font-family: var(--mono); font-weight: 400 }
+:not(pre)>code { display: inline-block; max-width: 100%; line-height: 1.46; vertical-align: baseline; font-size: .78em; background: var(--wash); padding: .08em .24em; color: var(--blue) }
+.code { position: relative; margin: 1.45em 0; border: 1px solid var(--metal); background: var(--royal-blue); color: var(--silver-white) }
+pre { padding: 22px; line-height: 1.75; font-size: 14px; overflow: auto; tab-size: 2; margin: 0; background: var(--royal-blue); color: var(--silver-white) }
+.code::after {
+  content: ""; position: absolute; inset: 3px; pointer-events: none;
+  background: url(/ornaments/engraving.svg) left top / 22px 22px no-repeat;
+}
+.code pre { padding-top: 54px; color-scheme: dark }
+.code pre[data-language]::before {
+  content: attr(data-language); position: absolute; inset: 0 0 auto; padding: 14px 18px;
+  color: var(--gold-highlight); font: 12px var(--mono); text-transform: uppercase; border-bottom: 1px solid var(--rule);
+}
+.copy { position: absolute; right: 10px; top: 4px; font: 13px var(--ui); padding: 10px; z-index: 1 }
+.copy:hover { color: var(--gold-highlight) }
+.code :focus-visible { outline-color: var(--gold-highlight); outline-offset: -3px }
+.end { margin-top: 54px; text-align: center }
+@media(max-width:640px) {
+  article.page { margin-top: 12px }
+  .frontispiece { margin-top: 4px }
+  .chapter .flower { width: 30px }
+  .toc { margin-bottom: 24px }
+  pre { font-size: 13px; padding-inline: 15px }
+  .copy { font-size: 12px; right: 4px }
+  .code pre[data-language]::before { padding-inline: 17px; font-size: 11px }
+  .manuscript.initial > p:first-child::first-letter { font-size: 35px; padding: 10px 15px; margin-right: 10px }
+  .manuscript.initial > p:first-child:lang(zh)::first-letter { font-size: 29px; padding: 8px 12px }
+}

@@ -3,12 +3,13 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 const posts = defineCollection({
-  loader: glob({ base: './src/posts', pattern: '{en,zh}/*.md' }),
+  loader: glob({ base: './src/posts', pattern: '{en,zh,de}/*.md' }),
   schema: z.object({
     title: z.string().trim().min(1),
     description: z.string().trim().min(1),
     date: z.coerce.date(),
     category: z.string().trim().min(1),
+    tags: z.array(z.string().trim().min(1)).optional(),
     draft: z.boolean().default(false),
   }),
 });

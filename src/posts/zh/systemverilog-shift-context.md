@@ -3,6 +3,7 @@ title: "SystemVerilog 常用语法整理"
 description: "写 RTL 时的学习笔记，整理了信号声明、组合逻辑与时序逻辑、常用运算符、位选与切片、拼接、符号扩展和立即断言。"
 date: 2026-12-16
 category: SystemVerilog
+tags: [RTL]
 draft: false
 ---
 

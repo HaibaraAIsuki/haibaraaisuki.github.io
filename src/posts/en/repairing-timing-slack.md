@@ -3,6 +3,7 @@ title: "Repairing Timing Slack"
 description: "A hold violation of −0.119 ns on PPE-1 V9.2 sent me from a single bit in a waveform to eight transistors in a delay cell. Then I found a second cell in the layout."
 date: 2026-12-18
 category: Physical Design
+tags: [OpenROAD]
 draft: false
 ---
 

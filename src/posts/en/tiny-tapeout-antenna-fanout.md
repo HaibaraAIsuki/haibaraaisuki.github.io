@@ -3,6 +3,7 @@ title: "Tiny Tapeout: How Antenna Diodes Broke My Fanout Budget Twice"
 description: "A six-load net ended up driving 13 loads. The next failure took just one diode. What two layouts taught me about splitting long nets in PPE-1."
 date: 2026-12-16
 category: Physical Design
+tags: [Tiny Tapeout]
 draft: false
 ---
 

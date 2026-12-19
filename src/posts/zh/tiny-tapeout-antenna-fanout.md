@@ -3,6 +3,7 @@ title: "Tiny Tapeout 上的两次扇出超限，第二次只多了一颗二极�
 description: "一条网原来带 6 个负载，布线后变成了 13 个。第一次修复后，另一条网又从 8 变成了 9。复盘 PPE-1 怎样为天线修复预留扇出余量。"
 date: 2026-12-16
 category: 物理设计
+tags: [Tiny Tapeout]
 draft: false
 ---
 

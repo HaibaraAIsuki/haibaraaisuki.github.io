@@ -11,6 +11,9 @@ const post = (file, date, draft = false) => {
   writeFileSync(join(cwd, 'src/posts', file + '.md'), [
     '---', 'title: ' + file, 'description: Search fixture',
     'date: ' + date, 'category: Web', 'draft: ' + draft, '---',
+    '', '## Logic', '', 'Inline $x^2$ and `$signed`.', '',
+    '$$', '\\frac{1}{2} + x = 3', '$$', '',
+    '> Boundary at 50 ns.', '', '| CLK | D |', '| --- | --- |', '| 1 | 0 |', '',
     '```js', 'const answer = 42;', '```',
   ].join('\n'));
 };
@@ -19,7 +22,7 @@ try {
   for (const file of ['astro.config.mjs', 'package.json', 'tsconfig.json', 'public', 'src']) {
     cpSync(file, join(cwd, file), { recursive: true, filter: path => resolve(path) !== resolve('src/posts') });
   }
-  for (const lang of ['en', 'zh']) mkdirSync(join(cwd, 'src/posts', lang), { recursive: true });
+  for (const lang of ['en', 'zh', 'de']) mkdirSync(join(cwd, 'src/posts', lang), { recursive: true });
   post('en/paired', '2025-12-31');
   post('zh/paired', '2025-12-31');
   post('en/solo', '2026-01-01');

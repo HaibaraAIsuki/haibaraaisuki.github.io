@@ -1,11 +1,12 @@
 ---
 import Site from '../../layouts/Site.astro';
-import { locales, copy, entries, postUrl, formatDate, type Lang } from '../../lib/blog';
+import { locales, copy, numbers, entries, postUrl, formatDate, type Lang } from '../../lib/blog';
 export const getStaticPaths = locales;
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = copy[lang];
 const posts = await entries(lang);
+const chapters = numbers(posts);
 const years = [...new Set(posts.map(post => post.data.date.getUTCFullYear()))];
 ---
 <Site lang={lang} active={2} title={t.nav[2]}>
@@ -16,8 +17,9 @@ const years = [...new Set(posts.map(post => post.data.date.getUTCFullYear()))];
       <ul class="rows">
         {posts.filter(post => post.data.date.getUTCFullYear() === year).map(post =>
           <li><a href={postUrl(post)}>
+            <span class="number">{chapters.get(post.id)}</span>
             <time datetime={post.data.date.toISOString()}>{formatDate(post.data.date,lang)}</time>
-            {post.data.title}
+            <span>{post.data.title}</span>
           </a></li>
         )}
       </ul>

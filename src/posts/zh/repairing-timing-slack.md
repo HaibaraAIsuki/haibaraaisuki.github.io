@@ -3,6 +3,7 @@ title: "修补时序余量"
 description: "PPE-1 V9.2 的 Hold 余量是 −0.119 ns。为了弄懂 old2 到底要留住哪个数，我和 AI 从 50 ns 那一拍查到延迟单元里的八只晶体管，又把 OpenROAD 的修复跑了两遍。"
 date: 2026-12-18
 category: 物理设计
+tags: [OpenROAD]
 draft: false
 ---
 

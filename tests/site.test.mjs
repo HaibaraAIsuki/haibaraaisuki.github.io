@@ -3,6 +3,9 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { test } from 'node:test';
 import { parseFrontmatter } from 'astro/markdown';
 
+const locales = ['en', 'zh', 'de'];
+const root = lang => lang === 'en' ? '/' : '/' + lang + '/';
+const localeOf = path => path.match(/^\/(zh|de)\//)?.[1] ?? 'en';
 const origin = 'https://haibaraaisuki.github.io';
 const read = path => readFileSync(path, 'utf8');
 const built = path => 'dist' + path + (path.endsWith('/') ? 'index.html' : '');
@@ -14,7 +17,7 @@ const pages = readdirSync('dist', { recursive: true })
   .map(file => '/' + file.replaceAll('\\', '/').replace(/index\.html$/, ''));
 
 test('all local navigation, styles, images and fragment targets exist', () => {
-  assert.ok(pages.includes('/') && pages.includes('/zh/'));
+  for (const lang of locales) assert.ok(pages.includes(root(lang)));
   for (const path of pages) {
     const page = html(path);
     const refs = page.matchAll(/<(?:a|link|img|script)\s[^>]*?\b(?:href|src)="([^"]+)"/g);
@@ -38,8 +41,8 @@ test('all local navigation, styles, images and fragment targets exist', () => {
   }
 });
 
-test('both homepages lead with chip engineering and keep the illustration off reading pages', () => {
-  for (const [base, engineer, artist] of [['/', 'Chip engineer', 'Animator'], ['/zh/', '芯片工程师', '动画师']]) {
+test('all homepages lead with chip engineering and keep the illustration off reading pages', () => {
+  for (const [base, engineer, artist] of [['/', 'Chip engineer', 'Animator'], ['/zh/', '芯片工程师', '动画师'], ['/de/', 'Chipentwickler', 'Animator']]) {
     const home = main(base);
     const bio = home.split('</section>')[0].replace(/<[^>]+>/g, ' ');
     assert.ok(bio.includes('Henry G') && bio.includes(engineer) && bio.includes(artist), base);
@@ -51,14 +54,14 @@ test('both homepages lead with chip engineering and keep the illustration off re
       assert.equal(bytes.toString('ascii', 8, 12), 'WEBP', asset);
     }
   }
-  for (const path of pages.filter(path => !['/', '/zh/'].includes(path))) {
+  for (const path of pages.filter(path => !locales.map(root).includes(path))) {
     assert.doesNotMatch(main(path), /class="portrait"/, path);
   }
 });
 
-test('both languages show Henry G, link to About and retain the GitHub account', () => {
+test('all languages show Henry G, link to About and retain the GitHub account', () => {
   const profile = 'https://github.com/HaibaraAIsuki';
-  for (const [base, label] of [['/', 'About me'], ['/zh/', '关于我']]) {
+  for (const [base, label] of [['/', 'About me'], ['/zh/', '关于我'], ['/de/', 'Über mich']]) {
     const page = html(base);
     const about = base + 'about/';
     assert.ok(page.includes('<title>Henry G</title>'), base);
@@ -76,9 +79,9 @@ test('both languages show Henry G, link to About and retain the GitHub account',
   }
 });
 
-const content = ['en', 'zh'].flatMap(lang => {
+const content = locales.flatMap(lang => {
   const dir = 'src/posts/' + lang;
-  const base = lang === 'en' ? '/' : '/zh/';
+  const base = root(lang);
   return readdirSync(dir).filter(file => file.endsWith('.md')).map(file => {
     const { frontmatter: data, content } = parseFrontmatter(read(dir + '/' + file));
     const path = base + 'posts/' + file.slice(0,-3) + '/';
@@ -94,24 +97,39 @@ test('only published posts get routes and reciprocal translation links', () => {
     assert.equal(content.length, 4);
   }
   assert.deepEqual(routes.sort(), published.map(post => post.path).sort());
-  const indexed = Array.from(sitemap.matchAll(/<loc>[^<]*?(\/(?:zh\/)?posts\/[^<]+)<\/loc>/g), m => m[1]);
+  const indexed = Array.from(sitemap.matchAll(/<loc>[^<]*?(\/(?:(?:zh|de)\/)?posts\/[^<]+)<\/loc>/g), m => m[1]);
   assert.deepEqual(indexed.sort(), routes);
   for (const post of published) {
-    const other = post.lang === 'en' ? 'zh' : 'en';
-    const translation = published.find(item => item.lang === other && item.file === post.file);
-    const destination = translation?.path ?? (other === 'zh' ? '/zh/' : '/');
     const page = html(post.path);
-    assert.ok(page.includes('class="lang" href="' + destination + '"'), post.path);
-    assert.equal(page.includes('rel="alternate" hreflang="' + other + '"'), !!translation, post.path);
+    for (const other of locales) {
+      const translation = published.find(item => item.lang === other && item.file === post.file);
+      const destination = translation?.path ?? root(other);
+      assert.ok(page.includes('class="lang" href="' + destination + '" lang="' + other + '"'), post.path);
+      assert.equal(page.includes('rel="alternate" hreflang="' + other + '"'), !!translation, post.path);
+      if (translation) {
+        assert.ok(page.includes('hreflang="' + other + '" href="' + origin + destination + '"'), destination);
+      }
+    }
+    if (process.env.BLOG_FIXTURE === '1') {
+      const article = main(post.path);
+      assert.match(article, /class="katex-display"/);
+      assert.equal((article.match(/class="katex-mathml"/g) ?? []).length, 2);
+      assert.ok(article.includes('<mi>x</mi>') && article.includes('<mfrac>'));
+      assert.ok(article.includes('<code>$signed</code>'));
+      assert.match(article, /<table>/);
+      assert.match(article, /<blockquote>/);
+      assert.match(article, /<details class="toc">/);
+      assert.ok(article.includes('href="#logic"'));
+    }
     if (/^```js(?:\s|$)/m.test(post.content)) {
       assert.match(main(post.path), /<pre[^>]*data-language="js"><code><span/);
     }
   }
 });
 
-for (const lang of ['en', 'zh']) {
+for (const lang of locales) {
   test(lang + ' home, archive, categories and RSS use this language and newest-first dates', () => {
-    const base = lang === 'en' ? '/' : '/zh/';
+    const base = root(lang);
     const home = main(base);
     const archive = main(base + 'archive/');
     const categories = main(base + 'categories/');
@@ -120,16 +138,16 @@ for (const lang of ['en', 'zh']) {
       Date.parse(b.data.date) - Date.parse(a.data.date) || a.file.localeCompare(b.file));
     const expected = posts.map(post => post.path);
     const links = fragment => Array.from(fragment.matchAll(/href="([^"]*\/posts\/[^"]+)"/g), m => m[1]);
-    assert.ok(html(base).includes('<html lang="' + (lang === 'zh' ? 'zh-CN' : 'en') + '"'));
+    assert.ok(html(base).includes('<html lang="' + (lang === 'zh' ? 'zh-CN' : lang) + '"'));
     assert.deepEqual(links(home), expected.slice(0,6));
     assert.deepEqual(links(archive), expected);
     assert.deepEqual(links(categories).sort(), [...expected].sort());
-    for (const path of pages.filter(path => path.startsWith('/zh/') === (lang === 'zh'))) {
+    for (const path of pages.filter(path => localeOf(path) === lang)) {
       const dialog = html(path).split('<dialog')[1].split('</dialog>')[0];
       assert.deepEqual(links(dialog), expected, path + ' search index');
     }
     if (posts.length === 0) {
-      const empty = lang === 'en' ? 'No posts yet.' : '暂无文章。';
+      const empty = lang === 'en' ? 'No posts yet.' : lang === 'de' ? 'Noch keine Beiträge.' : '暂无文章。';
       for (const section of [home, archive, categories]) assert.ok(section.includes(empty));
       assert.doesNotMatch(rss, /<item\b/);
     }
@@ -138,6 +156,11 @@ for (const lang of ['en', 'zh']) {
       expected.map(path => origin + path));
     for (const { path, data } of posts) {
       const date = new Date(data.date);
+      for (const tag of data.tags ?? []) {
+        assert.ok(main(path).includes('<span>' + tag + '</span>'), path);
+        assert.ok(categories.includes('<span>' + tag + '</span>'), path);
+        assert.ok(html(path).split('<dialog')[1].includes(tag), path + ' searchable tag');
+      }
       assert.ok(archive.includes('<h2>' + date.getUTCFullYear() + '</h2>'));
       assert.ok(main(path).includes('datetime="' + date.toISOString() + '"'));
       assert.ok(main(path).includes('categories/#' + encodeURIComponent(data.category)));

@@ -1,0 +1,49 @@
+:root {
+  --parchment-yellow: #F3E3B2;
+  --medieval-yellow: #E5BE57;
+  --ultramarine-blue: #183B78;
+  --royal-blue: #102548;
+  --antique-gold: #C5A04B;
+  --deep-gold: #94712F;
+  --gold-highlight: #F3D98B;
+  --silver-white: #E8EDF2;
+  --silver-shadow: #A8B3C1;
+  --ivory-paper: #FAF4DF;
+  --ink-black: #30291F;
+  --muted-ink: #655C4B;
+
+  --inscription: 'Cinzel Variable', 'Noto Serif SC Variable', serif;
+  --display: 'Cormorant Garamond Variable', 'Noto Serif SC Variable', serif;
+  --body: 'EB Garamond Variable', 'Noto Serif SC Variable', serif;
+  --ui: 'Inter Variable', 'Noto Sans SC Variable', sans-serif;
+  --mono: 'IBM Plex Mono', monospace;
+  --measure: 750px;
+  --ease: 280ms ease;
+  --paper: var(--ivory-paper);
+  --edge: var(--parchment-yellow);
+  --ink: var(--ink-black);
+  --text: var(--muted-ink);
+  --heading: var(--royal-blue);
+  --blue: var(--ultramarine-blue);
+  --metal: var(--deep-gold);
+  /* Engraving gold is lighter than text gold. */
+  --rubric: color-mix(in srgb, var(--deep-gold) 68%, var(--ink-black));
+  --binding: var(--royal-blue);
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: color-mix(in srgb, var(--royal-blue) 65%, black);
+  --edge: var(--royal-blue);
+  --ink: color-mix(in srgb, var(--silver-white) 85%, var(--parchment-yellow));
+  --text: color-mix(in srgb, var(--silver-white) 38%, var(--silver-shadow));
+  --heading: var(--parchment-yellow);
+  --blue: var(--silver-white);
+  --metal: var(--antique-gold);
+  --rubric: var(--gold-highlight);
+  --binding: color-mix(in srgb, var(--royal-blue) 56%, black);
+}
+:root, :root[data-theme] {
+  --rule: color-mix(in srgb, var(--metal) 48%, transparent);
+  --wash: color-mix(in srgb, var(--metal) 10%, transparent);
+}

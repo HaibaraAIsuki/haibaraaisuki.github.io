@@ -3,6 +3,7 @@ title: "SystemVerilog Syntax Notes"
 description: "A quick reference for writing RTL, with examples of declarations, combinational and sequential logic, operators, slices, sign extension and immediate assertions."
 date: 2026-12-16
 category: SystemVerilog
+tags: [RTL]
 draft: false
 ---
 

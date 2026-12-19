@@ -1,10 +1,10 @@
 ---
 import Site from '../layouts/Site.astro';
 ---
-<Site lang="en" title="Page not found" missing alternate={null}>
+<Site lang="en" title="Page not found" missing>
   <section class="page prose">
     <h1>404</h1>
-    <p>Page not found. <span lang="zh">没有找到这个页面。</span></p>
-    <div class="links"><a href="/">Home</a><a lang="zh" href="/zh/">中文首页</a></div>
+    <p>Page not found. <span lang="zh">没有找到这个页面。</span> <span lang="de">Seite nicht gefunden.</span></p>
+    <div class="links"><a href="/">Home</a><a lang="zh" href="/zh/">中文首页</a><a lang="de" href="/de/">Startseite</a></div>
   </section>
 </Site>
