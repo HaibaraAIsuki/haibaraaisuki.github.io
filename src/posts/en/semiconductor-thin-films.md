@@ -7,6 +7,8 @@ tags: [CVD, ALD, CFET]
 draft: false
 ---
 
+A thin film is a layer of material formed on a wafer to a specified thickness and composition. Some films grow by consuming material from the wafer surface itself. In thin-film deposition, we bring in material that sticks to the surface or reacts there to form the film. At the front end of wafer fabrication, an insulating film separates the gate from the channel. In the middle-of-line stage, metal fills the contact holes that connect the transistors to the first wiring level. At the back end, insulating films keep neighboring metal lines apart at each wiring level.
+
 In the early days of silicon-gate transistors, we needed a layer of silicon dioxide under the gate. We could grow it simply by putting a silicon wafer in a furnace at over 900 °C and letting the silicon surface oxidize. Once we had laid down aluminum lines on the chip and needed to fill the space between two lines with silicon dioxide, that approach was out. The aluminum couldn’t take the heat, and there was no silicon between the lines to oxidize. To make the very same silicon dioxide film, we had to change both the starting materials and the equipment.
 
 Take a cross section through a chip and follow a metal line down. You’ll see a series of vertical metal plugs connecting it to the source or drain region of a transistor at the surface of the silicon wafer. Along the way, you’ll pass through several levels of wiring. Lines at different heights cross one another, separated by insulating films. Only where we need a connection do we open a hole in the film and fill it with metal.
