@@ -34,7 +34,8 @@ const sides = ['light','dark','system'];
   const options = choices.querySelectorAll('button');
   const system = window.matchMedia('(prefers-color-scheme: dark)');
   let timer: number;
-  function render(preference: string, animate = true) {
+  function render(value: string | null | undefined, animate = true) {
+    const preference = value === 'light' || value === 'system' ? value : 'dark';
     const dark = preference === 'dark' || (preference === 'system' && system.matches);
     if (animate && dark !== (root.dataset.theme === 'dark')) {
       root.classList.add('turn-page');
@@ -51,7 +52,7 @@ const sides = ['light','dark','system'];
     try { localStorage.setItem('theme', preference); } catch {}
     choices.open = false;
   }
-  render(root.dataset.preference ?? 'light', false);
+  render(root.dataset.preference, false);
   button.onclick = () => select(root.dataset.theme === 'dark' ? 'light' : 'dark');
   options.forEach(option => option.onclick = () => {
     select(option.dataset.mode!);
@@ -59,7 +60,7 @@ const sides = ['light','dark','system'];
   });
   system.addEventListener('change', () => { if (root.dataset.preference === 'system') render('system'); });
   window.addEventListener('storage', e => {
-    if (e.key === 'theme' || e.key === null) render(e.newValue === 'system' || e.newValue === 'dark' ? e.newValue : 'light');
+    if (e.key === 'theme' || e.key === null) render(e.newValue);
   });
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape' && choices.open) {

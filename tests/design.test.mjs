@@ -1,8 +1,36 @@
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { test } from 'node:test';
+import { runInNewContext } from 'node:vm';
 
 const read = path => readFileSync(path, 'utf8');
+
+test('first paint uses Ferrum unless the reader chose light or system', () => {
+  for (const base of ['', 'zh/', 'de/']) {
+    const head = read('dist/' + base + 'index.html').split('</head>')[0];
+    const script = [...head.matchAll(/<script>([\s\S]*?)<\/script>/g)]
+      .find(([, code]) => code.includes('localStorage'))?.[1];
+    assert.ok(script, 'theme must resolve in the head');
+    for (const osDark of [false, true]) {
+      for (const saved of [null, 'dark', 'light', 'system', 'invalid', 'blocked']) {
+        const dataset = {};
+        runInNewContext(script, {
+          document: { documentElement: { dataset } },
+          localStorage: { getItem(key) {
+            if (saved === 'blocked') throw new Error('storage unavailable');
+            return key === 'theme' ? saved : null;
+          } },
+          matchMedia: () => ({ matches: osDark }),
+        });
+        const preference = ['light', 'system'].includes(saved) ? saved : 'dark';
+        const theme = saved === 'system' ? (osDark ? 'dark' : 'light') : preference;
+        assert.deepEqual(dataset, { preference, theme }, base + ' preference ' + saved);
+      }
+    }
+    assert.match(head, /<html\b[^>]*data-theme="dark"/, 'static fallback');
+  }
+});
+
 const css = read('src/styles/tokens.css');
 const palette = block => Object.fromEntries([...block.matchAll(/--([\w-]+): #([\da-f]{6})/gi)].map(([, name, hex]) =>
   [name, hex.match(/../g).map(pair => parseInt(pair, 16))]));

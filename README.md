@@ -41,7 +41,7 @@ Lege die deutsche Markdown-Datei in `src/posts/de/` ab. Verwende für Übersetzu
 - The contents page numbers posts newest first within each language. Archive, categories and detail pages share those numbers. URLs stay independent of numbering.
 - The title page and article typography live in `src/styles/title-page.css` and `src/styles/reader.css`. Fonts are served locally. Font notices are included in `public/font-licenses.txt`.
 - Add second- or third-level headings for a collapsible table of contents. Use `$x^2$` inline or put a pair of dollar signs on separate lines around a display formula. Sätteri parses the Markdown and KaTeX generates HTML and MathML at build time. Wrap technical literals like `$signed` in code spans or fences.
-- Press / to search the current edition. Enter opens the first result and Escape dismisses the dialog. First visits use the day theme. Flip the medal to switch between Aureum and Ferrum. The adjacent arrow also offers System, which follows live OS changes. The preference is saved locally. The upper reading edge uses masked blur layers and a translucent fade. Motion and transparency preferences are respected.
+- Press / to search the current edition. Enter opens the first result and Escape dismisses the dialog. First visits use the dark Ferrum Codex theme. Flip the medal to switch between Aureum and Ferrum. The adjacent arrow also offers System, which follows live OS changes. The preference is saved locally. The upper reading edge uses masked blur layers and a translucent fade. Motion and transparency preferences are respected.
 
 ## Run locally
 

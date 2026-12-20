@@ -116,6 +116,9 @@ test('only published posts get routes and reciprocal translation links', () => {
     }
     if (process.env.BLOG_FIXTURE === '1') {
       const article = main(post.path);
+      const opening = post.content.trimStart().split('\n')[0];
+      assert.ok(article.includes('<p>' + opening + '</p>'));
+      assert.equal(article.includes('class="manuscript initial"'), !opening.startsWith('PPE-1'), opening);
       assert.match(article, /class="katex-display"/);
       assert.equal((article.match(/class="katex-mathml"/g) ?? []).length, 2);
       assert.ok(article.includes('<mi>x</mi>') && article.includes('<mfrac>'));

@@ -24,8 +24,8 @@ interface Props { lang: Lang; post: Post; translations: Lang[]; number: string }
 const { post, lang, translations, number } = Astro.props;
 const { Content, headings } = await render(post);
 const { title, category, date, description, tags } = post.data;
-// Leave identifiers (PPE-1, RTL, etc.), code and Markdown markup intact.
-const initial = /^(?:[A-Z][a-z]|I |[\u3400-\u9fff])/u.test(post.body?.trimStart() ?? '');
+// Allow A, I and accented words such as Über. Keep PPE-1, RTL and Markdown intact.
+const initial = /^(?:\p{Lu}\p{Ll}|[AI]\s|\p{Script=Han})/u.test(post.body?.trimStart() ?? '');
 const toc = headings.filter(h => h.depth === 2 || h.depth === 3);
 const t = copy[lang];
 ---
