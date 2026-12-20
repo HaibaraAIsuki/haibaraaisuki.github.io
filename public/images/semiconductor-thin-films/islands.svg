@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="253" viewBox="0 0 760 253" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title>A · B · C</title>
+<defs>
+
+<pattern id="ox" width="11" height="11" patternUnits="userSpaceOnUse"><rect width="11" height="11" fill="#E8EDF2"/><circle r=".85" cx="4" cy="4" fill="#A8B3C1"/></pattern>
+<pattern id="wire" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#E5BE57"/><path d="M0 2H8M0 5H8" stroke="#94712F" stroke-width=".65" opacity=".68"/></pattern>
+
+<marker id="a971C29" viewBox="0 0 10 8" refX="9.2" refY="4" markerWidth="6" markerHeight="5" orient="auto-start-reverse"><path fill="#971C29" d="M0 0L10 4L0 8L2 4Z"/></marker><marker id="a94712F" viewBox="0 0 10 8" refX="9.2" refY="4" markerWidth="6" markerHeight="5" orient="auto-start-reverse"><path fill="#94712F" d="M0 0L10 4L0 8L2 4Z"/></marker>
+</defs>
+<rect x="0" y="0" width="760" height="253" fill="#FAF4DF" stroke="none" stroke-width="1.8" /><rect x="8" y="8" width="744" height="237" fill="none" stroke="#94712F" stroke-width="0.8" />
+<g transform="translate(0 0) scale(1 1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(0 252) scale(1 -1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(759 0) scale(-1 1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(759 252) scale(-1 -1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g>
+
+<circle cx="142" cy="38" r="16" fill="#102548" stroke="#94712F" stroke-width="1.4"/>
+<text x="142" y="44" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#FAF4DF">A</text>
+<circle cx="380" cy="38" r="16" fill="#102548" stroke="#94712F" stroke-width="1.4"/>
+<text x="380" y="44" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#FAF4DF">B</text>
+<circle cx="618" cy="38" r="16" fill="#102548" stroke="#94712F" stroke-width="1.4"/>
+<text x="618" y="44" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#FAF4DF">C</text>
+<path d="M261 32V221" fill="none" stroke="#94712F" stroke-width="0.8" />
+<path d="M499 32V221" fill="none" stroke="#94712F" stroke-width="0.8" />
+<g transform="translate(0 0)">
+<rect x="43" y="75" width="198" height="144" rx="0" fill="url(#ox)" stroke="#102548" stroke-width="1.5"/>
+<circle cx="61" cy="118" r="9" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="95" cy="105" r="9" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="123" cy="101" r="5" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="155" cy="110" r="9" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="202" cy="109" r="7" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="61" cy="173" r="7" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="95" cy="177" r="11" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="136" cy="194" r="12" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="171" cy="182" r="6" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="205" cy="177" r="10" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="63" cy="145" r="10" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="92" cy="140" r="11" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="122" cy="145" r="9" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="154" cy="149" r="12" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="187" cy="143" r="11" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="216" cy="136" r="6" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<rect x="41" y="70" width="16" height="154" rx="0" fill="#183B78" stroke="#102548" stroke-width="1.5"/>
+<rect x="226" y="70" width="16" height="154" rx="0" fill="#183B78" stroke="#102548" stroke-width="1.5"/>
+</g>
+<g transform="translate(238 0)">
+<rect x="43" y="75" width="198" height="144" rx="0" fill="url(#ox)" stroke="#102548" stroke-width="1.5"/>
+<circle cx="61" cy="118" r="16" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="95" cy="105" r="16" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="123" cy="101" r="12" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="155" cy="110" r="16" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="202" cy="109" r="14" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="61" cy="173" r="14" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="95" cy="177" r="18" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="136" cy="194" r="19" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="171" cy="182" r="13" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="205" cy="177" r="17" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="63" cy="145" r="17" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="92" cy="140" r="18" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="122" cy="145" r="16" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="154" cy="149" r="19" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="187" cy="143" r="18" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<circle cx="216" cy="136" r="13" fill="url(#wire)" stroke="#94712F" stroke-width="1.2"/>
+<rect x="41" y="70" width="16" height="154" rx="0" fill="#183B78" stroke="#102548" stroke-width="1.5"/>
+<rect x="226" y="70" width="16" height="154" rx="0" fill="#183B78" stroke="#102548" stroke-width="1.5"/>
+<path d="M49 145L92 140L122 145L154 149L187 143L216 136L234 136" fill="none" stroke="#971C29" stroke-width="3" marker-end="url(#a971C29)"/>
+</g>
+<g transform="translate(476 0)">
+<rect x="43" y="75" width="198" height="144" rx="0" fill="url(#ox)" stroke="#102548" stroke-width="1.5"/>
+<rect x="51" y="76" width="184" height="142" rx="0" fill="url(#wire)" stroke="#94712F" stroke-width="1.5"/>
+<rect x="41" y="70" width="16" height="154" rx="0" fill="#183B78" stroke="#102548" stroke-width="1.5"/>
+<rect x="226" y="70" width="16" height="154" rx="0" fill="#183B78" stroke="#102548" stroke-width="1.5"/>
+<path d="M49 145H234" fill="none" stroke="#971C29" stroke-width="3" marker-end="url(#a971C29)"/>
+</g>
+</svg>

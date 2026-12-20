@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="392" viewBox="0 0 760 392" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-weight="600" text-anchor="middle">
+  <defs>
+    <g id="corner">
+      <path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/>
+      <path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/>
+    </g>
+    <pattern id="metal" width="9" height="9" patternUnits="userSpaceOnUse">
+      <rect width="9" height="9" fill="#CDD6DF"/>
+      <path d="M0 9L9 0" stroke="#98A9BB" stroke-width="1.2"/>
+    </pattern>
+    <pattern id="wire" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#E5BE57"/>
+      <path d="M0 2H8M0 5H8" stroke="#94712F" stroke-width=".7"/>
+    </pattern>
+    <pattern id="mesh" x="10" y="0" width="25" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 0L25 24M0 24L25 0" stroke="#865121" stroke-width="5.5"/>
+      <path d="M0 0L25 24M0 24L25 0" stroke="#E5BE57" stroke-width="2.5"/>
+    </pattern>
+    <g id="ion">
+      <circle r="27" fill="#FFF8E0" stroke="#934B20" stroke-width="2"/>
+      <text y="8" font-size="21" fill="#783710">Cu<tspan dy="-9" font-size="14">2+</tspan></text>
+      <path d="M0 -32V-49" stroke="#934B20" stroke-width="3.5"/>
+      <path d="M0 -61L-8 -45L0 -48L8 -45Z" fill="#934B20"/>
+    </g>
+    <g id="flow">
+      <path d="M435 332C381 332 303 336 303 310V293C303 245 390 244 390 182M365 186C337 222 302 222 246 222H151" stroke="#146883" stroke-width="4.5"/>
+      <path d="M390 167L381 186L390 183L399 186ZM136 222L155 213L152 222L155 231Z" fill="#146883"/>
+    </g>
+    <g id="wall" stroke="#102548" stroke-width="2">
+      <path d="M191 127H209V208H134V194H191ZM134 236H209V310Q209 344 243 344H410V372H394V359H243Q191 359 191 310V250H134Z" fill="url(#metal)"/>
+      <path d="M186 119H207L217 102H233L241 124H220L210 135H186Z" fill="#314B6A"/>
+    </g>
+  </defs>
+  <rect width="760" height="392" fill="#FAF4DF"/>
+  <rect x="8" y="8" width="744" height="376" stroke="#94712F" stroke-width=".8"/>
+  <use xlink:href="#corner"/>
+  <use xlink:href="#corner" transform="translate(759 0) scale(-1 1)"/>
+  <use xlink:href="#corner" transform="translate(0 391) scale(1 -1)"/>
+  <use xlink:href="#corner" transform="translate(759 391) scale(-1 -1)"/>
+
+  <path d="M435 106H232V123H201V201H134V244H201V312Q201 351 245 351H402V372H468V351H625Q669 351 669 312V244H736V201H669V123H638V106Z" fill="#D1EDF4"/>
+  <use xlink:href="#wall"/>
+  <use xlink:href="#wall" transform="translate(870 0) scale(-1 1)"/>
+
+  <g stroke="#102548" stroke-width="2">
+    <path d="M414 24H456V54H567L599 71H271L303 54H414Z" fill="url(#metal)"/>
+    <path d="M385 30C319 52 504 61 508 39C510 33 493 29 470 28" stroke="#94712F" stroke-width="3.2"/>
+    <path d="M459 27L478 21L473 28L477 36Z" fill="#94712F" stroke="none"/>
+    <rect x="178" y="71" width="514" height="25" rx="5" fill="#E8EDF2"/>
+    <rect x="182" y="96" width="506" height="7" fill="#B45926" stroke-width="1.4"/>
+    <rect x="236" y="103" width="398" height="11" fill="url(#wire)" stroke-width="1.4"/>
+  </g>
+  <text x="435" y="91" fill="#102548" font-size="21">Si</text>
+
+  <path d="M78 150V116H194L199 106" stroke="#183B78" stroke-width="5"/>
+  <path d="M78 251V300H234" stroke="#971C29" stroke-width="5"/>
+  <path d="M188 118H202L210 103H193Z" fill="#E5BE57" stroke="#102548" stroke-width="2"/>
+  <rect x="35" y="148" width="86" height="104" rx="8" fill="#FFFAEC" stroke="#102548" stroke-width="2.5"/>
+  <circle cx="78" cy="148" r="5" fill="#183B78"/>
+  <circle cx="78" cy="252" r="5" fill="#971C29"/>
+  <path d="M68 169H88" stroke="#183B78" stroke-width="4.5"/>
+  <path d="M68 231H88M78 221V241" stroke="#971C29" stroke-width="4.5"/>
+  <text x="78" y="208" fill="#102548" font-size="23">DC</text>
+  <path d="M145 116H113" stroke="#183B78" stroke-width="3"/>
+  <path d="M158 116L141 108V124Z" fill="#183B78"/>
+  <text x="129" y="101" fill="#183B78" font-size="21">e<tspan dy="-9" font-size="15">−</tspan></text>
+
+  <g fill="#102548" font-size="23">
+    <text x="435" y="149">Cu<tspan dy="-9" font-size="16">2+</tspan><tspan dy="9"> + 2e</tspan><tspan dy="-9" font-size="16">−</tspan><tspan dy="9"> → Cu</tspan></text>
+    <text x="435" y="276">CuSO<tspan dy="5" font-size="16">4</tspan><tspan dy="-5"> + H</tspan><tspan dy="5" font-size="16">2</tspan><tspan dy="-5">SO</tspan><tspan dy="5" font-size="16">4</tspan></text>
+  </g>
+  <use xlink:href="#ion" x="285" y="179"/>
+  <use xlink:href="#ion" x="585" y="179"/>
+
+  <g stroke="#713A1B" stroke-width="2">
+    <rect x="232" y="288" width="406" height="24" fill="url(#mesh)"/>
+    <rect x="398" y="285" width="74" height="30" rx="3" fill="#E5BE57"/>
+  </g>
+  <text x="435" y="308" fill="#102548" font-size="23">Cu</text>
+  <circle cx="232" cy="300" r="6" fill="#971C29" stroke="#FAF4DF" stroke-width="1.5"/>
+  <path d="M303 316V284M567 316V284" stroke="#D1EDF4" stroke-width="9"/>
+  <path d="M435 366V332" stroke="#146883" stroke-width="4.5"/>
+  <use xlink:href="#flow"/>
+  <use xlink:href="#flow" transform="translate(870 0) scale(-1 1)"/>
+</svg>

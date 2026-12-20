@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="376" viewBox="0 0 760 376" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title>A / B · Ar · P · T</title>
+<defs>
+
+<pattern id="ox" width="11" height="11" patternUnits="userSpaceOnUse"><rect width="11" height="11" fill="#E8EDF2"/><circle r=".85" cx="4" cy="4" fill="#A8B3C1"/></pattern>
+<pattern id="wire" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#E5BE57"/><path d="M0 2H8M0 5H8" stroke="#94712F" stroke-width=".65" opacity=".68"/></pattern>
+
+<marker id="a971C29" viewBox="0 0 10 8" refX="9.2" refY="4" markerWidth="6" markerHeight="5" orient="auto-start-reverse"><path fill="#971C29" d="M0 0L10 4L0 8L2 4Z"/></marker><marker id="a94712F" viewBox="0 0 10 8" refX="9.2" refY="4" markerWidth="6" markerHeight="5" orient="auto-start-reverse"><path fill="#94712F" d="M0 0L10 4L0 8L2 4Z"/></marker>
+</defs>
+<rect x="0" y="0" width="760" height="376" fill="#FAF4DF" stroke="none" stroke-width="1.8" /><rect x="8" y="8" width="744" height="360" fill="none" stroke="#94712F" stroke-width="0.8" />
+<g transform="translate(0 0) scale(1 1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(0 375) scale(1 -1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(759 0) scale(-1 1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(759 375) scale(-1 -1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g>
+
+<rect x="251" y="81" width="280" height="205" rx="12" fill="url(#ox)" stroke="#102548" stroke-width="2"/>
+<rect x="266" y="95" width="250" height="177" rx="7" fill="#FAF4DF" stroke="#102548" stroke-width="1.4"/>
+<rect x="34" y="59" width="59" height="38" rx="4" fill="#FAF4DF" stroke="#102548" stroke-width="1.9"/>
+<text x="63" y="85" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#102548">A</text>
+<path d="M93 78H212" fill="none" stroke="#102548" stroke-width="2" />
+<path d="M128 67L160 89V67L128 89Z" fill="#E5BE57" stroke="#102548" stroke-width="1.9" />
+<rect x="34" y="118" width="59" height="38" rx="4" fill="#FAF4DF" stroke="#102548" stroke-width="1.9"/>
+<text x="63" y="144" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#102548">B</text>
+<path d="M93 137H212" fill="none" stroke="#102548" stroke-width="2" />
+<path d="M128 126L160 148V126L128 148Z" fill="#E5BE57" stroke="#102548" stroke-width="1.9" />
+<rect x="34" y="177" width="59" height="38" rx="4" fill="#FAF4DF" stroke="#102548" stroke-width="1.9"/>
+<text x="63" y="203" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#102548">Ar</text>
+<path d="M93 196H212" fill="none" stroke="#102548" stroke-width="2" />
+<rect x="107" y="177" width="74" height="38" rx="3" fill="#102548" stroke="#94712F" stroke-width="1.4"/>
+<text x="144" y="202" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#FAF4DF">MFC</text>
+<path d="M212 196V42H391V101" fill="none" stroke="#102548" stroke-width="2.5" />
+<path d="M212 136V102" fill="none" stroke="#94712F" stroke-width="2.3" marker-end="url(#a94712F)"/>
+<path d="M266 42H335" fill="none" stroke="#94712F" stroke-width="2.3" marker-end="url(#a94712F)"/>
+<path d="M391 56V98" fill="none" stroke="#94712F" stroke-width="2.3" marker-end="url(#a94712F)"/>
+<rect x="300" y="101" width="182" height="20" rx="0" fill="#183B78" stroke="#102548" stroke-width="1.5"/>
+<circle cx="319" cy="113" r="3" fill="#FAF4DF" stroke="#FAF4DF" stroke-width="1.4"/>
+<path d="M319 126V163" fill="none" stroke="#94712F" stroke-width="1.9" marker-end="url(#a94712F)"/>
+<circle cx="355" cy="113" r="3" fill="#FAF4DF" stroke="#FAF4DF" stroke-width="1.4"/>
+<path d="M355 126V163" fill="none" stroke="#94712F" stroke-width="1.9" marker-end="url(#a94712F)"/>
+<circle cx="391" cy="113" r="3" fill="#FAF4DF" stroke="#FAF4DF" stroke-width="1.4"/>
+<path d="M391 126V163" fill="none" stroke="#94712F" stroke-width="1.9" marker-end="url(#a94712F)"/>
+<circle cx="427" cy="113" r="3" fill="#FAF4DF" stroke="#FAF4DF" stroke-width="1.4"/>
+<path d="M427 126V163" fill="none" stroke="#94712F" stroke-width="1.9" marker-end="url(#a94712F)"/>
+<circle cx="463" cy="113" r="3" fill="#FAF4DF" stroke="#FAF4DF" stroke-width="1.4"/>
+<path d="M463 126V163" fill="none" stroke="#94712F" stroke-width="1.9" marker-end="url(#a94712F)"/>
+<rect x="293" y="190" width="196" height="13" rx="0" fill="url(#wire)" stroke="#102548" stroke-width="1.5"/>
+<rect x="283" y="204" width="216" height="42" rx="3" fill="#102548" stroke="#94712F" stroke-width="1.6"/>
+<path d="M302 227h12l6 -9l10 18l10 -18l10 18l10 -18l10 18l10 -18l10 18l10 -18l10 18l10 -18l10 18l10 -18l10 18l6 -9h20" fill="none" stroke="#E5BE57" stroke-width="2.7" />
+<path d="M368 247V285H415V247" fill="#A8B3C1" stroke="#102548" stroke-width="1.7" />
+<path d="M508 252H562V239H681" fill="none" stroke="#102548" stroke-width="2.7" />
+<path d="M514 252H548" fill="none" stroke="#94712F" stroke-width="2.3" marker-end="url(#a94712F)"/>
+<path d="M516 151H566" fill="none" stroke="#102548" stroke-width="2" />
+<circle cx="586" cy="151" r="21" fill="#FAF4DF" stroke="#102548" stroke-width="2"/>
+<text x="586" y="158" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#102548">P</text>
+<circle cx="614" cy="239" r="17" fill="#FAF4DF" stroke="#102548" stroke-width="2"/>
+<path d="M602 227L626 251" fill="none" stroke="#183B78" stroke-width="4" />
+<rect x="649" y="129" width="78" height="44" rx="4" fill="#102548" stroke="#94712F" stroke-width="1.4"/>
+<text x="688" y="158" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#FAF4DF">P₀</text>
+<path d="M609 151H646" fill="none" stroke="#971C29" stroke-width="2" marker-end="url(#a971C29)" stroke-dasharray="6 5"/>
+<path d="M688 174V201H614V219" fill="none" stroke="#971C29" stroke-width="2" marker-end="url(#a971C29)" stroke-dasharray="6 5"/>
+<circle cx="703" cy="239" r="22" fill="#FAF4DF" stroke="#102548" stroke-width="1.9"/>
+<path d="M690 225L716 239L690 253Z" fill="#183B78" stroke="#102548" stroke-width="1.8" />
+<path d="M703 261V300H735" fill="none" stroke="#102548" stroke-width="2" />
+<path d="M703 268V297" fill="none" stroke="#94712F" stroke-width="2.1" marker-end="url(#a94712F)"/>
+<path d="M459 167Q508 167 508 242" fill="none" stroke="#94712F" stroke-width="2" marker-end="url(#a94712F)"/>
+<circle cx="317" cy="235" r="4" fill="#FAF4DF" stroke="#94712F" stroke-width="1.4"/>
+<path d="M317 235V325H266" fill="none" stroke="#971C29" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="245" cy="325" r="21" fill="#FAF4DF" stroke="#102548" stroke-width="2"/>
+<text x="245" y="332" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#102548">T</text>
+<path d="M221 325H176" fill="none" stroke="#971C29" stroke-width="2" marker-end="url(#a971C29)" stroke-dasharray="6 5"/>
+<rect x="96" y="303" width="78" height="44" rx="4" fill="#102548" stroke="#94712F" stroke-width="1.4"/>
+<text x="135" y="332" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#FAF4DF">T₀</text>
+<path d="M135 301V226H281" fill="none" stroke="#971C29" stroke-width="2" marker-end="url(#a971C29)" stroke-dasharray="6 5"/>
+</svg>

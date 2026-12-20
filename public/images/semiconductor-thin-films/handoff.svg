@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="385" viewBox="0 0 760 385" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title>1 · 2 Ar⁺ · 3 Ti · 4 TiN · 5 W · 6 CMP</title>
+<defs>
+
+<pattern id="ox" width="11" height="11" patternUnits="userSpaceOnUse"><rect width="11" height="11" fill="#E8EDF2"/><circle r=".85" cx="4" cy="4" fill="#A8B3C1"/></pattern>
+<pattern id="wire" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#E5BE57"/><path d="M0 2H8M0 5H8" stroke="#94712F" stroke-width=".65" opacity=".68"/></pattern>
+
+<marker id="a971C29" viewBox="0 0 10 8" refX="9.2" refY="4" markerWidth="6" markerHeight="5" orient="auto-start-reverse"><path fill="#971C29" d="M0 0L10 4L0 8L2 4Z"/></marker><marker id="a94712F" viewBox="0 0 10 8" refX="9.2" refY="4" markerWidth="6" markerHeight="5" orient="auto-start-reverse"><path fill="#94712F" d="M0 0L10 4L0 8L2 4Z"/></marker>
+</defs>
+<rect x="0" y="0" width="760" height="385" fill="#FAF4DF" stroke="none" stroke-width="1.8" /><rect x="8" y="8" width="744" height="369" fill="none" stroke="#94712F" stroke-width="0.8" />
+<g transform="translate(0 0) scale(1 1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(0 384) scale(1 -1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(759 0) scale(-1 1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g><g transform="translate(759 384) scale(-1 -1)"><path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/><path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/></g>
+
+<rect x="187" y="82" width="321" height="220" rx="45" fill="url(#ox)" stroke="#102548" stroke-width="2"/>
+<rect x="206" y="99" width="283" height="186" rx="32" fill="#FAF4DF" stroke="#102548" stroke-width="1.6"/>
+<rect x="229" y="62" width="54" height="38" rx="0" fill="#A8B3C1" stroke="#102548" stroke-width="1.5"/>
+<path d="M223 81H289" fill="none" stroke="#102548" stroke-width="4" />
+<rect x="229" y="285" width="54" height="38" rx="0" fill="#A8B3C1" stroke="#102548" stroke-width="1.5"/>
+<path d="M223 304H289" fill="none" stroke="#102548" stroke-width="4" />
+<rect x="406" y="62" width="54" height="38" rx="0" fill="#A8B3C1" stroke="#102548" stroke-width="1.5"/>
+<path d="M400 81H466" fill="none" stroke="#102548" stroke-width="4" />
+<rect x="406" y="285" width="54" height="38" rx="0" fill="#A8B3C1" stroke="#102548" stroke-width="1.5"/>
+<path d="M400 304H466" fill="none" stroke="#102548" stroke-width="4" />
+<path d="M189 177H154V209H189" fill="#A8B3C1" stroke="#102548" stroke-width="1.8" />
+<rect x="45" y="149" width="112" height="88" rx="6" fill="url(#ox)" stroke="#102548" stroke-width="1.8"/>
+<rect x="56" y="160" width="90" height="66" rx="0" fill="#FAF4DF" stroke="#94712F" stroke-width="1.4"/>
+<path d="M46 169V218" fill="none" stroke="#102548" stroke-width="5" />
+<path d="M156 169V218" fill="none" stroke="#102548" stroke-width="5" />
+<path d="M74 178H128" fill="none" stroke="#183B78" stroke-width="4" />
+<path d="M74 191H128" fill="none" stroke="#183B78" stroke-width="4" />
+<path d="M74 204H128" fill="none" stroke="#183B78" stroke-width="4" />
+<circle cx="100" cy="123" r="16" fill="#102548" stroke="#94712F" stroke-width="1.4"/>
+<text x="100" y="129" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#FAF4DF">1</text>
+<rect x="186" y="21" width="140" height="50" rx="6" fill="#102548" stroke="#94712F" stroke-width="1.4"/>
+<circle cx="213" cy="46" r="15" fill="#FAF4DF" stroke="#94712F" stroke-width="1.4"/>
+<text x="213" y="52" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#102548">2</text>
+<text x="272" y="54" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#FAF4DF">Ar⁺</text>
+<rect x="363" y="21" width="140" height="50" rx="6" fill="#102548" stroke="#94712F" stroke-width="1.4"/>
+<circle cx="390" cy="46" r="15" fill="#FAF4DF" stroke="#94712F" stroke-width="1.4"/>
+<text x="390" y="52" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#102548">3</text>
+<text x="449" y="54" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#FAF4DF">Ti</text>
+<rect x="363" y="313" width="140" height="50" rx="6" fill="#102548" stroke="#94712F" stroke-width="1.4"/>
+<circle cx="390" cy="338" r="15" fill="#FAF4DF" stroke="#94712F" stroke-width="1.4"/>
+<text x="390" y="344" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#102548">4</text>
+<text x="449" y="346" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#FAF4DF">TiN</text>
+<rect x="186" y="313" width="140" height="50" rx="6" fill="#102548" stroke="#94712F" stroke-width="1.4"/>
+<circle cx="213" cy="338" r="15" fill="#FAF4DF" stroke="#94712F" stroke-width="1.4"/>
+<text x="213" y="344" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#102548">5</text>
+<text x="272" y="346" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#FAF4DF">W</text>
+<circle cx="348" cy="194" r="76" fill="none" stroke="#94712F" stroke-width="1"/>
+<path d="M266 161Q294 119 335 120" fill="none" stroke="#971C29" stroke-width="2" marker-end="url(#a971C29)"/>
+<path d="M376 124Q427 146 426 180" fill="none" stroke="#971C29" stroke-width="2" marker-end="url(#a971C29)"/>
+<path d="M420 222Q393 273 338 268" fill="none" stroke="#971C29" stroke-width="2" marker-end="url(#a971C29)"/>
+<path d="M308 257Q277 240 270 207" fill="none" stroke="#971C29" stroke-width="2" marker-end="url(#a971C29)"/>
+<path d="M348 194L312 167L372 155" fill="none" stroke="#102548" stroke-width="18" />
+<path d="M348 194L312 167L372 155" fill="none" stroke="#A8B3C1" stroke-width="11" />
+<circle cx="348" cy="194" r="20" fill="#102548" stroke="#94712F" stroke-width="1.4"/>
+<circle cx="348" cy="194" r="8" fill="#E5BE57" stroke="#94712F" stroke-width="1.4"/>
+<circle cx="373" cy="155" r="19" fill="url(#ox)" stroke="#102548" stroke-width="1.4"/>
+<path d="M100 239V326H155V363H638V282" fill="none" stroke="#971C29" stroke-width="2.2" stroke-dasharray="6 5"/>
+<path d="M638 308V264" fill="none" stroke="#971C29" stroke-width="2.3" marker-end="url(#a971C29)"/>
+<path d="M522 363H575" fill="none" stroke="#971C29" stroke-width="2.3" marker-end="url(#a971C29)"/>
+<rect x="547" y="123" width="184" height="139" rx="10" fill="url(#ox)" stroke="#102548" stroke-width="1.8"/>
+<rect x="593" y="136" width="91" height="33" rx="0" fill="#183B78" stroke="#102548" stroke-width="1.5"/>
+<rect x="580" y="169" width="117" height="10" rx="0" fill="url(#wire)" stroke="#102548" stroke-width="1.5"/>
+<rect x="563" y="180" width="152" height="16" rx="0" fill="#102548" stroke="#102548" stroke-width="1.5"/>
+<rect x="629" y="196" width="21" height="16" rx="0" fill="#A8B3C1" stroke="#102548" stroke-width="1.5"/>
+<text x="639" y="243" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#102548">CMP</text>
+<circle cx="638" cy="97" r="16" fill="#102548" stroke="#94712F" stroke-width="1.4"/>
+<text x="638" y="103" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#FAF4DF">6</text>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="488" viewBox="0 0 760 488" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-weight="600" text-anchor="middle">
+  <defs>
+    <g id="corner">
+      <path d="M6 29V6H29M11 20V11H20" stroke="#102548" stroke-width="1.5"/>
+      <path d="M8 3L13 8L8 13L3 8Z" fill="#94712F"/>
+    </g>
+    <pattern id="ox" width="11" height="11" patternUnits="userSpaceOnUse">
+      <rect width="11" height="11" fill="#E8EDF2"/>
+      <circle r=".9" cx="4" cy="4" fill="#A8B3C1"/>
+    </pattern>
+    <pattern id="wire" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#E5BE57"/>
+      <path d="M0 2H8M0 5H8" stroke="#94712F" stroke-width=".7" opacity=".68"/>
+    </pattern>
+    <g id="trench">
+      <rect width="190" height="185" fill="#D1EDF4" stroke="#89B9C8" stroke-width="1.4"/>
+      <path d="M0 65H48V162H142V65H190V185H0Z" fill="url(#ox)" stroke="#102548" stroke-width="1.7"/>
+      <path d="M0 65H48V162H142V65H190V59H136V156H54V59H0Z" fill="#183B78" stroke="#102548" stroke-width="1.2"/>
+      <path d="M0 59H54V156H136V59H190V52H129V149H61V52H0Z" fill="#B45926" stroke="#713A1B" stroke-width="1.2"/>
+    </g>
+    <g id="ion" fill="#146883" font-size="22">
+      <text x="95" y="28">Cu<tspan dy="-9" font-size="15">2+</tspan></text>
+    </g>
+    <g id="arrow" fill="#94712F">
+      <path d="M0 -2H15L12 -8L26 0L12 8L15 2H0Z"/>
+    </g>
+    <g id="growth" fill="#971C29">
+      <path d="M0 -2H14L12 -7L25 0L12 7L14 2H0Z"/>
+    </g>
+    <g id="sequence">
+      <use xlink:href="#arrow" x="277" y="93"/>
+      <use xlink:href="#arrow" x="505" y="93"/>
+      <use xlink:href="#trench" x="81"/>
+      <use xlink:href="#trench" x="309"/>
+      <use xlink:href="#trench" x="537"/>
+      <use xlink:href="#ion" x="81"/>
+    </g>
+  </defs>
+  <rect width="760" height="488" fill="#FAF4DF"/>
+  <rect x="8" y="8" width="744" height="472" stroke="#94712F" stroke-width=".8"/>
+  <use xlink:href="#corner"/>
+  <use xlink:href="#corner" transform="translate(759 0) scale(-1 1)"/>
+  <use xlink:href="#corner" transform="translate(0 487) scale(1 -1)"/>
+  <use xlink:href="#corner" transform="translate(759 487) scale(-1 -1)"/>
+
+  <path d="M29 260H731" stroke="#94712F" stroke-width="1" opacity=".65"/>
+  <g fill="#102548" stroke="#94712F" stroke-width="1.2">
+    <circle cx="176" cy="34" r="16"/>
+    <circle cx="404" cy="34" r="16"/>
+    <circle cx="632" cy="34" r="16"/>
+    <circle cx="44" cy="151" r="19"/>
+    <circle cx="44" cy="369" r="19"/>
+  </g>
+  <g fill="#FAF4DF" font-size="20">
+    <text x="176" y="41">1</text>
+    <text x="404" y="41">2</text>
+    <text x="632" y="41">3</text>
+    <text x="44" y="159" font-size="23">A</text>
+    <text x="44" y="377" font-size="23">B</text>
+  </g>
+
+  <g transform="translate(0 58)">
+    <use xlink:href="#sequence"/>
+    <g fill="url(#wire)" stroke="#713A1B" stroke-width="1.8">
+      <path transform="translate(81 0)" d="M0 52H61V149H129V52H190V41H129Q118 41 118 52V133Q118 138 113 138H77Q72 138 72 133V52Q72 41 61 41H0Z"/>
+      <path transform="translate(309 0)" d="M0 52H61V149H129V52H190V28H133Q101 28 101 51C101 65 111 68 111 93V120Q111 133 100 133H90Q79 133 79 120V93C79 68 89 65 89 51Q89 28 57 28H0Z"/>
+      <path transform="translate(537 0)" d="M0 52H61V149H129V52H190V16H131C114 16 104 18 95 23C86 18 76 16 59 16H0Z"/>
+    </g>
+    <use xlink:href="#growth" transform="translate(148 88)"/>
+    <use xlink:href="#growth" transform="translate(204 88) rotate(180)"/>
+    <use xlink:href="#growth" transform="translate(176 144) rotate(-90)"/>
+    <use xlink:href="#growth" transform="translate(374 49)"/>
+    <use xlink:href="#growth" transform="translate(434 49) rotate(180)"/>
+    <path d="M632 117C613 117 618 84 627 66Q632 56 637 66C646 84 651 117 632 117Z" fill="#FFFDF5" stroke="#971C29" stroke-width="3.5"/>
+    <text x="575" y="42" font-size="22" fill="#102548">Cu</text>
+  </g>
+
+  <g transform="translate(0 277)">
+    <use xlink:href="#sequence"/>
+    <g fill="url(#wire)" stroke="#713A1B" stroke-width="1.8">
+      <path transform="translate(81 0)" d="M0 52H61V149H129V52H190V47H130Q124 47 124 53V110Q124 120 116 118Q95 113 74 118Q66 120 66 110V53Q66 47 60 47H0Z"/>
+      <path transform="translate(309 0)" d="M0 52H61V149H129V52H190V43H130Q120 43 120 54V69Q120 80 111 78Q95 74 79 78Q70 80 70 69V54Q70 43 60 43H0Z"/>
+      <path transform="translate(537 0)" d="M0 52H61V149H129V52H190V29H149C124 29 118 24 95 24C72 24 66 29 41 29H0Z"/>
+    </g>
+    <g fill="#971C29">
+      <path d="M173 130V92H166L176 72L186 92H179V130Z"/>
+      <path d="M401 90V52H394L404 32L414 52H407V90Z"/>
+    </g>
+    <text x="632" y="109" font-size="24" fill="#102548">Cu</text>
+  </g>
+</svg>
