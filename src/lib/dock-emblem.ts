@@ -1,8 +1,11 @@
 import { emblemAt, measureEmblem } from './emblem.mjs';
+import { rubyAt } from './ruby.mjs';
 
 const stage = document.querySelector<HTMLElement>('.illumination')!;
 const art = stage.querySelector<SVGSVGElement>('.rose')!;
 const faces = stage.querySelectorAll<SVGSVGElement>('.face');
+const [lower, upper] = stage.querySelectorAll<SVGImageElement>('.ruby-light');
+const glint = stage.querySelector<SVGRectElement>('#ruby-glint')!;
 const header = document.querySelector('header')!;
 const nav = header.querySelector('nav')!;
 const menu = header.querySelector<HTMLElement>('#menu')!;
@@ -16,10 +19,60 @@ layer.setAttribute('aria-hidden', 'true');
 let geometry: ReturnType<typeof measureEmblem>;
 let previous: ReturnType<typeof emblemAt> | undefined;
 let frame = 0;
+let targetX = 0, targetY = 0, xLight = 0, yLight = 0;
+let lastTick = 0;
 
-function draw() {
+function setLight(x: number, y: number, progress: number) {
+  const light = rubyAt(x, y, progress);
+  lower.setAttribute('transform', light.lower);
+  upper.setAttribute('transform', light.upper);
+  upper.setAttribute('opacity', String(light.mix));
+  glint.setAttribute('transform', `translate(${light.glint} 0)`);
+}
+
+function resetLight() {
+  targetX = targetY = xLight = yLight = lastTick = 0;
+  setLight(0, 0, 0);
+}
+
+function onPointer(event: PointerEvent) {
+  if (event.pointerType === 'touch' || !previous?.filigree ||
+      document.documentElement.dataset.theme !== 'dark') return;
+  targetX = 2 * event.clientX / innerWidth - 1;
+  targetY = 2 * event.clientY / innerHeight - 1;
+  if (!frame) frame = requestAnimationFrame(draw);
+}
+
+function onLeave() {
+  if (!targetX && !targetY) return;
+  targetX = targetY = 0;
+  if (!frame) frame = requestAnimationFrame(draw);
+}
+
+// Only the pointer eases. The glint follows scroll exactly, in both directions.
+function illuminate(state: ReturnType<typeof emblemAt>, now: number) {
+  if (!state.filigree || document.documentElement.dataset.theme !== 'dark') {
+    if (previous?.filigree || !previous) resetLight();
+    return;
+  }
+  const weight = 1 - Math.exp(-(lastTick ? now - lastTick : 16) / 48);
+  xLight += (targetX - xLight) * weight;
+  yLight += (targetY - yLight) * weight;
+  if (Math.abs(targetX - xLight) + Math.abs(targetY - yLight) > .001) {
+    lastTick = now;
+    frame = requestAnimationFrame(draw);
+  } else {
+    xLight = targetX;
+    yLight = targetY;
+    lastTick = 0;
+  }
+  setLight(xLight, yLight, state.p);
+}
+
+function draw(now = performance.now()) {
   frame = 0;
   const state = emblemAt(geometry, window.scrollY);
+  illuminate(state, now);
   if (previous?.p === state.p) return;
   if (state.p > 0 && !previous?.p) layer.classList.remove('initial');
   const { diameter } = geometry;
@@ -58,10 +111,17 @@ function mount() {
     header.append(layer);
     measure();
     window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('pointermove', onPointer, { passive: true });
+    document.documentElement.addEventListener('pointerleave', onLeave);
+    window.addEventListener('blur', onLeave);
   } else {
     window.removeEventListener('scroll', onScroll);
+    window.removeEventListener('pointermove', onPointer);
+    document.documentElement.removeEventListener('pointerleave', onLeave);
+    window.removeEventListener('blur', onLeave);
     cancelAnimationFrame(frame);
     frame = 0;
+    resetLight();
     stage.append(...faces);
     layer.remove();
     book.style.removeProperty('opacity');

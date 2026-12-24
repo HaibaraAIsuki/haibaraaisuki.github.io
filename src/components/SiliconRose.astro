@@ -1,4 +1,7 @@
 ---
+import ruby from '../assets/ruby.avif';
+import { columns, width } from '../lib/ruby.mjs';
+
 const repeat = (n: number) => Array.from({length:n},(_,i)=>i);
 const mirror = [1,-1];
 // Six parallel traces, from the same die edge to the six lands at x = 447.
@@ -121,13 +124,30 @@ const routes = repeat(6).map(i => {
       <path class="etch" d="M-17-34H17M-22-29H22M-29-21H29" stroke="#971C29" stroke-width="2"/>
       <circle cx="-32" cy="-32" r="2.6" fill="#B39A64"/>
     </g>)}
-    <path d="M-14-34H14L34-14V14L14 34H-14L-34 14V-14Z" fill="#971C29" stroke="#DFE2E6" stroke-width="2"/>
-    {repeat(8).map(i=><g transform={'rotate('+i*45+')'}>
-      <path d="M-13-33H13L7-18H-7Z" fill={['#D13B47','#971C29','#111214','#D13B47'][i%4]} opacity={i % 4 === 2 ? .66 : 1}/>
-      <path class="inlay" d="M-13-33-7-18 0-25 7-18 13-33 0-25Z" fill={i%3===0?'#DFE2E6':'#111214'} opacity=".48"/>
-    </g>)}
-    <path d="M-7-18H7L18-7V7L7 18H-7L-18 7V-7Z" fill="url(#red-enamel)" stroke="#D13B47" stroke-width="1.3"/>
-    <path d="M-18 7V-7L-7-18H7" stroke="#DFE2E6" stroke-width="1.5"/>
-    <path class="inlay" d="M-7-16 6-16-16 6-16-6Z" fill="#DFE2E6" opacity=".18"/>
+    <defs>
+      <path id="ruby-outline" d="M-14-34H14L34-14V14L14 34H-14L-34 14V-14Z"/>
+      <clipPath id="ruby-cut"><use href="#ruby-outline"/></clipPath>
+      <linearGradient id="ruby-reflection">
+        <stop stop-color="#DFE2E6" stop-opacity="0"/>
+        <stop offset=".36" stop-color="#DFE2E6" stop-opacity=".1"/>
+        <stop offset=".6" stop-color="#DFE2E6" stop-opacity=".46"/>
+        <stop offset="1" stop-color="#DFE2E6" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <!-- The vector setting doubles as a small, high-contrast stone when docked. -->
+    <use href="#ruby-outline" fill="#971C29"/>
+    <path d="M-34-14-14-34H14L-34 14Z M-14 34 34-14V14L14 34Z" fill="#D13B47"/>
+    <path d="M-34-14-14-34H0L-34 0Z" fill="#DFE2E6" opacity=".68"/>
+    <g class="filigree" clip-path="url(#ruby-cut)">
+      {repeat(2).map(i => (
+        <image class="ruby-light" href={ruby.src} x={-width/2} y={-width/2}
+          width={columns*width} height={columns*width} opacity={1-i}/>
+      ))}
+      <g transform="rotate(32)">
+        <rect id="ruby-glint" x="-10" y="-42" width="20" height="84"
+          fill="url(#ruby-reflection)" transform="translate(-48 0)"/>
+      </g>
+    </g>
+    <use href="#ruby-outline" stroke="#DFE2E6" stroke-width="1.8"/>
   </g>
 </svg>
