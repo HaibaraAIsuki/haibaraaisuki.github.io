@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { satteri } from '@astrojs/markdown-satteri';
 import katex from 'katex';
+import unlisted from './src/lib/unlisted.json' with { type: 'json' };
 
 // Only parsed math nodes reach KaTeX. Code, including SV system tasks, stays literal.
 const typeset = node => ({
@@ -14,7 +15,7 @@ const typeset = node => ({
 export default defineConfig({
   site: 'https://haibaraaisuki.github.io',
   trailingSlash: 'always',
-  integrations: [sitemap()],
+  integrations: [sitemap({ filter: url => !unlisted.includes(new URL(url).pathname) })],
   devToolbar: { enabled: false },
   markdown: {
     processor: satteri({

@@ -25,10 +25,12 @@ try {
   for (const lang of ['en', 'zh', 'de']) mkdirSync(join(cwd, 'src/posts', lang), { recursive: true });
   post('en/paired', '2025-12-31', 'A thin film.');
   post('zh/paired', '2025-12-31', 'PPE-1 时序分析。');
+  post('de/paired', '2025-12-31', 'Ein verborgener Text.');
+  writeFileSync(join(cwd, 'src/lib/unlisted.json'), JSON.stringify(['/de/posts/paired/']));
   post('en/solo', '2026-01-01', 'Über is a German preposition.');
   post('zh/solo', '2026-01-01', '', true);
   const env = { ...process.env, BLOG_FIXTURE: '1', TZ: 'America/Los_Angeles' };
-  console.log('Checking translated posts, drafts and a missing translation in isolation');
+  console.log('Checking translations, unlisted pages and drafts in isolation');
   execFileSync(process.execPath, [resolve('node_modules/astro/bin/astro.mjs'), 'build'], { cwd, env, stdio: 'inherit' });
   execFileSync(process.execPath, ['--test', resolve('tests/site.test.mjs')], { cwd, env, stdio: 'inherit' });
 } finally {

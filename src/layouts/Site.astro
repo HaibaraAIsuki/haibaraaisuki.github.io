@@ -24,8 +24,9 @@ interface Props {
   description?: string;
   translations?: Lang[];
   missing?: boolean;
+  noindex?: boolean;
 }
-const { lang, active, title, description, translations = languages, missing } = Astro.props;
+const { lang, active, title, description, translations = languages, missing, noindex } = Astro.props;
 const t = copy[lang];
 const base = home(lang);
 const relative = Astro.url.pathname.slice(base.length);
@@ -42,7 +43,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="description" content={description ?? t.intro} />
     <title>{pageTitle}</title>
-    {missing ? <meta name="robots" content="noindex" /> : <>
+    {(missing || noindex) && <meta name="robots" content="noindex" />}
+    {!missing && <>
       <link rel="canonical" href={canonical} />
       {translations.map(code => <link rel="alternate" hreflang={code} href={new URL(translated(code), Astro.site)}/>)}
       <meta property="og:url" content={canonical} />

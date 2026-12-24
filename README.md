@@ -30,6 +30,10 @@ Use a calendar date in `YYYY-MM-DD` format. The date controls ordering, not sche
 
 在 `src/posts/en/` 下新建英文 Markdown 文件，复制上面的模板并修改标题、摘要、日期、分类和正文。中文译文放在 `src/posts/zh/`，德文译文放在 `src/posts/de/`，保持文件名相同。只写一种语言也可以。提交到 `main` 后查看 Actions 的部署结果。`draft: true` 只会让文章不出现在网站上，公开仓库里的文件仍然可见。
 
+## 隐藏与恢复
+
+要保留文章直链，把对应语言的完整站内路径（如 `/zh/posts/my-first-note/`）加入 `src/lib/unlisted.json` 数组。恢复时移除该项。发布后，首页、归档、分类、搜索、译文导航、RSS 和站点地图都会更新。隐藏的文章保留原网址，并标记为 `noindex`。手写的正文链接仍然有效，文章和路径在公开仓库中都能读到。请勿用它保存私密内容。
+
 ## Artikel veröffentlichen
 
 Lege die deutsche Markdown-Datei in `src/posts/de/` ab. Verwende für Übersetzungen denselben Dateinamen wie im Original. Titel, Kurzbeschreibung und Kategorie erscheinen in der Suche. Die Schlagwörter unter `tags` sind optional. Entwürfe gehören nur dann ins öffentliche Repository, wenn ihr Inhalt öffentlich sein darf.

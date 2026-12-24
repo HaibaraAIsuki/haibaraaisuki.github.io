@@ -11,6 +11,7 @@ const read = path => readFileSync(path, 'utf8');
 const built = path => 'dist' + path + (path.endsWith('/') ? 'index.html' : '');
 const html = path => read(built(path));
 const sitemap = read('dist/sitemap-0.xml');
+const unlisted = JSON.parse(read('src/lib/unlisted.json'));
 const main = path => html(path).split('<main')[1].split('</main>')[0];
 const pages = readdirSync('dist', { recursive: true })
   .filter(file => file.endsWith('.html'))
@@ -36,7 +37,8 @@ test('all local navigation, styles, images and fragment targets exist', () => {
       assert.ok(!sitemap.includes('/404'));
     } else {
       assert.ok(page.includes('rel="canonical" href="' + origin + path + '"'), path);
-      assert.ok(sitemap.includes('<loc>' + origin + path + '</loc>'), path);
+      assert.equal(sitemap.includes('<loc>' + origin + path + '</loc>'), !unlisted.includes(path), path);
+      assert.equal(page.includes('<meta name="robots" content="noindex"'), unlisted.includes(path), path);
     }
   }
 });
@@ -93,20 +95,43 @@ const content = locales.flatMap(lang => {
   });
 });
 const published = content.filter(post => !post.data.draft);
-test('only published posts get routes and reciprocal translation links', () => {
+const listed = published.filter(post => !unlisted.includes(post.path));
+test('unlisted pages remain readable without entering navigation or search', () => {
+  assert.ok(Array.isArray(unlisted));
+  assert.equal(new Set(unlisted).size, unlisted.length);
+  for (const path of unlisted) {
+    const post = published.find(post => post.path === path);
+    assert.ok(post, 'Unlisted path must point to a published article: ' + path);
+    const article = main(path);
+    assert.match(article, /<h1>.+<\/h1>/);
+    assert.match(article, /class="manuscript[^"]*">\s*<\w/);
+    assert.doesNotMatch(article, /class="chapter"/);
+    assert.ok(article.includes('datetime="' + new Date(post.data.date).toISOString() + '"'));
+    for (const tag of post.data.tags ?? []) assert.ok(article.includes('<span>' + tag + '</span>'));
+    for (const other of pages) {
+      if (other === path) continue;
+      // Authored links inside another manuscript are still ordinary direct links.
+      const navigation = html(other).replace(/<div class="manuscript[^"]*">[\s\S]*?<div class="end">/, '');
+      assert.ok(!navigation.includes(path), other + ' links to ' + path);
+    }
+  }
+});
+test('published posts get routes, but only listed translations are discoverable', () => {
   const routes = pages.filter(path => path.includes('/posts/'));
   if (process.env.BLOG_FIXTURE === '1') {
     assert.ok(published.length > 0);
-    assert.equal(published.length, 3);
-    assert.equal(content.length, 4);
+    assert.equal(listed.length, 3);
+    assert.equal(published.length, 4);
+    assert.equal(content.length, 5);
+    assert.deepEqual(unlisted, ['/de/posts/paired/']);
   }
   assert.deepEqual(routes.sort(), published.map(post => post.path).sort());
   const indexed = Array.from(sitemap.matchAll(/<loc>[^<]*?(\/(?:(?:zh|de)\/)?posts\/[^<]+)<\/loc>/g), m => m[1]);
-  assert.deepEqual(indexed.sort(), routes);
+  assert.deepEqual(indexed.sort(), listed.map(post => post.path).sort());
   for (const post of published) {
     const page = html(post.path);
     for (const other of locales) {
-      const translation = published.find(item => item.lang === other && item.file === post.file);
+      const translation = other === post.lang ? post : listed.find(item => item.lang === other && item.file === post.file);
       const destination = translation?.path ?? root(other);
       assert.ok(page.includes('class="lang" href="' + destination + '" lang="' + other + '"'), post.path);
       assert.equal(page.includes('rel="alternate" hreflang="' + other + '"'), !!translation, post.path);
@@ -141,7 +166,7 @@ for (const lang of locales) {
     const archive = main(base + 'archive/');
     const categories = main(base + 'categories/');
     const rss = html(base + 'rss.xml');
-    const posts = published.filter(p => p.lang === lang).sort((a,b) =>
+    const posts = listed.filter(p => p.lang === lang).sort((a,b) =>
       Date.parse(b.data.date) - Date.parse(a.data.date) || a.file.localeCompare(b.file));
     const expected = posts.map(post => post.path);
     const links = fragment => Array.from(fragment.matchAll(/href="([^"]*\/posts\/[^"]+)"/g), m => m[1]);
@@ -161,7 +186,9 @@ for (const lang of locales) {
     assert.ok(rss.includes('<language>' + lang + '</language>'));
     assert.deepEqual(Array.from(rss.matchAll(/<item>.*?<link>([^<]+)<\/link>/gs), m => m[1]),
       expected.map(path => origin + path));
-    for (const { path, data } of posts) {
+    for (const [index, { path, data }] of posts.entries()) {
+      assert.ok(main(path).includes('class="chapter"'), path);
+      if (index === 0) assert.match(main(path), /(?:第 I 章|Chapter I|Kapitel I)<\/div>/);
       const date = new Date(data.date);
       for (const tag of data.tags ?? []) {
         assert.ok(main(path).includes('<span>' + tag + '</span>'), path);

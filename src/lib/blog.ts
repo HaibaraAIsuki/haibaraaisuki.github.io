@@ -1,4 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import unlisted from './unlisted.json';
 
 export type Post = CollectionEntry<'posts'>;
 export const languages = ['en', 'zh', 'de'] as const;
@@ -14,10 +15,17 @@ export const language = (post: Post) => post.id.split('/')[0] as Lang;
 export const slug = (post: Post) => post.id.slice(post.id.indexOf('/') + 1);
 export const postUrl = (post: Post) => home(language(post)) + 'posts/' + slug(post) + '/';
 
-export async function entries(lang?: Lang) {
+export const isListed = (post: Post) => !unlisted.includes(postUrl(post));
+
+// Only the article router needs every published page, including direct links.
+export async function publishedEntries(lang?: Lang) {
   const all = await getCollection('posts', ({id, data}) =>
     !data.draft && (!lang || id.startsWith(lang + '/')));
   return all.sort((a, b) => b.data.date.getTime() - a.data.date.getTime() || a.id.localeCompare(b.id));
+}
+
+export async function entries(lang?: Lang) {
+  return (await publishedEntries(lang)).filter(isListed);
 }
 
 export function formatDate(date: Date, lang: Lang) {

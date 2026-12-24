@@ -5,22 +5,23 @@ import Icon from '../../../components/Icon.astro';
 import Ornament from '../../../components/Ornament.astro';
 import 'katex/dist/katex.min.css';
 import '../../../styles/reader.css';
-import { entries, home, slug, copy, languages, language, numbers, formatDate, type Post, type Lang } from '../../../lib/blog';
+import { publishedEntries, isListed, home, slug, copy, languages, language, numbers, formatDate, type Post, type Lang } from '../../../lib/blog';
 
 export async function getStaticPaths() {
-  const posts = await entries();
-  const ids = new Set(posts.map(post => post.id));
-  const chapters = languages.map(code => numbers(posts.filter(item => language(item) === code)));
+  const posts = await publishedEntries();
+  const listed = posts.filter(isListed);
+  const ids = new Set(listed.map(post => post.id));
+  const chapters = languages.map(code => numbers(listed.filter(item => language(item) === code)));
   return posts.map(post => {
     const lang = language(post);
-    const translations = languages.filter(code => ids.has(code + '/' + slug(post)));
+    const translations = languages.filter(code => code === lang || ids.has(code + '/' + slug(post)));
     return {
       params: { lang: lang === 'en' ? undefined : lang, slug: slug(post) },
-      props: { lang, post, translations, number: chapters[languages.indexOf(lang)].get(post.id)! },
+      props: { lang, post, translations, number: chapters[languages.indexOf(lang)].get(post.id) },
     };
   });
 }
-interface Props { lang: Lang; post: Post; translations: Lang[]; number: string }
+interface Props { lang: Lang; post: Post; translations: Lang[]; number?: string }
 const { post, lang, translations, number } = Astro.props;
 const { Content, headings } = await render(post);
 const { title, category, date, description, tags } = post.data;
@@ -29,15 +30,17 @@ const initial = /^(?:\p{Lu}\p{Ll}|[AI]\s|\p{Script=Han})/u.test(post.body?.trimS
 const toc = headings.filter(h => h.depth === 2 || h.depth === 3);
 const t = copy[lang];
 ---
-<Site lang={lang} title={title} description={description} translations={translations}>
+<Site lang={lang} title={title} description={description} translations={translations} noindex={!isListed(post)}>
   <article class="page prose" data-copy={t.copy} data-done={t.done} data-failed={t.failed}>
     <a class="back" href={home(lang) + 'archive/'}><Icon icon="prev" size={16}/> {t.back}</a>
     <div class="frontispiece">
-      <div class="chapter"><Ornament kind="flower"/>{lang === 'zh' ? '第 ' + number + ' 章' : t.chapter + ' ' + number}</div>
+      {number && <div class="chapter"><Ornament kind="flower"/>{lang === 'zh' ? '第 ' + number + ' 章' : t.chapter + ' ' + number}</div>}
       <h1>{title}</h1>
       <div class="meta">
         <time datetime={date.toISOString()}>{formatDate(date, lang)}</time>
-        <a class="category" href={home(lang) + 'categories/#' + encodeURIComponent(category)}>{category}</a>
+        {isListed(post)
+          ? <a class="category" href={home(lang) + 'categories/#' + encodeURIComponent(category)}>{category}</a>
+          : <span>{category}</span>}
         {tags?.map(tag => <span>{tag}</span>)}
       </div>
       <Ornament/>
