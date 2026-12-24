@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="278" viewBox="0 0 760 278" font-family="Microsoft YaHei, Noto Sans CJK SC, Noto Sans SC, PingFang SC, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round"><title>垫面的变形改变台阶上的接触位置</title><defs>
+<marker id="arr112E48" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#112E48"/></marker>
+<marker id="arr455F70" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#455F70"/></marker>
+<marker id="arr086F77" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#086F77"/></marker>
+<marker id="arrA72835" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#A72835"/></marker>
+<marker id="arrAE5A27" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#AE5A27"/></marker>
+<marker id="arrFFFFFF" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#FFFFFF"/></marker>
+<linearGradient id="cu" x2="0" y2="1"><stop stop-color="#F6BD80"/><stop offset=".44" stop-color="#EBA267"/><stop offset="1" stop-color="#CD7843"/></linearGradient>
+<linearGradient id="metal" x2=".15" y2="1"><stop stop-color="#F3F6F6"/><stop offset=".25" stop-color="#D6E0E3"/><stop offset="1" stop-color="#99ACBA"/></linearGradient>
+<pattern id="ox" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#E0EBF0"/><circle cx="4" cy="4" r=".88" fill="#94ACBB"/></pattern>
+<pattern id="pad" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#9ED1CB"/><path d="M-2 2L2-2M0 9L9 0M7 11L11 7" stroke="#53938F" stroke-width=".95"/></pattern></defs>
+<rect x="0" y="0" width="760" height="278" rx="0" fill="#FCFAF4" stroke="none" stroke-width="1.3"/>
+<g transform="translate(24 0)">
+<text x="166" y="38" font-size="19" fill="#112E48" font-weight="700" text-anchor="middle">垫面跨过凹处</text>
+<path d="M38 58 L38 90" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<path d="M114 58 L114 90" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<path d="M198 58 L198 90" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<path d="M290 58 L290 90" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<rect x="4" y="92" width="322" height="33" rx="0" fill="url(#pad)" stroke="#086F77" stroke-width="1.3"/>
+<path d="M4 125H106V171H225V125H326V210H4Z" stroke="#112E48" stroke-width="1.4" fill="url(#ox)"/>
+<path d="M8 125 L92 125" stroke="#A72835" stroke-width="4" fill="none"/>
+<path d="M241 125 L321 125" stroke="#A72835" stroke-width="4" fill="none"/>
+<text x="165" y="155" font-size="16" fill="#455F70" font-weight="500" text-anchor="middle">间隙</text>
+<text x="165" y="244" font-size="17" fill="#112E48" font-weight="500" text-anchor="middle">压力集中在高处</text>
+</g>
+<g transform="translate(404 0)">
+<text x="166" y="38" font-size="19" fill="#112E48" font-weight="700" text-anchor="middle">垫面伸进凹处</text>
+<path d="M38 58 L38 90" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<path d="M114 58 L114 90" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<path d="M198 58 L198 90" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<path d="M290 58 L290 90" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<path d="M4 92H86 C120 92 123 135 151 135H185C219 135 210 92 248 92H326V125H245Q222 125 220 149Q218 171 198 171H134Q114 171 110 146Q108 125 86 125H4Z" stroke="#086F77" stroke-width="1.6" fill="url(#pad)"/>
+<path d="M4 125H106V171H225V125H326V210H4Z" stroke="#112E48" stroke-width="1.4" fill="url(#ox)"/>
+<path d="M8 125 L92 125" stroke="#A72835" stroke-width="4" fill="none"/>
+<path d="M241 125 L321 125" stroke="#A72835" stroke-width="4" fill="none"/>
+<path d="M136 171 L196 171" stroke="#A72835" stroke-width="4" fill="none"/>
+<text x="165" y="244" font-size="17" fill="#112E48" font-weight="500" text-anchor="middle">低处也开始承载</text>
+</g>
+<path d="M380 30 L380 247" stroke="#BAC9D1" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+</svg>

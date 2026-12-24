@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="355" viewBox="0 0 760 355" font-family="Microsoft YaHei, Noto Sans CJK SC, Noto Sans SC, PingFang SC, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round"><title>分区气腔、柔性膜与独立加载的保持环</title><defs>
+<marker id="arr112E48" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#112E48"/></marker>
+<marker id="arr455F70" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#455F70"/></marker>
+<marker id="arr086F77" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#086F77"/></marker>
+<marker id="arrA72835" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#A72835"/></marker>
+<marker id="arrAE5A27" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#AE5A27"/></marker>
+<marker id="arrFFFFFF" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#FFFFFF"/></marker>
+<linearGradient id="cu" x2="0" y2="1"><stop stop-color="#F6BD80"/><stop offset=".44" stop-color="#EBA267"/><stop offset="1" stop-color="#CD7843"/></linearGradient>
+<linearGradient id="metal" x2=".15" y2="1"><stop stop-color="#F3F6F6"/><stop offset=".25" stop-color="#D6E0E3"/><stop offset="1" stop-color="#99ACBA"/></linearGradient>
+<pattern id="ox" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#E0EBF0"/><circle cx="4" cy="4" r=".88" fill="#94ACBB"/></pattern>
+<pattern id="pad" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#9ED1CB"/><path d="M-2 2L2-2M0 9L9 0M7 11L11 7" stroke="#53938F" stroke-width=".95"/></pattern></defs>
+<rect x="0" y="0" width="760" height="355" rx="0" fill="#FCFAF4" stroke="none" stroke-width="1.3"/>
+<rect x="176" y="59" width="408" height="30" rx="0" fill="url(#metal)" stroke="#112E48" stroke-width="1.5"/>
+<rect x="344" y="20" width="72" height="39" rx="0" fill="#254B69" stroke="#112E48" stroke-width="1.3"/>
+<rect x="203" y="89" width="100" height="76" rx="0" fill="#D6EBEA" stroke="#086F77" stroke-width="1.3"/>
+<text x="253.0" y="115" font-size="17" fill="#112E48" font-weight="600" text-anchor="middle">外圈</text>
+<path d="M228.0 126 L228.0 157" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<path d="M253.0 126 L253.0 157" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<path d="M278.0 126 L278.0 157" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<rect x="303" y="89" width="154" height="76" rx="0" fill="#D6EBEA" stroke="#086F77" stroke-width="1.3"/>
+<text x="380.0" y="115" font-size="17" fill="#112E48" font-weight="600" text-anchor="middle">中心气腔</text>
+<path d="M341.5 126 L341.5 157" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<path d="M380.0 126 L380.0 157" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<path d="M418.5 126 L418.5 157" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<rect x="457" y="89" width="100" height="76" rx="0" fill="#D6EBEA" stroke="#086F77" stroke-width="1.3"/>
+<text x="507.0" y="115" font-size="17" fill="#112E48" font-weight="600" text-anchor="middle">外圈</text>
+<path d="M482.0 126 L482.0 157" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<path d="M507.0 126 L507.0 157" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<path d="M532.0 126 L532.0 157" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<rect x="201" y="165" width="358" height="10" rx="0" fill="#086F77" stroke="#112E48" stroke-width="1"/>
+<rect x="201" y="175" width="358" height="33" rx="0" fill="url(#metal)" stroke="#112E48" stroke-width="1.3"/>
+<rect x="201" y="208" width="358" height="8" rx="0" fill="url(#cu)" stroke="#293E58" stroke-width="1"/>
+<rect x="151" y="127" width="42" height="89" rx="0" fill="#254B69" stroke="#112E48" stroke-width="1.7"/>
+<path d="M172 91 L172 150" stroke="#A72835" stroke-width="3" fill="none" marker-end="url(#arrA72835)"/>
+<rect x="567" y="127" width="42" height="89" rx="0" fill="#254B69" stroke="#112E48" stroke-width="1.7"/>
+<path d="M588 91 L588 150" stroke="#A72835" stroke-width="3" fill="none" marker-end="url(#arrA72835)"/>
+<rect x="47" y="216" width="666" height="30" rx="0" fill="url(#pad)" stroke="#086F77" stroke-width="1.3"/>
+<rect x="47" y="246" width="666" height="37" rx="0" fill="url(#metal)" stroke="#112E48" stroke-width="1.3"/>
+<text x="380" y="271" font-size="17" fill="#112E48" font-weight="600" text-anchor="middle">抛光台</text>
+<text x="38" y="70" font-size="17" fill="#A72835" font-weight="600" text-anchor="start">环载荷</text>
+<path d="M106 65 H144 L172 108" stroke="#A72835" stroke-width="1.4" fill="none"/>
+<circle cx="172" cy="108" r="3" fill="#A72835" stroke="none" stroke-width="1.4"/>
+<text x="20" y="173" font-size="17" fill="#112E48" font-weight="600" text-anchor="start">保持环</text>
+<path d="M88 167 H121 L165 170" stroke="#112E48" stroke-width="1.4" fill="none"/>
+<circle cx="165" cy="170" r="3" fill="#112E48" stroke="none" stroke-width="1.4"/>
+<text x="738" y="116" font-size="17" fill="#086F77" font-weight="600" text-anchor="end">柔性膜</text>
+<path d="M665 111H635V101H563V169H549" stroke="#086F77" stroke-width="1.7" fill="none"/>
+<circle cx="549" cy="169" r="3" fill="#086F77" stroke="none" stroke-width="1.4"/>
+<text x="380" y="198" font-size="16" fill="#112E48" font-weight="600" text-anchor="middle">晶圆背面朝上</text>
+<text x="737" y="188" font-size="17" fill="#112E48" font-weight="600" text-anchor="end">保持环</text>
+<path d="M668 183 H639 L591 176" stroke="#112E48" stroke-width="1.4" fill="none"/>
+<circle cx="591" cy="176" r="3" fill="#112E48" stroke="none" stroke-width="1.4"/>
+<text x="153" y="325" font-size="17" fill="#086F77" font-weight="600" text-anchor="middle">研磨垫</text>
+<path d="M197 319 H240 L256 231" stroke="#086F77" stroke-width="1.4" fill="none"/>
+<circle cx="256" cy="231" r="3" fill="#086F77" stroke="none" stroke-width="1.4"/>
+<text x="573" y="325" font-size="17" fill="#AE5A27" font-weight="600" text-anchor="middle">待磨铜面朝下</text>
+<path d="M506 319 H456 L483 212" stroke="#AE5A27" stroke-width="1.4" fill="none"/>
+<circle cx="483" cy="212" r="3" fill="#AE5A27" stroke="none" stroke-width="1.4"/>
+</svg>

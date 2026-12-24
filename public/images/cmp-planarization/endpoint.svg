@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="322" viewBox="0 0 760 322" font-family="Microsoft YaHei, Noto Sans CJK SC, Noto Sans SC, PingFang SC, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round"><title>光学终点检测与连续金属膜的涡流检测</title><defs>
+<marker id="arr112E48" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#112E48"/></marker>
+<marker id="arr455F70" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#455F70"/></marker>
+<marker id="arr086F77" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#086F77"/></marker>
+<marker id="arrA72835" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#A72835"/></marker>
+<marker id="arrAE5A27" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#AE5A27"/></marker>
+<marker id="arrFFFFFF" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#FFFFFF"/></marker>
+<linearGradient id="cu" x2="0" y2="1"><stop stop-color="#F6BD80"/><stop offset=".44" stop-color="#EBA267"/><stop offset="1" stop-color="#CD7843"/></linearGradient>
+<linearGradient id="metal" x2=".15" y2="1"><stop stop-color="#F3F6F6"/><stop offset=".25" stop-color="#D6E0E3"/><stop offset="1" stop-color="#99ACBA"/></linearGradient>
+<pattern id="ox" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#E0EBF0"/><circle cx="4" cy="4" r=".88" fill="#94ACBB"/></pattern>
+<pattern id="pad" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#9ED1CB"/><path d="M-2 2L2-2M0 9L9 0M7 11L11 7" stroke="#53938F" stroke-width=".95"/></pattern></defs>
+<rect x="0" y="0" width="760" height="322" rx="0" fill="#FCFAF4" stroke="none" stroke-width="1.3"/>
+<path d="M380 21 L380 299" stroke="#BAC9D1" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+<g transform="translate(25 0)">
+<text x="164" y="38" font-size="19" fill="#112E48" font-weight="700" text-anchor="middle">光学检测</text>
+<rect x="18" y="64" width="293" height="36" rx="0" fill="url(#metal)" stroke="#112E48" stroke-width="1.3"/>
+<text x="166" y="89" font-size="17" fill="#112E48" font-weight="600" text-anchor="middle">晶圆</text>
+<rect x="18" y="100" width="293" height="12" rx="0" fill="url(#cu)" stroke="#AE5A27" stroke-width="1"/>
+<rect x="0" y="119" width="328" height="32" rx="0" fill="url(#pad)" stroke="#086F77" stroke-width="1.3"/>
+<rect x="0" y="151" width="328" height="38" rx="0" fill="url(#metal)" stroke="#112E48" stroke-width="1.3"/>
+<rect x="125" y="119" width="81" height="32" rx="0" fill="#DBF5F4" stroke="#086F77" stroke-width="1.3"/>
+<rect x="125" y="151" width="81" height="39" rx="0" fill="#FCFAF4" stroke="#112E48" stroke-width="1"/>
+<rect x="74" y="220" width="74" height="32" rx="3" fill="#254B69" stroke="#112E48" stroke-width="1.2"/>
+<rect x="185" y="220" width="74" height="32" rx="3" fill="#254B69" stroke="#112E48" stroke-width="1.2"/>
+<text x="111" y="242" font-size="16" fill="#FFFFFF" font-weight="500" text-anchor="middle">光源</text>
+<text x="222" y="242" font-size="16" fill="#FFFFFF" font-weight="500" text-anchor="middle">探测器</text>
+<path d="M111 218 L165 113" stroke="#A72835" stroke-width="2.6" fill="none" marker-end="url(#arrA72835)"/>
+<path d="M165 113 L222 218" stroke="#086F77" stroke-width="2.6" fill="none" marker-end="url(#arr086F77)"/>
+<text x="57" y="141" font-size="16" fill="#112E48" font-weight="500" text-anchor="middle">研磨垫</text>
+<text x="265" y="141" font-size="16" fill="#112E48" font-weight="500" text-anchor="middle">透光窗</text>
+<path d="M232 135 L202 135" stroke="#112E48" stroke-width="1.4" fill="none" marker-end="url(#arr112E48)"/>
+<text x="164" y="290" font-size="17" fill="#112E48" font-weight="600" text-anchor="middle">比较反射光谱的变化</text>
+</g>
+<g transform="translate(407 0)">
+<text x="164" y="38" font-size="19" fill="#112E48" font-weight="700" text-anchor="middle">涡流检测</text>
+<rect x="18" y="64" width="293" height="36" rx="0" fill="url(#metal)" stroke="#112E48" stroke-width="1.3"/>
+<text x="166" y="89" font-size="17" fill="#112E48" font-weight="600" text-anchor="middle">晶圆</text>
+<rect x="18" y="100" width="293" height="12" rx="0" fill="url(#cu)" stroke="#AE5A27" stroke-width="1"/>
+<rect x="0" y="119" width="328" height="32" rx="0" fill="url(#pad)" stroke="#086F77" stroke-width="1.3"/>
+<rect x="0" y="151" width="328" height="38" rx="0" fill="url(#metal)" stroke="#112E48" stroke-width="1.3"/>
+<rect x="94" y="153" width="143" height="44" rx="0" fill="#FCFAF4" stroke="#112E48" stroke-width="1.3"/>
+<circle cx="110" cy="176" r="8" fill="url(#cu)" stroke="#AE5A27" stroke-width="1.6"/>
+<circle cx="131" cy="176" r="8" fill="url(#cu)" stroke="#AE5A27" stroke-width="1.6"/>
+<circle cx="152" cy="176" r="8" fill="url(#cu)" stroke="#AE5A27" stroke-width="1.6"/>
+<circle cx="173" cy="176" r="8" fill="url(#cu)" stroke="#AE5A27" stroke-width="1.6"/>
+<circle cx="194" cy="176" r="8" fill="url(#cu)" stroke="#AE5A27" stroke-width="1.6"/>
+<circle cx="215" cy="176" r="8" fill="url(#cu)" stroke="#AE5A27" stroke-width="1.6"/>
+<path d="M123 163C123 79 207 79 207 163" stroke="#086F77" stroke-width="2" fill="none" stroke-dasharray="5 3"/>
+<path d="M102 163C102 79 228 79 228 163" stroke="#086F77" stroke-width="2" fill="none" stroke-dasharray="5 3"/>
+<path d="M122 105Q140 92 196 104Q220 115 123 109" stroke="#A72835" stroke-width="2" fill="none" marker-end="url(#arrA72835)"/>
+<text x="164" y="238" font-size="17" fill="#112E48" font-weight="600" text-anchor="middle">感应线圈</text>
+<path d="M164 217 L164 189" stroke="#112E48" stroke-width="2" fill="none" marker-end="url(#arr112E48)"/>
+<text x="270" y="172" font-size="15" fill="#112E48" font-weight="500" text-anchor="middle">抛光台</text>
+<text x="164" y="290" font-size="17" fill="#112E48" font-weight="600" text-anchor="middle">跟踪连续导电膜的减薄</text>
+</g>
+</svg>

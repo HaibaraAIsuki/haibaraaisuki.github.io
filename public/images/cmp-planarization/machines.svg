@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="277" viewBox="0 0 760 277" font-family="Microsoft YaHei, Noto Sans CJK SC, Noto Sans SC, PingFang SC, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round"><title>三种研磨机构如何产生相对运动</title><defs>
+<marker id="arr112E48" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#112E48"/></marker>
+<marker id="arr455F70" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#455F70"/></marker>
+<marker id="arr086F77" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#086F77"/></marker>
+<marker id="arrA72835" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#A72835"/></marker>
+<marker id="arrAE5A27" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#AE5A27"/></marker>
+<marker id="arrFFFFFF" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#FFFFFF"/></marker>
+<linearGradient id="cu" x2="0" y2="1"><stop stop-color="#F6BD80"/><stop offset=".44" stop-color="#EBA267"/><stop offset="1" stop-color="#CD7843"/></linearGradient>
+<linearGradient id="metal" x2=".15" y2="1"><stop stop-color="#F3F6F6"/><stop offset=".25" stop-color="#D6E0E3"/><stop offset="1" stop-color="#99ACBA"/></linearGradient>
+<pattern id="ox" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#E0EBF0"/><circle cx="4" cy="4" r=".88" fill="#94ACBB"/></pattern>
+<pattern id="pad" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#9ED1CB"/><path d="M-2 2L2-2M0 9L9 0M7 11L11 7" stroke="#53938F" stroke-width=".95"/></pattern></defs>
+<rect x="0" y="0" width="760" height="277" rx="0" fill="#FCFAF4" stroke="none" stroke-width="1.3"/>
+<path d="M257 22 L257 254" stroke="#BAC9D1" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+<path d="M505 22 L505 254" stroke="#BAC9D1" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+<text x="132" y="38" font-size="19" fill="#112E48" font-weight="700" text-anchor="middle">旋转盘式</text>
+<text x="380" y="38" font-size="19" fill="#112E48" font-weight="700" text-anchor="middle">直线皮带式</text>
+<text x="628" y="38" font-size="19" fill="#112E48" font-weight="700" text-anchor="middle">研磨轮进给</text>
+<circle cx="131" cy="139" r="74" fill="#D6EBEA" stroke="#086F77" stroke-width="1.6"/>
+<circle cx="131" cy="139" r="56" fill="none" stroke="#086F77" stroke-width="1"/>
+<circle cx="131" cy="139" r="5" fill="#086F77" stroke="none" stroke-width="1.4"/>
+<path d="M156.4 198.8 A65 65 0 0 1 78.4 100.8" stroke="#086F77" stroke-width="2.5" fill="none" marker-end="url(#arr086F77)"/>
+<circle cx="155" cy="112" r="35" fill="url(#metal)" stroke="#112E48" stroke-width="1.4"/>
+<path d="M178.5 120.6 A25 25 0 1 1 158.5 87.2" stroke="#A72835" stroke-width="2" fill="none" marker-end="url(#arrA72835)"/>
+<text x="131" y="247" font-size="16" fill="#455F70" font-weight="500" text-anchor="middle">盘与头分别转动</text>
+<rect x="282" y="130" width="195" height="59" rx="29" fill="#D6EBEA" stroke="#086F77" stroke-width="5"/>
+<circle cx="311" cy="159" r="24" fill="url(#metal)" stroke="#112E48" stroke-width="1.4"/>
+<circle cx="311" cy="159" r="7" fill="#254B69" stroke="none" stroke-width="1.4"/>
+<circle cx="448" cy="159" r="24" fill="url(#metal)" stroke="#112E48" stroke-width="1.4"/>
+<circle cx="448" cy="159" r="7" fill="#254B69" stroke="none" stroke-width="1.4"/>
+<rect x="330" y="82" width="99" height="33" rx="0" fill="url(#metal)" stroke="#112E48" stroke-width="1.3"/>
+<rect x="330" y="116" width="99" height="10" rx="0" fill="url(#cu)" stroke="#293E58" stroke-width="1.3"/>
+<path d="M333 68 L424 68" stroke="#A72835" stroke-width="2.2" fill="none" marker-end="url(#arrA72835)"/>
+<rect x="342" y="137" width="77" height="17" rx="0" fill="#254B69" stroke="none" stroke-width="1.3"/>
+<path d="M350 171 L350 156" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<path d="M379 171 L379 156" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<path d="M408 171 L408 156" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<text x="380" y="247" font-size="16" fill="#455F70" font-weight="500" text-anchor="middle">带下支承影响压力</text>
+<rect x="537" y="170" width="182" height="31" rx="0" fill="url(#metal)" stroke="#112E48" stroke-width="1.3"/>
+<rect x="556" y="157" width="144" height="13" rx="0" fill="#293E58" stroke="none" stroke-width="1.3"/>
+<rect x="556" y="151" width="144" height="6" rx="0" fill="url(#cu)" stroke="none" stroke-width="1.3"/>
+<rect x="584" y="126" width="88" height="25" rx="0" fill="url(#pad)" stroke="#086F77" stroke-width="1.3"/>
+<rect x="610" y="86" width="36" height="40" rx="0" fill="url(#metal)" stroke="#112E48" stroke-width="1.3"/>
+<path d="M628 57 L628 82" stroke="#A72835" stroke-width="2" fill="none" marker-end="url(#arrA72835)"/>
+<path d="M590 95C562 118 697 118 666 95" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<path d="M564 214 L692 214" stroke="#112E48" stroke-width="1.5" fill="none" marker-end="url(#arr112E48)" marker-start="url(#arr112E48)"/>
+<text x="628" y="247" font-size="16" fill="#455F70" font-weight="500" text-anchor="middle">以背面支承作基准</text>
+</svg>

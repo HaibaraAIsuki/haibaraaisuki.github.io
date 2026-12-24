@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="289" viewBox="0 0 760 289" font-family="Microsoft YaHei, Noto Sans CJK SC, Noto Sans SC, PingFang SC, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round"><title>干进干出的晶圆在中间保持湿润</title><defs>
+<marker id="arr112E48" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#112E48"/></marker>
+<marker id="arr455F70" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#455F70"/></marker>
+<marker id="arr086F77" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#086F77"/></marker>
+<marker id="arrA72835" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#A72835"/></marker>
+<marker id="arrAE5A27" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#AE5A27"/></marker>
+<marker id="arrFFFFFF" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#FFFFFF"/></marker>
+<linearGradient id="cu" x2="0" y2="1"><stop stop-color="#F6BD80"/><stop offset=".44" stop-color="#EBA267"/><stop offset="1" stop-color="#CD7843"/></linearGradient>
+<linearGradient id="metal" x2=".15" y2="1"><stop stop-color="#F3F6F6"/><stop offset=".25" stop-color="#D6E0E3"/><stop offset="1" stop-color="#99ACBA"/></linearGradient>
+<pattern id="ox" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#E0EBF0"/><circle cx="4" cy="4" r=".88" fill="#94ACBB"/></pattern>
+<pattern id="pad" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#9ED1CB"/><path d="M-2 2L2-2M0 9L9 0M7 11L11 7" stroke="#53938F" stroke-width=".95"/></pattern></defs>
+<rect x="0" y="0" width="760" height="289" rx="0" fill="#FCFAF4" stroke="none" stroke-width="1.3"/>
+<rect x="140" y="22" width="481" height="211" rx="4" fill="#E2F1ED" stroke="none" stroke-width="1"/>
+<text x="379" y="49" font-size="17" fill="#086F77" font-weight="700" text-anchor="middle">湿式搬运与清洗区</text>
+<rect x="26" y="136" width="92" height="8" rx="0" fill="url(#metal)" stroke="#112E48" stroke-width="1.3"/>
+<rect x="168" y="136" width="92" height="8" rx="0" fill="url(#metal)" stroke="#112E48" stroke-width="1.3"/>
+<rect x="168" y="132" width="92" height="4" rx="0" fill="#086F77" stroke="none" stroke-width="1.3"/>
+<rect x="333" y="136" width="92" height="8" rx="0" fill="url(#metal)" stroke="#112E48" stroke-width="1.3"/>
+<rect x="333" y="132" width="92" height="4" rx="0" fill="#086F77" stroke="none" stroke-width="1.3"/>
+<rect x="500" y="136" width="92" height="8" rx="0" fill="url(#metal)" stroke="#112E48" stroke-width="1.3"/>
+<rect x="500" y="132" width="92" height="4" rx="0" fill="#086F77" stroke="none" stroke-width="1.3"/>
+<rect x="643" y="136" width="92" height="8" rx="0" fill="url(#metal)" stroke="#112E48" stroke-width="1.3"/>
+<path d="M120 140 L159 140" stroke="#455F70" stroke-width="1.6" fill="none" marker-end="url(#arr455F70)"/>
+<path d="M263 140 L323 140" stroke="#455F70" stroke-width="1.6" fill="none" marker-end="url(#arr455F70)"/>
+<path d="M430 140 L491 140" stroke="#455F70" stroke-width="1.6" fill="none" marker-end="url(#arr455F70)"/>
+<path d="M597 140 L637 140" stroke="#455F70" stroke-width="1.6" fill="none" marker-end="url(#arr455F70)"/>
+<rect x="176" y="92" width="76" height="31" rx="3" fill="#254B69" stroke="#112E48" stroke-width="1"/>
+<rect x="198" y="72" width="32" height="20" rx="0" fill="url(#metal)" stroke="#112E48" stroke-width="1.3"/>
+<rect x="165" y="145" width="98" height="19" rx="0" fill="url(#pad)" stroke="#086F77" stroke-width="1.3"/>
+<g transform="translate(169 118) scale(0.8)">
+<path d="M0 -10Q-11 2 -4 6 Q0 10 4 6 Q11 2 0 -10Z" stroke="#086F77" stroke-width="1" fill="#59ACB9"/>
+</g>
+<g transform="translate(249 118) scale(0.8)">
+<path d="M0 -10Q-11 2 -4 6 Q0 10 4 6 Q11 2 0 -10Z" stroke="#086F77" stroke-width="1" fill="#59ACB9"/>
+</g>
+<circle cx="379" cy="107" r="25" fill="#D6EBEA" stroke="#086F77" stroke-width="2"/>
+<circle cx="379" cy="107" r="8" fill="url(#metal)" stroke="#112E48" stroke-width="1.25"/>
+<path d="M397.0 107.0 L403.0 107.0" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M395.62983158520314 113.88830178257162 L401.17310878027087 116.18440237676215" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M391.72792206135784 119.72792206135786 L395.97056274847716 123.97056274847714" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M385.8883017825716 123.62983158520316 L388.18440237676214 129.17310878027087" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M379.0 125.0 L379.0 131.0" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M372.1116982174284 123.62983158520316 L369.81559762323786 129.17310878027087" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M366.27207793864216 119.72792206135786 L362.02943725152284 123.97056274847714" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M362.37016841479686 113.88830178257162 L356.82689121972913 116.18440237676216" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M361.0 107.0 L355.0 107.0" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M362.3701684147968 100.11169821742838 L356.82689121972913 97.81559762323785" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M366.27207793864216 94.27207793864214 L362.02943725152284 90.02943725152286" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M372.1116982174284 90.37016841479684 L369.8155976232378 84.82689121972912" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M379.0 89.0 L379.0 83.0" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M385.8883017825716 90.37016841479684 L388.18440237676214 84.82689121972912" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M391.72792206135784 94.27207793864214 L395.97056274847716 90.02943725152286" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M395.62983158520314 100.11169821742837 L401.17310878027087 97.81559762323784" stroke="#086F77" stroke-width="1" fill="none"/>
+<circle cx="379" cy="169" r="25" fill="#D6EBEA" stroke="#086F77" stroke-width="2"/>
+<circle cx="379" cy="169" r="8" fill="url(#metal)" stroke="#112E48" stroke-width="1.25"/>
+<path d="M397.0 169.0 L403.0 169.0" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M395.62983158520314 175.8883017825716 L401.17310878027087 178.18440237676216" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M391.72792206135784 181.72792206135784 L395.97056274847716 185.97056274847714" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M385.8883017825716 185.62983158520316 L388.18440237676214 191.17310878027087" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M379.0 187.0 L379.0 193.0" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M372.1116982174284 185.62983158520316 L369.81559762323786 191.17310878027087" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M366.27207793864216 181.72792206135784 L362.02943725152284 185.97056274847714" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M362.37016841479686 175.88830178257163 L356.82689121972913 178.18440237676216" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M361.0 169.0 L355.0 169.0" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M362.3701684147968 162.1116982174284 L356.82689121972913 159.81559762323784" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M366.27207793864216 156.27207793864216 L362.02943725152284 152.02943725152286" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M372.1116982174284 152.37016841479684 L369.8155976232378 146.82689121972913" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M379.0 151.0 L379.0 145.0" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M385.8883017825716 152.37016841479684 L388.18440237676214 146.82689121972913" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M391.72792206135784 156.27207793864216 L395.97056274847716 152.02943725152286" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M395.62983158520314 162.11169821742837 L401.17310878027087 159.81559762323784" stroke="#086F77" stroke-width="1" fill="none"/>
+<path d="M353.4 86.2 A33 33 0 0 1 405.4 87.1" stroke="#086F77" stroke-width="1.8" fill="none" marker-end="url(#arr086F77)"/>
+<path d="M354.9 191.5 A33 33 0 0 0 405.0 189.3" stroke="#086F77" stroke-width="1.8" fill="none" marker-end="url(#arr086F77)"/>
+<path d="M499 82H546V96" stroke="#112E48" stroke-width="7" fill="none"/>
+<g transform="translate(524 116) scale(0.8)">
+<path d="M0 -10Q-11 2 -4 6 Q0 10 4 6 Q11 2 0 -10Z" stroke="#086F77" stroke-width="1" fill="#59ACB9"/>
+</g>
+<g transform="translate(546 116) scale(0.8)">
+<path d="M0 -10Q-11 2 -4 6 Q0 10 4 6 Q11 2 0 -10Z" stroke="#086F77" stroke-width="1" fill="#59ACB9"/>
+</g>
+<g transform="translate(568 116) scale(0.8)">
+<path d="M0 -10Q-11 2 -4 6 Q0 10 4 6 Q11 2 0 -10Z" stroke="#086F77" stroke-width="1" fill="#59ACB9"/>
+</g>
+<rect x="530" y="144" width="32" height="17" rx="0" fill="url(#metal)" stroke="#112E48" stroke-width="1.3"/>
+<path d="M504 153C452 187 644 187 588 153" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<text x="72" y="222" font-size="17" fill="#112E48" font-weight="600" text-anchor="middle">干片上片</text>
+<text x="214" y="222" font-size="17" fill="#112E48" font-weight="600" text-anchor="middle">带液研磨</text>
+<text x="379" y="222" font-size="17" fill="#112E48" font-weight="600" text-anchor="middle">双面滚刷</text>
+<text x="546" y="222" font-size="17" fill="#112E48" font-weight="600" text-anchor="middle">漂洗、干燥</text>
+<text x="689" y="222" font-size="17" fill="#112E48" font-weight="600" text-anchor="middle">干片出片</text>
+<text x="380" y="266" font-size="17" fill="#455F70" font-weight="500" text-anchor="middle">研磨后先去掉残液和颗粒，再干燥。</text>
+</svg>

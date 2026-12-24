@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="Microsoft YaHei, Noto Sans CJK SC, Noto Sans SC, PingFang SC, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round"><title>两组外圈残铜的来料厚度与去除量</title><defs>
+<marker id="arr112E48" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#112E48"/></marker>
+<marker id="arr455F70" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#455F70"/></marker>
+<marker id="arr086F77" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#086F77"/></marker>
+<marker id="arrA72835" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#A72835"/></marker>
+<marker id="arrAE5A27" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#AE5A27"/></marker>
+<marker id="arrFFFFFF" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#FFFFFF"/></marker>
+<linearGradient id="cu" x2="0" y2="1"><stop stop-color="#F6BD80"/><stop offset=".44" stop-color="#EBA267"/><stop offset="1" stop-color="#CD7843"/></linearGradient>
+<linearGradient id="metal" x2=".15" y2="1"><stop stop-color="#F3F6F6"/><stop offset=".25" stop-color="#D6E0E3"/><stop offset="1" stop-color="#99ACBA"/></linearGradient>
+<pattern id="ox" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#E0EBF0"/><circle cx="4" cy="4" r=".88" fill="#94ACBB"/></pattern>
+<pattern id="pad" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#9ED1CB"/><path d="M-2 2L2-2M0 9L9 0M7 11L11 7" stroke="#53938F" stroke-width=".95"/></pattern></defs>
+<rect x="0" y="0" width="760" height="330" rx="0" fill="#FCFAF4" stroke="none" stroke-width="1.3"/>
+<text x="25" y="34" font-size="18" fill="#112E48" font-weight="700" text-anchor="start">外圈场区铜厚度（nm）</text>
+<text x="736" y="34" font-size="15" fill="#455F70" font-weight="500" text-anchor="end">教学算例</text>
+<path d="M24 48 L736 48" stroke="#D6D8D3" stroke-width="1" fill="none"/>
+<text x="222" y="80" font-size="18" fill="#112E48" font-weight="600" text-anchor="middle">进片</text>
+<rect x="160" y="169" width="124" height="9" rx="0" fill="#293E58" stroke="none" stroke-width="1.3"/>
+<rect x="160" y="178" width="124" height="9" rx="0" fill="url(#ox)" stroke="#254B69" stroke-width="1"/>
+<rect x="160" y="109.66" width="124" height="59.339999999999996" rx="0" fill="url(#cu)" stroke="#AE5A27" stroke-width="1"/>
+<text x="222" y="146.33" font-size="20" fill="#112E48" font-weight="700" text-anchor="middle">276</text>
+<path d="M295 154 L353 154" stroke="#455F70" stroke-width="1.7" fill="none" marker-end="url(#arr455F70)"/>
+<rect x="160" y="269" width="124" height="9" rx="0" fill="#293E58" stroke="none" stroke-width="1.3"/>
+<rect x="160" y="278" width="124" height="9" rx="0" fill="url(#ox)" stroke="#254B69" stroke-width="1"/>
+<rect x="160" y="214.82" width="124" height="54.18" rx="0" fill="url(#cu)" stroke="#AE5A27" stroke-width="1"/>
+<text x="222" y="248.91" font-size="20" fill="#112E48" font-weight="700" text-anchor="middle">252</text>
+<path d="M295 254 L353 254" stroke="#455F70" stroke-width="1.7" fill="none" marker-end="url(#arr455F70)"/>
+<text x="426" y="80" font-size="18" fill="#112E48" font-weight="600" text-anchor="middle">第 30 秒</text>
+<rect x="364" y="169" width="124" height="9" rx="0" fill="#293E58" stroke="none" stroke-width="1.3"/>
+<rect x="364" y="178" width="124" height="9" rx="0" fill="url(#ox)" stroke="#254B69" stroke-width="1"/>
+<rect x="364" y="135.46" width="124" height="33.54" rx="0" fill="url(#cu)" stroke="#AE5A27" stroke-width="1"/>
+<text x="426" y="159.23" font-size="20" fill="#112E48" font-weight="700" text-anchor="middle">156</text>
+<path d="M499 154 L557 154" stroke="#455F70" stroke-width="1.7" fill="none" marker-end="url(#arr455F70)"/>
+<rect x="364" y="269" width="124" height="9" rx="0" fill="#293E58" stroke="none" stroke-width="1.3"/>
+<rect x="364" y="278" width="124" height="9" rx="0" fill="url(#ox)" stroke="#254B69" stroke-width="1"/>
+<rect x="364" y="238.04" width="124" height="30.96" rx="0" fill="url(#cu)" stroke="#AE5A27" stroke-width="1"/>
+<text x="426" y="260.52" font-size="20" fill="#112E48" font-weight="700" text-anchor="middle">144</text>
+<path d="M499 254 L557 254" stroke="#455F70" stroke-width="1.7" fill="none" marker-end="url(#arr455F70)"/>
+<text x="626" y="80" font-size="18" fill="#112E48" font-weight="600" text-anchor="middle">第 60 秒</text>
+<rect x="532" y="93" width="190" height="186" rx="3" fill="#F6E7D3" stroke="none" stroke-width="1"/>
+<rect x="564" y="169" width="124" height="9" rx="0" fill="#293E58" stroke="none" stroke-width="1.3"/>
+<rect x="564" y="178" width="124" height="9" rx="0" fill="url(#ox)" stroke="#254B69" stroke-width="1"/>
+<rect x="564" y="161.26" width="124" height="7.74" rx="0" fill="url(#cu)" stroke="#AE5A27" stroke-width="1"/>
+<text x="626" y="153.26" font-size="21" fill="#A72835" font-weight="700" text-anchor="middle">36</text>
+<rect x="564" y="269" width="124" height="9" rx="0" fill="#293E58" stroke="none" stroke-width="1.3"/>
+<rect x="564" y="278" width="124" height="9" rx="0" fill="url(#ox)" stroke="#254B69" stroke-width="1"/>
+<rect x="564" y="261.26" width="124" height="7.74" rx="0" fill="url(#cu)" stroke="#AE5A27" stroke-width="1"/>
+<text x="626" y="253.26" font-size="21" fill="#A72835" font-weight="700" text-anchor="middle">36</text>
+<text x="68" y="149" font-size="19" fill="#112E48" font-weight="700" text-anchor="middle">甲片</text>
+<text x="68" y="249" font-size="19" fill="#112E48" font-weight="700" text-anchor="middle">乙片</text>
+<text x="380" y="310" font-size="16" fill="#455F70" font-weight="500" text-anchor="middle">每根铜柱的高度使用同一比例。</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="289" viewBox="0 0 760 289" font-family="Microsoft YaHei, Noto Sans CJK SC, Noto Sans SC, PingFang SC, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round"><title>清掉场区的铜与导电阻挡层</title><defs>
+<marker id="arr112E48" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#112E48"/></marker>
+<marker id="arr455F70" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#455F70"/></marker>
+<marker id="arr086F77" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#086F77"/></marker>
+<marker id="arrA72835" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#A72835"/></marker>
+<marker id="arrAE5A27" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#AE5A27"/></marker>
+<marker id="arrFFFFFF" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#FFFFFF"/></marker>
+<linearGradient id="cu" x2="0" y2="1"><stop stop-color="#F6BD80"/><stop offset=".44" stop-color="#EBA267"/><stop offset="1" stop-color="#CD7843"/></linearGradient>
+<linearGradient id="metal" x2=".15" y2="1"><stop stop-color="#F3F6F6"/><stop offset=".25" stop-color="#D6E0E3"/><stop offset="1" stop-color="#99ACBA"/></linearGradient>
+<pattern id="ox" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#E0EBF0"/><circle cx="4" cy="4" r=".88" fill="#94ACBB"/></pattern>
+<pattern id="pad" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#9ED1CB"/><path d="M-2 2L2-2M0 9L9 0M7 11L11 7" stroke="#53938F" stroke-width=".95"/></pattern></defs>
+<rect x="0" y="0" width="760" height="289" rx="0" fill="#FCFAF4" stroke="none" stroke-width="1.3"/>
+<g transform="translate(23 0)">
+<text x="103" y="38" font-size="19" fill="#112E48" font-weight="700" text-anchor="middle">电镀后</text>
+<rect x="0" y="121" width="206" height="87" rx="0" fill="url(#ox)" stroke="#112E48" stroke-width="1"/>
+<rect x="31" y="119" width="49" height="65" rx="0" fill="#293E58" stroke="none" stroke-width="1.3"/>
+<rect x="36" y="119" width="39" height="60" rx="0" fill="url(#cu)" stroke="none" stroke-width="1.3"/>
+<rect x="126" y="119" width="49" height="65" rx="0" fill="#293E58" stroke="none" stroke-width="1.3"/>
+<rect x="131" y="119" width="39" height="60" rx="0" fill="url(#cu)" stroke="none" stroke-width="1.3"/>
+<rect x="0" y="115" width="206" height="7" rx="0" fill="#293E58" stroke="none" stroke-width="1.3"/>
+<rect x="0" y="77" width="206" height="38" rx="0" fill="url(#cu)" stroke="#AE5A27" stroke-width="0.8"/>
+<rect x="36" y="113" width="39" height="10" rx="0" fill="#EBA267" stroke="none" stroke-width="1.3"/>
+<rect x="131" y="113" width="39" height="10" rx="0" fill="#EBA267" stroke="none" stroke-width="1.3"/>
+<path d="M55 142V92H150V142" stroke="#A72835" stroke-width="3" fill="none" marker-end="url(#arrA72835)"/>
+<text x="55" y="168" font-size="19" fill="#112E48" font-weight="700" text-anchor="middle">A</text>
+<text x="150" y="168" font-size="19" fill="#112E48" font-weight="700" text-anchor="middle">B</text>
+<text x="103" y="236" font-size="17" fill="#A72835" font-weight="600" text-anchor="middle">场区铜连续</text>
+</g>
+<g transform="translate(277 0)">
+<text x="103" y="38" font-size="19" fill="#112E48" font-weight="700" text-anchor="middle">清铜后</text>
+<rect x="0" y="121" width="206" height="87" rx="0" fill="url(#ox)" stroke="#112E48" stroke-width="1"/>
+<rect x="31" y="119" width="49" height="65" rx="0" fill="#293E58" stroke="none" stroke-width="1.3"/>
+<rect x="36" y="119" width="39" height="60" rx="0" fill="url(#cu)" stroke="none" stroke-width="1.3"/>
+<rect x="126" y="119" width="49" height="65" rx="0" fill="#293E58" stroke="none" stroke-width="1.3"/>
+<rect x="131" y="119" width="39" height="60" rx="0" fill="url(#cu)" stroke="none" stroke-width="1.3"/>
+<rect x="0" y="115" width="206" height="7" rx="0" fill="#293E58" stroke="none" stroke-width="1.3"/>
+<rect x="36" y="115" width="39" height="9" rx="0" fill="#F6BD80" stroke="none" stroke-width="1.3"/>
+<rect x="131" y="115" width="39" height="9" rx="0" fill="#F6BD80" stroke="none" stroke-width="1.3"/>
+<path d="M55 143V130H77V118H129V130H151V143" stroke="#FFFFFF" stroke-width="2" fill="none" marker-end="url(#arrFFFFFF)"/>
+<text x="55" y="168" font-size="19" fill="#112E48" font-weight="700" text-anchor="middle">A</text>
+<text x="150" y="168" font-size="19" fill="#112E48" font-weight="700" text-anchor="middle">B</text>
+<text x="103" y="236" font-size="17" fill="#A72835" font-weight="600" text-anchor="middle">阻挡层仍然导通</text>
+</g>
+<g transform="translate(531 0)">
+<text x="103" y="38" font-size="19" fill="#112E48" font-weight="700" text-anchor="middle">去除场区阻挡层后</text>
+<rect x="0" y="121" width="206" height="87" rx="0" fill="url(#ox)" stroke="#112E48" stroke-width="1"/>
+<rect x="31" y="119" width="49" height="65" rx="0" fill="#293E58" stroke="none" stroke-width="1.3"/>
+<rect x="36" y="119" width="39" height="60" rx="0" fill="url(#cu)" stroke="none" stroke-width="1.3"/>
+<rect x="126" y="119" width="49" height="65" rx="0" fill="#293E58" stroke="none" stroke-width="1.3"/>
+<rect x="131" y="119" width="39" height="60" rx="0" fill="url(#cu)" stroke="none" stroke-width="1.3"/>
+<rect x="36" y="119" width="39" height="3" rx="0" fill="#F6BD80" stroke="none" stroke-width="1.3"/>
+<rect x="131" y="119" width="39" height="3" rx="0" fill="#F6BD80" stroke="none" stroke-width="1.3"/>
+<text x="103" y="96" font-size="16" fill="#086F77" font-weight="600" text-anchor="middle">露出介质</text>
+<path d="M103 101 L103 119" stroke="#086F77" stroke-width="2" fill="none" marker-end="url(#arr086F77)"/>
+<text x="55" y="168" font-size="19" fill="#112E48" font-weight="700" text-anchor="middle">A</text>
+<text x="150" y="168" font-size="19" fill="#112E48" font-weight="700" text-anchor="middle">B</text>
+<text x="103" y="236" font-size="17" fill="#086F77" font-weight="600" text-anchor="middle">两条线分开</text>
+</g>
+<path d="M237 151 L268 151" stroke="#112E48" stroke-width="2" fill="none" marker-end="url(#arr112E48)"/>
+<path d="M491 151 L522 151" stroke="#112E48" stroke-width="2" fill="none" marker-end="url(#arr112E48)"/>
+<path d="M24 250 L736 250" stroke="#D6D8D3" stroke-width="1" fill="none"/>
+<rect x="123" y="262" width="24" height="15" rx="1" fill="url(#cu)" stroke="#112E48" stroke-width="0.8"/>
+<text x="156" y="276" font-size="16" fill="#455F70" font-weight="500" text-anchor="start">铜</text>
+<rect x="275" y="262" width="24" height="15" rx="1" fill="#293E58" stroke="#112E48" stroke-width="0.8"/>
+<text x="308" y="276" font-size="16" fill="#455F70" font-weight="500" text-anchor="start">导电阻挡层</text>
+<rect x="502" y="262" width="24" height="15" rx="1" fill="url(#ox)" stroke="#112E48" stroke-width="0.8"/>
+<text x="535" y="276" font-size="16" fill="#455F70" font-weight="500" text-anchor="start">绝缘介质</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="411" viewBox="0 0 760 411" font-family="Microsoft YaHei, Noto Sans CJK SC, Noto Sans SC, PingFang SC, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round"><title>旋转式 CMP 抛光台俯视图</title><defs>
+<marker id="arr112E48" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#112E48"/></marker>
+<marker id="arr455F70" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#455F70"/></marker>
+<marker id="arr086F77" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#086F77"/></marker>
+<marker id="arrA72835" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#A72835"/></marker>
+<marker id="arrAE5A27" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#AE5A27"/></marker>
+<marker id="arrFFFFFF" orient="auto-start-reverse" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0L10 5 0 10 2 5Z" fill="#FFFFFF"/></marker>
+<linearGradient id="cu" x2="0" y2="1"><stop stop-color="#F6BD80"/><stop offset=".44" stop-color="#EBA267"/><stop offset="1" stop-color="#CD7843"/></linearGradient>
+<linearGradient id="metal" x2=".15" y2="1"><stop stop-color="#F3F6F6"/><stop offset=".25" stop-color="#D6E0E3"/><stop offset="1" stop-color="#99ACBA"/></linearGradient>
+<pattern id="ox" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#E0EBF0"/><circle cx="4" cy="4" r=".88" fill="#94ACBB"/></pattern>
+<pattern id="pad" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#9ED1CB"/><path d="M-2 2L2-2M0 9L9 0M7 11L11 7" stroke="#53938F" stroke-width=".95"/></pattern></defs>
+<rect x="0" y="0" width="760" height="411" rx="0" fill="#FCFAF4" stroke="none" stroke-width="1.3"/>
+<circle cx="354" cy="201" r="174" fill="url(#metal)" stroke="#112E48" stroke-width="2"/>
+<circle cx="354" cy="201" r="162" fill="#D6EBEA" stroke="#086F77" stroke-width="1.7"/>
+<circle cx="354" cy="201" r="28" fill="none" stroke="#84B9B6" stroke-width="1.05"/>
+<circle cx="354" cy="201" r="42" fill="none" stroke="#84B9B6" stroke-width="1.05"/>
+<circle cx="354" cy="201" r="56" fill="none" stroke="#84B9B6" stroke-width="1.05"/>
+<circle cx="354" cy="201" r="70" fill="none" stroke="#84B9B6" stroke-width="1.05"/>
+<circle cx="354" cy="201" r="84" fill="none" stroke="#84B9B6" stroke-width="1.05"/>
+<circle cx="354" cy="201" r="98" fill="none" stroke="#84B9B6" stroke-width="1.05"/>
+<circle cx="354" cy="201" r="112" fill="none" stroke="#84B9B6" stroke-width="1.05"/>
+<circle cx="354" cy="201" r="126" fill="none" stroke="#84B9B6" stroke-width="1.05"/>
+<circle cx="354" cy="201" r="140" fill="none" stroke="#84B9B6" stroke-width="1.05"/>
+<circle cx="354" cy="201" r="154" fill="none" stroke="#84B9B6" stroke-width="1.05"/>
+<circle cx="354" cy="201" r="7" fill="#FFFFFF" stroke="#086F77" stroke-width="1.4"/>
+<path d="M295.0 340.0 A151 151 0 0 1 203.6 187.8" stroke="#086F77" stroke-width="3" fill="none" marker-end="url(#arr086F77)"/>
+<path d="M388.0 53.9 A151 151 0 0 1 496.8 151.8" stroke="#086F77" stroke-width="3" fill="none" marker-end="url(#arr086F77)"/>
+<rect x="49" y="101" width="113" height="41" rx="3" fill="url(#metal)" stroke="#112E48" stroke-width="1.4"/>
+<path d="M162 121H218L259 101" stroke="#112E48" stroke-width="10" fill="none"/>
+<path d="M162 121H218L259 101" stroke="#BFCFD6" stroke-width="6" fill="none"/>
+<circle cx="267" cy="102" r="5" fill="#086F77" stroke="none" stroke-width="1.4"/>
+<circle cx="275" cy="97" r="4" fill="#086F77" stroke="none" stroke-width="1.4"/>
+<circle cx="280" cy="106" r="4" fill="#086F77" stroke="none" stroke-width="1.4"/>
+<circle cx="259" cy="112" r="3" fill="#086F77" stroke="none" stroke-width="1.4"/>
+<circle cx="263" cy="120" r="3" fill="#086F77" stroke="none" stroke-width="1.4"/>
+<text x="105" y="129" font-size="17" fill="#112E48" font-weight="600" text-anchor="middle">供液</text>
+<text x="34" y="77" font-size="17" fill="#112E48" font-weight="600" text-anchor="start">研磨液喷嘴</text>
+<path d="M142 73 H186 L223 114" stroke="#112E48" stroke-width="1.4" fill="none"/>
+<circle cx="223" cy="114" r="3" fill="#112E48" stroke="none" stroke-width="1.4"/>
+<circle cx="360" cy="120" r="65" fill="#293E58" stroke="#112E48" stroke-width="1.5"/>
+<circle cx="360" cy="120" r="57" fill="url(#metal)" stroke="#F7F7EC" stroke-width="2"/>
+<circle cx="360" cy="120" r="44" fill="none" stroke="#455F70" stroke-width="1.4"/>
+<circle cx="360" cy="120" r="16" fill="#254B69" stroke="none" stroke-width="1.4"/>
+<path d="M388.6 136.5 A33 33 0 1 1 364.6 87.3" stroke="#A72835" stroke-width="2.8" fill="none" marker-end="url(#arrA72835)"/>
+<path d="M565 70 H495 L398 101" stroke="#112E48" stroke-width="1.4" fill="none"/>
+<circle cx="398" cy="101" r="3" fill="#112E48" stroke="none" stroke-width="1.4"/>
+<text x="580" y="75" font-size="18" fill="#112E48" font-weight="700" text-anchor="start">研磨头</text>
+<text x="580" y="101" font-size="16" fill="#455F70" font-weight="400" text-anchor="start">下方夹着晶圆</text>
+<path d="M565 170 H515 L456 182" stroke="#086F77" stroke-width="1.4" fill="none"/>
+<circle cx="456" cy="182" r="3" fill="#086F77" stroke="none" stroke-width="1.4"/>
+<text x="580" y="175" font-size="17" fill="#086F77" font-weight="600" text-anchor="start">带槽的研磨垫</text>
+<path d="M442 273L549 322H641" stroke="#112E48" stroke-width="21" fill="none"/>
+<path d="M442 273L549 322H641" stroke="#C0CBD1" stroke-width="17" fill="none"/>
+<circle cx="442" cy="273" r="40" fill="url(#metal)" stroke="#112E48" stroke-width="2"/>
+<circle cx="442" cy="273" r="29" fill="none" stroke="#455F70" stroke-width="1.4"/>
+<circle cx="442" cy="273" r="9" fill="#254B69" stroke="none" stroke-width="1.4"/>
+<path d="M421.3 280.5 A22 22 0 1 1 463.1 279.1" stroke="#A72835" stroke-width="2" fill="none" marker-end="url(#arrA72835)"/>
+<path d="M565 247 H522 L470 262" stroke="#112E48" stroke-width="1.4" fill="none"/>
+<circle cx="470" cy="262" r="3" fill="#112E48" stroke="none" stroke-width="1.4"/>
+<text x="580" y="251" font-size="17" fill="#112E48" font-weight="600" text-anchor="start">金刚石修整盘</text>
+<circle cx="643" cy="322" r="21" fill="url(#metal)" stroke="#112E48" stroke-width="2"/>
+<circle cx="643" cy="322" r="9" fill="#254B69" stroke="none" stroke-width="1.4"/>
+<path d="M147 223 H176 L216 250" stroke="#086F77" stroke-width="1.4" fill="none"/>
+<circle cx="216" cy="250" r="3" fill="#086F77" stroke="none" stroke-width="1.4"/>
+<text x="31" y="228" font-size="17" fill="#086F77" font-weight="600" text-anchor="start">抛光台转向</text>
+<path d="M147 329 H205 L233 321" stroke="#112E48" stroke-width="1.4" fill="none"/>
+<circle cx="233" cy="321" r="3" fill="#112E48" stroke="none" stroke-width="1.4"/>
+<text x="31" y="334" font-size="17" fill="#112E48" font-weight="600" text-anchor="start">外侧排液槽</text>
+<text x="354" y="399" font-size="16" fill="#455F70" font-weight="500" text-anchor="middle">俯视图</text>
+</svg>
