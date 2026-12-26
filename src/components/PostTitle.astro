@@ -1,0 +1,12 @@
+---
+interface Props { title: string }
+const { title } = Astro.props;
+// Keep short Chinese phrases beside Latin names intact. In longer clauses,
+// allow breaks between words so the heading can still balance on phones.
+const mixed = /[a-z]/i.test(title) && /\p{Script=Han}/u.test(title);
+const words = mixed && new Intl.Segmenter('zh', { granularity: 'word' });
+const parts = words ? title.split(/(\p{Script=Han}+)/u).flatMap(part =>
+  /^\p{Script=Han}{9,}/u.test(part) ? Array.from(words.segment(part), item => item.segment) : [part]
+) : [title];
+---
+{parts.map(part => mixed && /^\p{Script=Han}{2,}$/u.test(part) ? <span class="title-phrase">{part}</span> : part)}

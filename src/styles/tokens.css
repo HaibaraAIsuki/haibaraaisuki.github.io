@@ -15,7 +15,7 @@
   --inscription: 'Cinzel Variable', 'Noto Serif SC Variable', serif;
   --display: 'Cormorant Garamond Variable', 'Noto Serif SC Variable', serif;
   --body: 'EB Garamond Variable', 'Noto Serif SC Variable', serif;
-  --ui: 'Inter Variable', 'Noto Sans SC Variable', sans-serif;
+  --ui: 'Inter Variable', system-ui, sans-serif;
   --mono: 'IBM Plex Mono', monospace;
   --measure: 750px;
   --ease: 280ms ease;

@@ -152,6 +152,12 @@ test('published posts get routes, but only listed translations are discoverable'
       assert.match(article, /<blockquote>/);
       assert.match(article, /<details class="toc">/);
       assert.ok(article.includes('href="#logic"'));
+      assert.ok(article.includes('Boundary at 50\u00a0ns.'));
+      assert.ok(article.includes('<code>10 ps</code> and <strong>20\u00a0ps</strong>'));
+      assert.ok(article.includes('<figcaption>Height 3.6\u00a0nm</figcaption>'));
+      assert.ok(article.includes('href="#delay-at-20-ps">Delay at 20\u00a0ps</a>'));
+      assert.ok(article.includes('id="delay-at-20-ps">Delay at 20\u00a0ps</h2>'));
+      if (post.lang === 'zh') assert.ok(article.includes('<h1>RTL <span class="title-phrase">常用语法整理</span></h1>'));
     }
     if (/^```js(?:\s|$)/m.test(post.content)) {
       assert.match(main(post.path), /<pre[^>]*data-language="js"><code><span/);

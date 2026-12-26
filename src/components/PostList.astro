@@ -1,5 +1,6 @@
 ---
 import { formatDate, home, postUrl, type Lang, type Post } from '../lib/blog';
+import PostTitle from './PostTitle.astro';
 import Ornament from './Ornament.astro';
 interface Props { lang: Lang; posts: Post[]; chapters: Map<string, string> }
 const { lang, posts, chapters } = Astro.props;
@@ -9,7 +10,7 @@ const { lang, posts, chapters } = Astro.props;
     <li>
       <div class="number">{chapters.get(post.id)}<Ornament kind="flower"/></div>
       <div class="entry">
-        <h3><a href={postUrl(post)}>{post.data.title}</a></h3>
+        <h3><a href={postUrl(post)}><PostTitle title={post.data.title}/></a></h3>
         <div class="meta">
           <time datetime={post.data.date.toISOString()}>{formatDate(post.data.date,lang)}</time>
           <a class="category" href={home(lang) + 'categories/#' + encodeURIComponent(post.data.category)}>{post.data.category}</a>

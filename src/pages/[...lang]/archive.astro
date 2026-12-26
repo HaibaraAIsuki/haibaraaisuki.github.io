@@ -1,4 +1,5 @@
 ---
+import PostTitle from '../../components/PostTitle.astro';
 import Site from '../../layouts/Site.astro';
 import { locales, copy, numbers, entries, postUrl, formatDate, type Lang } from '../../lib/blog';
 export const getStaticPaths = locales;
@@ -19,7 +20,7 @@ const years = [...new Set(posts.map(post => post.data.date.getUTCFullYear()))];
           <li><a href={postUrl(post)}>
             <span class="number">{chapters.get(post.id)}</span>
             <time datetime={post.data.date.toISOString()}>{formatDate(post.data.date,lang)}</time>
-            <span>{post.data.title}</span>
+            <span><PostTitle title={post.data.title}/></span>
           </a></li>
         )}
       </ul>

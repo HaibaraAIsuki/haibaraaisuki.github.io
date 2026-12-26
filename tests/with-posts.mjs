@@ -9,11 +9,12 @@ mkdirSync(scratch, { recursive: true });
 const cwd = mkdtempSync(join(scratch, 'blog-test-'));
 const post = (file, date, opening = '', draft = false) => {
   writeFileSync(join(cwd, 'src/posts', file + '.md'), [
-    '---', 'title: ' + file, 'description: Search fixture',
+    '---', 'title: ' + (file === 'zh/paired' ? 'RTL 常用语法整理' : file), 'description: Search fixture',
     'date: ' + date, 'category: Web', 'draft: ' + draft, '---',
     '', opening, '', '## Logic', '', 'Inline $x^2$ and `$signed`.', '',
     '$$', '\\frac{1}{2} + x = 3', '$$', '',
-    '> Boundary at 50 ns.', '', '| CLK | D |', '| --- | --- |', '| 1 | 0 |', '',
+    '> Boundary at 50 ns.', '', '## Delay at 20 ps', '', 'Compare `10 ps` and **20 ps**.', '',
+    '<figure><figcaption>Height 3.6 nm</figcaption></figure>', '', '| CLK | D |', '| --- | --- |', '| 1 | 0 |', '',
     '```js', 'const answer = 42;', '```',
   ].join('\n'));
 };

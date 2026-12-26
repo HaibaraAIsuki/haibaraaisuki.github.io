@@ -1,5 +1,6 @@
 ---
 import { render } from 'astro:content';
+import PostTitle from '../../../components/PostTitle.astro';
 import Site from '../../../layouts/Site.astro';
 import Icon from '../../../components/Icon.astro';
 import Ornament from '../../../components/Ornament.astro';
@@ -35,7 +36,7 @@ const t = copy[lang];
     <a class="back" href={home(lang) + 'archive/'}><Icon icon="prev" size={16}/> {t.back}</a>
     <div class="frontispiece">
       {number && <div class="chapter"><Ornament kind="flower"/>{lang === 'zh' ? '第 ' + number + ' 章' : t.chapter + ' ' + number}</div>}
-      <h1>{title}</h1>
+      <h1><PostTitle title={title}/></h1>
       <div class="meta">
         <time datetime={date.toISOString()}>{formatDate(date, lang)}</time>
         {isListed(post)

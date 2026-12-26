@@ -9,20 +9,20 @@ function thickness(seconds) {
 }
 
 function explain(t) {
-  if (t === 0) return '还没下压，外圈的铜就比中心厚 12 nm。';
-  if (t < 60) return '两处都有连续的场区铜膜。再磨 ' + (60 - t) + ' 秒，中心会先露出阻挡层。';
-  if (t === 60) return '中心场区刚好清铜，外圈还剩 36 nm。两根线都已经分开了吗？再看一眼图 1 的中图。';
-  if (t < 70) return '中心场区已清铜 ' + (t - 60) + ' 秒。外圈还需要 ' + (70 - t) + ' 秒，中心槽里的铜损失了多少，现有数据算不出来。';
+  if (t === 0) return '还没下压，外圈的铜就比中心厚 12\u00a0nm。';
+  if (t < 60) return '两处都有连续的场区铜膜。再磨 ' + (60 - t) + '\u00a0秒，中心会先露出阻挡层。';
+  if (t === 60) return '中心场区刚好清铜，外圈还剩 36\u00a0nm。两根线都已经分开了吗？再看一眼图 1 的中图。';
+  if (t < 70) return '中心场区已清铜 ' + (t - 60) + '\u00a0秒。外圈还需要 ' + (70 - t) + '\u00a0秒，中心槽里的铜损失了多少，现有数据算不出来。';
   return '两个测点的场区铜都清完了。还要查别处有没有残铜，再检查导电阻挡层是否去净。';
 }
 
 function update() {
   const t = time.valueAsNumber;
   const [center, edge] = thickness(t);
-  lab.querySelector('#stamp').value = t + ' 秒';
+  lab.querySelector('#stamp').value = t + '\u00a0秒';
   time.setAttribute('aria-valuetext', t + ' 秒');
-  lab.querySelector('#center').value = center + ' nm';
-  lab.querySelector('#edge').value = edge + ' nm';
+  lab.querySelector('#center').value = center + '\u00a0nm';
+  lab.querySelector('#edge').value = edge + '\u00a0nm';
   lab.querySelector('#barC').style.width = (100 * center / 252) + '%';
   lab.querySelector('#barE').style.width = (100 * edge / 252) + '%';
   lab.querySelector('#hint').textContent = explain(t);
